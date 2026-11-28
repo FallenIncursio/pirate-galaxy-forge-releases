@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.49](docs/releases/0.2.0-alpha.49.md) | Automatische Bereinigung alter Installationen |
 | [0.2.0-alpha.48](docs/releases/0.2.0-alpha.48.md) | Zuweisungsbestätigung bleibt im Vordergrund |
 | [0.2.0-alpha.47](docs/releases/0.2.0-alpha.47.md) | Legierungen am eigenen Schiff vergleichen |
 | [0.2.0-alpha.46](docs/releases/0.2.0-alpha.46.md) | Abbaulizenzen sicher zuweisen |
