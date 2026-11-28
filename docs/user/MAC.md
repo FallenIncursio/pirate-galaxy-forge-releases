@@ -2,7 +2,7 @@
 
 [Übersicht](../../README.md) · [Diagnose](DIAGNOSE.md)
 
-**[Mac-Starter herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.47/PirateGalaxyForge-Enhanced-0.2.0-alpha.47-macOS.zip)** · [Kurzanleitung als HTML](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.47/Mac-Kurzanleitung.html)
+**[Mac-Starter herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.48/PirateGalaxyForge-Enhanced-0.2.0-alpha.48-macOS.zip)** · [Kurzanleitung als HTML](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.48/Mac-Kurzanleitung.html)
 
 Der Starter richtet den gemeinsamen Windows-x64-Client von Enhanced unter
 CrossOver ein. Spielupdates kommen aus demselben signierten Enhanced-Kanal.
