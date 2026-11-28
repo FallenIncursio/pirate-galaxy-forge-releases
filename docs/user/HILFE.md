@@ -181,3 +181,13 @@ Unter **Audio** lassen sich unterstützte eigene Ogg-Vorbis-/WAV-Dateien importi
 zuschneiden und mit Einzelpegeln verwenden. **Antrieb** bietet lokale Spuren für
 das eigene Schiff und zugehörige Drohnen. Diese Vorschauen verändern nicht die
 Darstellung bei anderen Spielern. Die originalen Inhalte bleiben Spielbestandteile.
+
+## Abbaulizenzen
+
+Prüfe im Bestätigungsdialog den Planeten und die zusätzlich zugewiesenen Lizenzen.
+Bis zur Serverantwort bleiben Menge und Zuweisung gesperrt. Ein ungeklärtes Ergebnis
+bleibt auch nach einem Neustart gespeichert; Forge wiederholt den Auftrag nicht.
+**Status prüfen** zeigt den nächsten Schritt. Eine bewusste Freigabe ist erst möglich,
+wenn der empfangene Bestand des betroffenen Planeten die bestätigte Zielhöhe erreicht.
+Bei unverändertem Bestand bitte den Support kontaktieren. Eine Klärung weist selbst
+keine Lizenzen zu; andere Clanmitglieder und Installationen werden nicht gesperrt.

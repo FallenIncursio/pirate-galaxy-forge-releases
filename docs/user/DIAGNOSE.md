@@ -94,3 +94,10 @@ einen irreführenden Verbindungs-/Firewallfehler verursachen.
 Ressourcen-Downloads melden Weiterleitungen und Fehler als begrenzte Zähler mit
 HTTP-Status, Protokoll und festen Hostkategorien. Vollständige URLs und
 Abfrageparameter werden dafür nicht in den Diagnosebericht übernommen.
+
+### Abbaulizenzen
+
+Der Enhanced-Export enthält `mining-assignments.txt`: Anzahl bestätigter, erledigter,
+abgelehnter und ungeklärter Vorgänge sowie lokaler Sperren und Fehler. Beide Editionen
+halten Zustandswechsel in der Laufzeitdiagnose fest. Das lokale Auftragsjournal mit
+Identitäten wird nicht exportiert. Zusätzliche Serverabfragen und Wiederholungen: keine.
