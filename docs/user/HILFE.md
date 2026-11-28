@@ -130,7 +130,7 @@ Der KW-Tracker zeigt beobachtete Gutschriften, Kategorien, Verlauf und CSV-Expor
 Weitere Widgets bieten Kryonitstatistik, Energiekugelmarkierung und geschätzte
 Drohnen-Levelzeiten.
 
-**Updates** steht ganz rechts neben **Antrieb**. Jede Karte zeigt Version, Datum
+**Updates** steht ganz rechts. Jede Karte zeigt Version, Datum
 und eine kurze Beschreibung. **Neuer**, **Älter** und die Auswahl der Versionsreihe
 erschließen die gesamte Historie. **Installiert** markiert den aktuellen Client;
 **Neu** am Tab verschwindet, sobald der aktuelle Eintrag angezeigt wurde. Historische Daten sind
@@ -181,6 +181,26 @@ Unter **Audio** lassen sich unterstützte eigene Ogg-Vorbis-/WAV-Dateien importi
 zuschneiden und mit Einzelpegeln verwenden. **Antrieb** bietet lokale Spuren für
 das eigene Schiff und zugehörige Drohnen. Diese Vorschauen verändern nicht die
 Darstellung bei anderen Spielern. Die originalen Inhalte bleiben Spielbestandteile.
+
+## Legierungen vergleichen
+
+Unter **Legierungen** neben **Antrieb** stehen 27 originale Varianten aus neun
+Familien zur Auswahl. **Familie** und **Farbe** grenzen die Liste ein. Rechts
+siehst du die Auswahl am drehbaren Modell deines aktuellen Schiffs. Passende
+Schiffsfamilien stehen zuerst; inkompatible Varianten sind deaktiviert. Deine
+Lackierung und dein Logo bleiben erhalten.
+
+- **Normal** stellt dein tatsächlich ausgerüstetes Aussehen wieder her.
+- **Vorschau** zeigt die Auswahl auch an deinem eigenen Schiff im Orbit oder
+  auf dem Planeten. Sie endet beim Schließen oder Verlassen des Tabs.
+- **Dauerhaft lokal** speichert die Auswahl pro Pilot und behält sie nach
+  Landung und erneutem Login bei. Auf einem Schiff mit anderer Materialfamilie
+  bleibt das Original sichtbar; die gespeicherte Auswahl wird nicht verworfen.
+
+Nur du siehst die lokale Änderung. Andere Spieler sehen deine ausgerüstete
+Legierung. Die Ansicht kauft oder verbaut nichts und zeigt keinen Besitzstand an.
+Die Liste stammt aus den vorhandenen Spielressourcen; zusätzliche Serverabfragen
+sind nicht nötig.
 
 ## Abbaulizenzen
 
