@@ -2,7 +2,7 @@
 
 [Übersicht](../../README.md) · [Bedienung](HILFE.md) · [Änderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.50 · Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.51 · Spielversion 1002133**.
 
 Core enthält die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergänzt dieselbe Grundlage um die Forge-Oberflächen.
@@ -38,6 +38,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 
 | Bereich | Ergänzung | Einstellung / Einstieg |
 | --- | --- | --- |
+| Pinganzeige | Signalbalken und Pingwert ein-/ausblenden; FPS-Anzeige rückt nach, passive Diagnose bleibt aktiv | Forge → Anzeige → HUD & Grafik |
 | Bauplanliste | Suche, Typ-/Bereichs-/Fortschrittsfilter mit originalen Spielbezeichnungen, eigene Bereiche für Events und RDX/Parsec, optionales automatisches Abhaken vollständiger BPs; stabile Seiten beim Markieren, Vergleich und Einkaufsplan | Forge → Baupläne / Ausrüstung; Anzeige → HUD & Grafik |
 | Bauplanexport | CSV aller gefilterten Treffer, einschließlich Teilezahlen, System und Bereich | Forge → Baupläne → CSV exportieren |
 | Bauplan-Fundorte | Planet/System, Gegner, bekannte Level und Kartenbereiche mit Gegnerbildern | Forge → Baupläne → Fundorte |
