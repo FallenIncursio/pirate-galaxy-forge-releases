@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.54](docs/releases/0.2.0-alpha.54.md) | Spielaktivität und Ortsbilder in Discord |
 | [0.2.0-alpha.52](docs/releases/0.2.0-alpha.52.md) | Übersichtliche Diagnose und Fehler-Zeitmarken |
 | [0.2.0-alpha.51](docs/releases/0.2.0-alpha.51.md) | Pinganzeige in Forge ein- und ausschalten |
 | [0.2.0-alpha.50](docs/releases/0.2.0-alpha.50.md) | CQ-Fensterwechsel und Fehlerdiagnose |

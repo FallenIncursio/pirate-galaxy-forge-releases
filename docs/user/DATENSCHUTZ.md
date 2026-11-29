@@ -32,6 +32,8 @@ Lokale Diagnoseaufnahmen werden nicht allein durch das Aufzeichnen an das Forge-
 
 ## Discord-Spielstatus
 
-Standardmäßig zeigt Forge bei geöffnetem Discord „Pirate Galaxy“ mit Logo und Spielzeit an, sofern Discord deine Aktivitäten teilen darf. In Enhanced unter **Forge → Anzeige → Meldungen & Discord**, in Core in der zusätzlichen Anzeigegruppe der Spieleinstellungen lässt sich dies ausschalten. Nur bei **Spiel und Ort** wird zusätzlich dein aktuelles Spielgebiet angezeigt. Pilotennamen, Chattexte und Koordinaten werden dafür nicht übertragen.
+Enhanced zeigt bei geöffnetem Discord standardmäßig „Pirate Galaxy“ mit Logo und Spielzeit an, sofern Discord deine Aktivitäten teilen darf. Unter **Forge → Anzeige → Meldungen & Discord → Discord-Spielstatus** lässt sich die Anzeige ausschalten. **Aktivität und Staffel** ergänzt die aktive Mission, die Staffelgröße oder die eigene Teilnahme an einer Orbitalen Schlacht. **Missionstitel** und **Ort** sind getrennte Freigaben. **Ortsbild anzeigen** sendet mit der Ortsfreigabe zusätzlich einen Bildschlüssel zum aktuellen Planeten oder System. Bei bestehenden Profilen bleibt die bisherige Freigabe für Spiel und Ort erhalten. Neue Angaben sind zunächst ausgeschaltet.
+
+Core bietet seinen Discord-Spielstatus in der zusätzlichen Anzeigegruppe der Spieleinstellungen an. Dort blendet **Spiel und Ort** das aktuelle Spielgebiet ein. Der Core-Spielstatus ist standardmäßig aus. Die Anbindung überträgt keine Pilotennamen, Chattexte oder Koordinaten.
 
 Die Anbindung verwendet die lokal geöffnete Discord-App; eine zusätzliche Kontoanmeldung in Forge ist nicht nötig. Die Sichtbarkeit steuerst du auch über Discord.

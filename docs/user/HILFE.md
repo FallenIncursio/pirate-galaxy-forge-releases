@@ -142,6 +142,20 @@ Zustand oder eine geschätzte einzeilige Restzeit. Details stehen im Tooltip.
 Ein vor der Beobachtung gesammelter Drop wird nicht rückwirkend erraten.
 Einstellung und Vorschau stehen ebenfalls unter **Widgets**.
 
+## Discord-Spielstatus
+
+Unter **Forge → Anzeige → Meldungen & Discord** öffnet **Einrichten** den Spielstatus.
+Wenn **Aktivität und Staffel teilen** aktiv ist, zeigt Discord eine laufende
+Mission oder die eigene Teilnahme an einer Orbitalen Schlacht sowie die eigene
+Staffel an. **Missionstitel teilen** ergänzt den Namen der aktiven Mission.
+**Ort teilen** gibt den aktuellen Aufenthaltsort separat frei. Mit **Ortsbild
+anzeigen** kann die Discord-Karte eine Originalvorschau des Planeten oder ein
+Systemmotiv zeigen. Ohne
+Ortsfreigabe verwendet sie das Pirate-Galaxy-Logo. Die Vorschau verwendet
+Beispieldaten. Erst **Übernehmen** speichert und aktiviert die Auswahl.
+**Forge → Diagnose → Spielsysteme** zeigt die letzte Rückmeldung der lokalen
+Discord-Brücke.
+
 ## Meldungen, Statistik und Updates
 
 Forge-Meldungen erscheinen über der Komponentenleiste im PG-Stil. Unter

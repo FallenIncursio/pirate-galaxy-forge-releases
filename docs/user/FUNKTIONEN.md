@@ -2,7 +2,7 @@
 
 [Übersicht](../../README.md) · [Bedienung](HILFE.md) · [Änderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.52 · Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.54 · Spielversion 1002133**.
 
 Core enthält die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergänzt dieselbe Grundlage um die Forge-Oberflächen.
@@ -60,6 +60,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Sammeln | Große Energiekugel markieren, Kryonitstatistik, Drohnen-Levelzeitschätzung | Forge → Anzeige → Widgets |
 | Kriegswertung | KW-Tracker, letzte Gutschriften, Kategorien, Verlauf und CSV | Forge → Anzeige → Widgets |
 | Updates | Lokale Releasehistorie mit Datum, Versionsreihen und Seitenwechsel; leuchtendes F und einmalige PG-Meldung bei ungelesenen Neuigkeiten | Forge → Updates; Anzeige → Meldungen & Discord |
+| Discord-Aktivität | Aktive Mission, Staffelgröße, Teilnahme an einer Orbitalen Schlacht und optionales Planeten- oder Systembild mit Vorschau und getrennten Freigaben | Forge → Anzeige → Meldungen & Discord |
 | Meldungen | Native PG-Leiste, Alle / Nur wichtige, Testmeldung | Forge → Anzeige → Meldungen & Discord |
 | Anpassung | Statusfarben, eigene Sounds/Musik und lokale Antriebsspuren | Forge → Anzeige / Audio / Antrieb |
 | Legierungen | 27 Legierungen mit Familien-/Farbfilter vergleichen und vorübergehend oder dauerhaft nur lokal am eigenen Schiff anzeigen | Forge → Legierungen |
