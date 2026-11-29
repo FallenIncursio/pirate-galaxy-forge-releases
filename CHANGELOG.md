@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.56](docs/releases/0.2.0-alpha.56.md) | Grüne Zielmarkierung auf der großen Karte |
 | [0.2.0-alpha.55](docs/releases/0.2.0-alpha.55.md) | Ladevorgang am CQ-Orbit |
 | [0.2.0-alpha.54](docs/releases/0.2.0-alpha.54.md) | Spielaktivität und Ortsbilder in Discord |
 | [0.2.0-alpha.52](docs/releases/0.2.0-alpha.52.md) | Übersichtliche Diagnose und Fehler-Zeitmarken |
