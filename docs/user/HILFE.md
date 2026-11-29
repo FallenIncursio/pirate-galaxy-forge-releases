@@ -10,6 +10,28 @@ Widgets sowie Meldungen & Discord geordnet. **Übernehmen** speichert den Entwur
 **Verwerfen** oder Schließen verwirft ungespeicherte Änderungen. Hinweise an den
 Bedienelementen erklären den jeweiligen Umfang.
 
+## Diagnose im Spiel
+
+**Diagnose** steht direkt links neben **Updates**. Die linke Navigation führt zu
+**Übersicht**, **Aufnahmen**, **Spielsysteme** und **Berichte**.
+
+- **Übersicht** zeigt die letzten Bildzeitwerte, den Java-Speicher und den
+  verfügbaren Ping. **30 s Ruckler aufnehmen** startet die kurze Detailaufnahme.
+- **Fehler markieren** setzt bei einer laufenden Aufnahme einen Zeitmarker.
+  Ohne Aufnahme sichert Forge die vorhandenen Werte aus bis zu zehn Sekunden.
+  Unter **Tasten** lässt sich dafür ein Kürzel festlegen. Die Voreinstellung ist
+  unbelegt. Bei aktiver Texteingabe oder einem modalen Dialog bleibt das Kürzel frei.
+- **Aufnahmen** bietet zusätzlich **Leistung & Speicher** und **Grafik & Schatten**
+  für jeweils 120 Sekunden. Ein Seitenwechsel unterbricht die Messung nicht.
+- **Spielsysteme** enthält die OTB- und Gravitonen-Diagnose. Bei Remnant erst
+  **Aufnahme beenden** und anschließend **Bericht öffnen** wählen.
+- **Berichte** bietet den bereinigten ZIP-Bericht, die letzte Ruckleraufnahme
+  und den Diagnoseordner. Der ZIP-Bericht führt Zeitmarken, Version, Renderer und
+  den Aufnahmekontext zusammen. Die Dateien bleiben lokal.
+
+Für Startprobleme und ein eingefrorenes Spiel ist die Diagnose im Starter
+erreichbar. [Diagnoseanleitung](DIAGNOSE.md).
+
 ## HUD und Komponentenzeiten
 
 Unter **Anzeige → HUD & Grafik** stehen HUD-Größe und Leistungsanzeige.

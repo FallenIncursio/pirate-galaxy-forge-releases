@@ -10,7 +10,7 @@ Bewusst in Forge gespeicherte Anmeldedaten werden lokal mit Windows DPAPI gesch�
 
 In Enhanced lädt die Bauplanansicht den eigenen Profilstand über die vorhandene Spielabfrage nach. Solange dieser Tab geöffnet ist, erfolgt die nächste Aktualisierung fünf Sekunden nach Abschluss der vorherigen Anfrage. Außerhalb dieses Tabs läuft die automatische Aktualisierung nicht.
 
-Der Remnant-Kampfbericht in Enhanced erfasst erst nach **Remnant-Aufnahme starten** beobachtete Kampfdaten mit lokalen Pilotenkennungen. **Remnant-Bericht öffnen** speichert den letzten Bericht als `remnant-kampfbericht.html` im Forge-Datenordner. Die Auswertung bleibt lokal.
+Der Remnant-Kampfbericht in Enhanced erfasst erst nach **Remnant-Aufnahme starten** beobachtete Kampfdaten mit lokalen Pilotenkennungen. **Remnant-Aufnahme beenden** speichert den Bericht als `remnant-kampfbericht.html` im Forge-Datenordner. **Remnant-Bericht öffnen** öffnet den gespeicherten Bericht. Die Auswertung bleibt lokal.
 
 ## Freiwillige Aktivitätszählung
 
