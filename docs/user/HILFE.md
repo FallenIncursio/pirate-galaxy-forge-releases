@@ -247,3 +247,30 @@ bleibt auch nach einem Neustart gespeichert; Forge wiederholt den Auftrag nicht.
 wenn der empfangene Bestand des betroffenen Planeten die bestätigte Zielhöhe erreicht.
 Bei unverändertem Bestand bitte den Support kontaktieren. Eine Klärung weist selbst
 keine Lizenzen zu; andere Clanmitglieder und Installationen werden nicht gesperrt.
+
+## Layout von Forge und Widgets
+
+**Forge → Layout** liegt direkt neben Anzeige. Unterstützt sind das Forge-Fenster,
+Kryonit, KW-Tracker, OTB-Aktivität, Leistungsanzeige und Ping. Native Spielfenster, Karten und eingebettete Slot-Anzeigen folgen
+später. Funktionsschalter bleiben unter Anzeige.
+
+Wähle ein Element über Suche/Liste und stelle seine Größe zwischen 50 und 200 %
+in 5-%-Schritten ein. 100 % übernimmt die globale Oberflächengröße; bei Platzmangel
+begrenzt der Bildschirm die tatsächliche Größe. Links/Rechts/Oben/Unten und
+Zentrieren richten das Element aus. Die Vorschau wird erst mit **Übernehmen**
+gespeichert. **Verwerfen**, Schließen oder Escape im Bearbeitungsmodus nehmen sie zurück.
+
+**Auf dem Bildschirm bearbeiten** zeigt Auswahlrahmen und eine kleine Werkzeugleiste.
+Ziehe den Rahmen zum Verschieben oder den Eckgriff zum Skalieren. Die Auswahl in der
+Werkzeugleiste erreicht auch überlappende Elemente. Pfeiltasten verschieben fein;
+Einrasten an Kanten/Mitte ist abschaltbar. Fehlende Anzeigen erscheinen als beschriftete
+Vorschau. Das Spiel läuft weiter; der Editor fängt Maus- und Tastatureingaben ab.
+
+Die bisherigen Kryonit-/KW-Sperren und gespeicherten Positionen werden weiterverwendet.
+**Element zurücksetzen** stellt nur das ausgewählte Element zurück; **Alle Elemente
+zurückholen** setzt die sechs Layouts im Entwurf auf erreichbare Standardwerte.
+Der bereinigte Diagnosebericht enthält `layout.json`, ohne Spieler- oder Fenstertexte.
+
+Ein **Rechtsklick auf das Forge-Symbol** öffnet den Layout-Tab mit einem zentrierten
+Forge-Fenster bei 100 % als Vorschau. Damit bleibt die Wiederherstellung auch bei
+einer unpraktischen Fenstergröße erreichbar; andere Layouts werden dabei nicht geändert.

@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.57](docs/releases/0.2.0-alpha.57.md) | Layout-Editor für Forge und Widgets |
 | [0.2.0-alpha.56](docs/releases/0.2.0-alpha.56.md) | Grüne Zielmarkierung auf der großen Karte |
 | [0.2.0-alpha.55](docs/releases/0.2.0-alpha.55.md) | Ladevorgang am CQ-Orbit |
 | [0.2.0-alpha.54](docs/releases/0.2.0-alpha.54.md) | Spielaktivität und Ortsbilder in Discord |
