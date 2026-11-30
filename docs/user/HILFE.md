@@ -248,11 +248,49 @@ wenn der empfangene Bestand des betroffenen Planeten die bestätigte Zielhöhe e
 Bei unverändertem Bestand bitte den Support kontaktieren. Eine Klärung weist selbst
 keine Lizenzen zu; andere Clanmitglieder und Installationen werden nicht gesperrt.
 
-## Layout von Forge und Widgets
+## Layout von HUD und Fenstern
 
 **Forge → Layout** liegt direkt neben Anzeige. Unterstützt sind das Forge-Fenster,
-Kryonit, KW-Tracker, OTB-Aktivität, Leistungsanzeige und Ping. Native Spielfenster, Karten und eingebettete Slot-Anzeigen folgen
-später. Funktionsschalter bleiben unter Anzeige.
+Kryonit, KW-Tracker, OTB-Aktivität, Leistungsanzeige und Ping sowie sieben native
+Standardbereiche: obere Menüleiste, untere HUD-Leiste, Chatverlauf im HUD,
+Chatfenster, Staffelansicht, Missionen & Meldungen und Zonenmenü. Die untere
+HUD-Leiste bleibt mit Zielanzeige, Aktionsleiste und Minikarte eine Gruppe.
+Weitere Fenster und die große Karte folgen später. Funktionsschalter bleiben
+unter Anzeige. Ohne eigene Anpassung bleibt das native Layout erhalten.
+
+Die Kategorien **Forge & Widgets**, **Spiel-HUD** und **Spielfenster** grenzen
+die scrollbare Liste ein. Chat- und Staffelfenster lassen sich weiterhin an ihrem
+nativen Fenstertitel ziehen; die Position wird in derselben Einstellung gespeichert.
+Verborgene Fenster werden durch den Editor nicht geöffnet.
+
+**Missionen & Meldungen** und **Zonenmenü** passen jeweils den seitlichen Knopf
+und das zugehörige ausgeklappte Panel gemeinsam an. Das Panel folgt dem Knopf
+mit festem Abstand. Am Bildschirmrand wird die gesamte Gruppe begrenzt;
+Öffnen oder Tabwechsel verschiebt sie nicht. Originale PG-Icons, Rahmen,
+Titelzeilen, Tabellen und Klickflächen werden mit der gewählten Größe angepasst.
+Geöffnete Auswahllisten folgen dem jeweiligen Fenster. Die Elementliste bleibt
+auch bei kleinen Forge-Größen vollständig scrollbar und bedienbar.
+
+**Kurzmeldungen (Spiel & Forge)** fasst die kurz eingeblendeten Meldungskarten
+zu einem Stapel zusammen. Standardmäßig folgt er mit Abstand der Chatzeile der
+unteren HUD-Leiste. **An HUD-Leiste koppeln** schaltet die Bindung um. Ziehen oder
+Ausrichten löst sie automatisch; **Element zurücksetzen** stellt sie wieder her.
+Die eigene Größe folgt bei 100 % der globalen Oberflächengröße. Weitere Meldungen
+werden oberhalb angeordnet. Im Bildschirmeditor erscheint bei leerem Stapel eine
+lokale Vorschau, die keine Spielmeldung auslöst. Native Animationen, Anzeigedauer,
+Meldungsdetails und Aktionen bleiben erhalten.
+
+Unter **Untere HUD-Leiste → Chat-Hintergrund · Deckkraft** stellst du den
+Hintergrund der Eingabezeile von 0 bis 100 % in 5-%-Schritten ein. 50 % entspricht
+der bisherigen Darstellung mit etwas dunklerem Eingabefeld. Schrift, Kanalfarben,
+Symbole und die geöffnete Kanalauswahl bleiben gut sichtbar. Die Kanalauswahl hat
+unabhängig davon einen deckenden Hintergrund. Der Regler gehört zur Vorschau:
+**Übernehmen** speichert, **Verwerfen** verwirft die Änderung. Diese Einstellung
+betrifft die Chatleiste im HUD, nicht den Chatverlauf oder das separate Chatfenster.
+
+Das **Forge-Fenster lässt sich direkt an seiner Titelzeile verschieben**, ohne den
+Bildschirmeditor zu öffnen. Diese normale Fensterbewegung wird sofort gespeichert;
+eine noch nicht übernommene Größenvorschau wird dabei nicht mitgespeichert.
 
 Wähle ein Element über Suche/Liste und stelle seine Größe zwischen 50 und 200 %
 in 5-%-Schritten ein. 100 % übernimmt die globale Oberflächengröße; bei Platzmangel
@@ -268,8 +306,15 @@ Vorschau. Das Spiel läuft weiter; der Editor fängt Maus- und Tastatureingaben 
 
 Die bisherigen Kryonit-/KW-Sperren und gespeicherten Positionen werden weiterverwendet.
 **Element zurücksetzen** stellt nur das ausgewählte Element zurück; **Alle Elemente
-zurückholen** setzt die sechs Layouts im Entwurf auf erreichbare Standardwerte.
-Der bereinigte Diagnosebericht enthält `layout.json`, ohne Spieler- oder Fenstertexte.
+zurückholen** setzt alle unterstützten Layouts im Entwurf auf erreichbare Standardwerte.
+Der bereinigte Diagnosebericht enthält `layout.json` mit Größen, Rahmen und lokalen
+Bearbeitungszeiten sowie eine Prüfung der sichtbaren Ausschnitte, ohne Spieler- oder Fenstertexte.
+
+Die untere HUD-Leiste lässt sich mit ihrem sichtbaren Rand bis an den Bildschirmrand
+ziehen. Lebens- und Schildbalken sowie Missions- und Remnant-Inhalte werden gemeinsam
+angepasst. Auch Drohnenslots, aktive Markierungen und Energiebalken folgen der
+Größe, einschließlich des Ein- und Ausklappens. Die Tabs in Missionen/Meldungen und Zonenmenü reagieren auch bei schneller
+Klickfolge direkt.
 
 Ein **Rechtsklick auf das Forge-Symbol** öffnet den Layout-Tab mit einem zentrierten
 Forge-Fenster bei 100 % als Vorschau. Damit bleibt die Wiederherstellung auch bei
