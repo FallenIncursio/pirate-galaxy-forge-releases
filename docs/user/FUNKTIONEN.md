@@ -2,7 +2,7 @@
 
 [Übersicht](../../README.md) · [Bedienung](HILFE.md) · [Änderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.58 · Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.59 · Spielversion 1002133**.
 
 Core enthält die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergänzt dieselbe Grundlage um die Forge-Oberflächen.
@@ -41,7 +41,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Pinganzeige | Signalbalken und Pingwert ein-/ausblenden; FPS-Anzeige rückt nach, passive Diagnose bleibt aktiv | Forge → Anzeige → HUD & Grafik |
 | Bauplanliste | Suche, Typ-/Bereichs-/Fortschrittsfilter mit originalen Spielbezeichnungen, eigene Bereiche für Events und RDX/Parsec, optionales automatisches Abhaken vollständiger BPs; stabile Seiten beim Markieren, Vergleich und Einkaufsplan | Forge → Baupläne / Ausrüstung; Anzeige → HUD & Grafik |
 | Bauplanexport | CSV aller gefilterten Treffer, einschließlich Teilezahlen, System und Bereich | Forge → Baupläne → CSV exportieren |
-| Layout-Editor | Forge-Fenster, fünf Forge-Anzeigen und sieben native Standardbereiche und Kurzmeldungen anordnen; Chatleisten-Deckkraft, Suche/Kategorien, individuelle Größe mit originalen Icons, gekoppelte Seitenmenüs, Vorschau, Übernehmen/Verwerfen und bestehende Widget-Sperren | Forge → Layout |
+| Layout-Editor | Forge-Fenster, fünf Forge-Anzeigen und sieben native Standardbereiche und Kurzmeldungen sowie Bossleiste und Boss-/Staffel-/Remnant-Zusatzfenster anordnen; Chatleisten-Deckkraft, Suche/Kategorien, individuelle Größe mit originalen Icons, gekoppelte Seitenmenüs, Vorschau, Übernehmen/Verwerfen und bestehende Widget-Sperren | Forge → Layout |
 | Karten-Zielmarkierung | Grünes originales Missionsziel-Symbol am anvisierten Gegner auf der großen Planetenkarte; standardmäßig ein, abschaltbar; Größe von 50–150 % einstellbar | Forge → Anzeige → HUD & Grafik |
 | Bauplan-Fundorte | Planet/System, Gegner, bekannte Level und Kartenbereiche mit Gegnerbildern | Forge → Baupläne → Fundorte |
 | Scanfenster | Mögliche blaue/goldene Baupläne mit eigenem Bestand, einschließlich Sirius-Zuordnung; gemeinsame geprüfte Dropdaten mit der Fundortsuche | Forge → Anzeige; Giza/Soris/Amarna ausgeschlossen |

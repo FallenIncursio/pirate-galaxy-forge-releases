@@ -280,6 +280,20 @@ werden oberhalb angeordnet. Im Bildschirmeditor erscheint bei leerem Stapel eine
 lokale Vorschau, die keine Spielmeldung auslöst. Native Animationen, Anzeigedauer,
 Meldungsdetails und Aktionen bleiben erhalten.
 
+**Bossleiste** umfasst Titel, Lebens-/Schildanzeige, Effekt-Icons und Klickflächen.
+Die animierte Boss-Titelkarte folgt derselben Position und Größe; weltgebundene
+Effekte und Bildschirmränder bleiben an ihrem vorgesehenen Ort.
+
+**Boss · Weitere Effekte**, **Boss · Effektdetails**, **Staffel · Effektdetails**
+und **Remnant · Beutefenster** stehen unter **Spielfenster**. Standardmäßig folgen
+sie ihrer Hauptanzeige. Bei eingeschalteter **An Hauptanzeige koppeln** bezieht
+sich 100 % auf deren Größe. Ziehen oder Ausrichten löst die Kopplung; dann gilt
+die eigene Größe. Zurücksetzen koppelt wieder. Die Platzierung weicht am Rand
+auf eine verfügbare Seite aus. Effektzeiten, Scrollen und Beuteseiten bleiben erhalten.
+Im Bildschirmeditor erscheint bei fehlendem Inhalt eine ausdrücklich markierte,
+lokale Vorschau. Sie erzeugt weder Bossziele noch Spielaktionen oder Serveranfragen.
+Die alte separate Missionsanzeige bleibt deaktiviert; dafür gibt es **Missionen & Meldungen**.
+
 Unter **Untere HUD-Leiste → Chat-Hintergrund · Deckkraft** stellst du den
 Hintergrund der Eingabezeile von 0 bis 100 % in 5-%-Schritten ein. 50 % entspricht
 der bisherigen Darstellung mit etwas dunklerem Eingabefeld. Schrift, Kanalfarben,
