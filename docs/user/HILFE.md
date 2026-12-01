@@ -41,6 +41,9 @@ behalten Sprache, Auflösung, Grafikqualität und Lautstärke.
 Unter **Anzeige → Komponenten** lassen sich Aktiv- und Abklingzeiten als Zahlen,
 Kreis oder Kreis mit Zahlen darstellen. Eigene Belegungen stehen unter **Forge → Tasten**.
 Chat und Texteingaben behalten Vorrang vor Komponententasten.
+Halte eine Komponententaste gedrückt, um die Komponente wiederholt zu verwenden.
+Das gilt auch für Nummernblock und eigene Tastaturbelegungen. Verfügbarkeit und
+Abklingzeit bestimmt weiterhin das Spiel; beim Loslassen endet die Wiederholung.
 
 ## Clankasse und Sperrfrist
 
