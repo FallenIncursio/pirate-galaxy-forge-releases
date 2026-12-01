@@ -186,7 +186,8 @@
     "docs/user/FUNKTIONEN.md": "321d7b36bb1bd5b9fdda52a6f6875e73614f9a814e6fcf9998eccf9c72d46f97",
     "docs/user/HILFE.md": "7b306e77f8f418da94611c2e15c803524437da69bce9697327f188532a636a9d",
     "docs/user/INSTALLATION.md": "f6f62a13cd318c8c395e8eb9f945caa87c6a5f9583e37ec16bbb38a539b88346",
-    "docs/user/MAC.md": "5eaeb35d5f1fcd13af6fa3e2f15b51742063d716b5a61e090a16acb568d10fdb"
+    "docs/user/MAC.md": "5eaeb35d5f1fcd13af6fa3e2f15b51742063d716b5a61e090a16acb568d10fdb",
+    "docs/releases/0.2.0-alpha.62.md": "2589594e2795c8eb7d40a921039b410170048b4fd6566321d6105562c3fbceb2"
   },
   "game_build": "1002133",
   "legacy_snapshot_commit": "3fead6732226665fad24b776a8f6f90546e438cb",
