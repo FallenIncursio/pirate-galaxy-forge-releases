@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.63](docs/releases/0.2.0-alpha.63.md) | Aufgeräumte Tooltips |
 | [0.2.0-alpha.62](docs/releases/0.2.0-alpha.62.md) | Dauerfeuer über Komponententasten wiederhergestellt |
 | [0.2.0-alpha.61](docs/releases/0.2.0-alpha.61.md) | Stabile Bauplananzeige im Scanner |
 | [0.2.0-alpha.60](docs/releases/0.2.0-alpha.60.md) | Tasten und Maus frei belegen |

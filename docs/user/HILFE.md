@@ -378,4 +378,7 @@ Vorhandene Komponentenbelegungen und die Diagnose-Zeitmarke werden übernommen.
 Komponententasten beziehen sich weiterhin auf die sichtbare Position nach dem
 Umsortieren. Die HUD-Beschriftung zeigt die aktive Hauptbelegung kompakt an
 (M1–M5: Maustasten, C/S/A: Strg/Umschalt/Alt); die vollständige Belegung steht im Editor.
+Die ursprünglichen Spielhinweise bleiben ohne zusätzliche Belegungszeile erhalten.
+Unter **Anzeige** erläutern Tooltips ergänzende Details, etwa Schätzungen und
+unbekannte Werte; selbsterklärende Optionen benötigen keinen zusätzlichen Hinweis.
 Core verwendet weiterhin seine bisherige Belegung.
