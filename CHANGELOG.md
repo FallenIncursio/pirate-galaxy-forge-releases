@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.66](docs/releases/0.2.0-alpha.66.md) | Gehaltene Komponententasten und offene Aktivierungen |
 | [0.2.0-alpha.65](docs/releases/0.2.0-alpha.65.md) | Baupläne mit mehreren Suchwörtern finden |
 | [0.2.0-alpha.64](docs/releases/0.2.0-alpha.64.md) | Sirius: Sprungradius der Auswahl |
 | [0.2.0-alpha.63](docs/releases/0.2.0-alpha.63.md) | Aufgeräumte Tooltips |

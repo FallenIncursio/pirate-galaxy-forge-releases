@@ -44,6 +44,9 @@ Chat und Texteingaben behalten Vorrang vor Komponententasten.
 Halte eine Komponententaste gedrückt, um die Komponente wiederholt zu verwenden.
 Das gilt auch für Nummernblock und eigene Tastaturbelegungen. Verfügbarkeit und
 Abklingzeit bestimmt weiterhin das Spiel; beim Loslassen endet die Wiederholung.
+Gleichzeitiges Fliegen unterbricht das Halten nicht. Außer Reichweite pausiert die
+Aktivierung; zurück in Reichweite geht sie bei weiterhin gehaltener Taste weiter.
+Chat, Dialoge und Fokusverlust beenden das Halten; danach die Taste neu drücken.
 
 ## Clankasse und Sperrfrist
 
@@ -372,7 +375,8 @@ vom Ziel und der Spielszene: Auswahl, Fliegen, Doppelklick und Kamera-Ziehen.
 Mausklicks auf Menüs und das Ziehen von Komponenten werden nicht umbelegt.
 Chattexte, Dialoge, der Layout-Editor und die Eingabeaufnahme haben Vorrang vor
 Spielaktionen. Esc und Betriebssystemkombinationen wie Alt+Tab bleiben reserviert.
-Es werden keine Makros, automatischen Wiederholungen oder zusätzlichen Serverabfragen eingerichtet.
+Komponententasten wiederholen nur während des Haltens. Es gibt keine Makros,
+keinen eingerasteten Dauerfeuermodus und keine zusätzlichen Statusabfragen.
 
 Vorhandene Komponentenbelegungen und die Diagnose-Zeitmarke werden übernommen.
 Komponententasten beziehen sich weiterhin auf die sichtbare Position nach dem
@@ -381,4 +385,11 @@ Umsortieren. Die HUD-Beschriftung zeigt die aktive Hauptbelegung kompakt an
 Die ursprünglichen Spielhinweise bleiben ohne zusätzliche Belegungszeile erhalten.
 Unter **Anzeige** erläutern Tooltips ergänzende Details, etwa Schätzungen und
 unbekannte Werte; selbsterklärende Optionen benötigen keinen zusätzlichen Hinweis.
+Bei noch offener Serverantwort wartet dieselbe Komponente auf die Verarbeitung.
+Gedrückthalten bleibt aktiv; Wiederholungen werden nicht gesammelt nachgeholt.
+Bei ausbleibenden Schüssen trotz Abklinganzeige eine Fehler-Zeitmarke setzen und
+unter Diagnose den bereinigten Bericht speichern. Er enthält einen begrenzten
+Aktivierungsverlauf mit Aufladungsabbrüchen und Cooldown-Übergängen, ohne
+Roh-Tastendrücke oder Spieleridentitäten.
+
 Core verwendet weiterhin seine bisherige Belegung.
