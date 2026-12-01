@@ -87,6 +87,13 @@ In einer Sandbox bezieht sich dieser Pfad auf deren Dateisicht.
 Im Scanfenster erscheinen mögliche blaue/goldene Baupläne mit eigenem Bestand.
 Die Anzeige berücksichtigt Sirius-Klassen, lässt Giza, Soris und Amarna aus und
 erfindet bei fehlender Zuordnung keine Drops. Die Erweiterung ist unter **Anzeige** abschaltbar.
+Nach vorübergehenden Aufbaufehlern wird die Anzeige begrenzt erneut aufgebaut;
+bereits ermittelte Drops bleiben für denselben Scan erhalten. Bei einem
+anhaltenden Fehler bietet **Erneut versuchen** einen neuen Anzeigeversuch.
+Der Spielscan wird dabei nicht erneut ausgelöst. Zähleraktualisierungen erhalten
+den gewählten Informationstab und die Scrollposition.
+Ein fehlendes oder noch nicht geladenes Bauplan-Icon unterbricht die Liste nicht;
+das Symbol wird nach Möglichkeit später ergänzt.
 
 ## Sirius und Errungenschaften
 

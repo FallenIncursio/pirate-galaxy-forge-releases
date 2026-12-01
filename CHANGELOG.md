@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.61](docs/releases/0.2.0-alpha.61.md) | Stabile Bauplananzeige im Scanner |
 | [0.2.0-alpha.60](docs/releases/0.2.0-alpha.60.md) | Tasten und Maus frei belegen |
 | [0.2.0-alpha.59](docs/releases/0.2.0-alpha.59.md) | Layout für Bossleiste und Zusatzfenster |
 | [0.2.0-alpha.58](docs/releases/0.2.0-alpha.58.md) | Native HUD-Bereiche, Kurzmeldungen und Chat-Deckkraft |
