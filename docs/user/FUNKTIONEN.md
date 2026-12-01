@@ -2,7 +2,7 @@
 
 [Übersicht](../../README.md) · [Bedienung](HILFE.md) · [Änderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.59 · Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 · Enhanced 0.2.0-alpha.60 · Spielversion 1002133**.
 
 Core enthält die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergänzt dieselbe Grundlage um die Forge-Oberflächen.
@@ -54,6 +54,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Clan-Sperrfrist | Restzeit für das ausgewählte Mitglied aus bereits bekannten Beitrittsdaten; unbekannte Werte bleiben gekennzeichnet | Clankasse → Schädel-/Gravitonen-/Kryonit-Zuweisung |
 | Reparaturfelder | Spieler, PvE und feindliche Spieler getrennt: Original, leicht/stark reduziert, Kontur; PvP-Felder optional rot | Forge → Anzeige → Kampf & Effekte |
 | Komponenten | Eigene Tasten, Reichweitenmarkierungen, Zahlen-/Kreis-Zeitanzeige | Forge → Anzeige → Komponenten / Forge → Tasten |
+| Tasten & Maus | Suchbarer Editor, zwei Belegungen pro Aktion, direkte Eingabeaufnahme, Konfliktauflösung und Profilübernahme | Forge → Tasten |
 | Kampfansicht | Orbitalschlaghinweise, HP-Warnschwelle, rote Bildschirmränder | Forge → Anzeige → Kampf & Effekte |
 | Remnants | Beutekarten und Variantenbestände, ergänzte Warte-/HP-Anzeigen, lokale Kampfberichte | Remnant-Anzeige / Forge |
 | OTB | Lokale Aktivitätswerte und Warn-Countdown mit Testvorschau | Forge → Anzeige → Widgets |

@@ -333,3 +333,39 @@ Klickfolge direkt.
 Ein **Rechtsklick auf das Forge-Symbol** öffnet den Layout-Tab mit einem zentrierten
 Forge-Fenster bei 100 % als Vorschau. Damit bleibt die Wiederherstellung auch bei
 einer unpraktischen Fenstergröße erreichbar; andere Layouts werden dabei nicht geändert.
+
+
+## Tasten und Maus belegen
+
+Unter **Forge → Tasten** findest du Spielaktionen mit Suche und Kategorien.
+Jede Aktion hat zwei mögliche Belegungen. Klicke eine Belegung an und drücke die
+gewünschte Taste, Maustaste oder eine Mausradrichtung. **Esc** bricht die Aufnahme ab.
+Der Klick zum Starten der Aufnahme zählt nicht als neue Belegung. **×** entfernt
+eine Belegung, **R** stellt die beiden Standardbelegungen dieser Aktion wieder her.
+
+Strg, Umschalt und Alt lassen sich mit Tasten oder Maustasten kombinieren. Eine
+allein belegte Modifikatortaste für eine einmalige Aktion löst beim Loslassen aus;
+beispielsweise öffnet ein kurzes Strg weiterhin Missionen & Meldungen, eine
+Strg-Kombination löst diese Aktion nicht zusätzlich aus. Mausrad eignet sich nur
+für einzelne Aktionen, nicht für gehaltene Bewegung oder Kameraaktionen.
+Zusätzliche Maustasten stehen zur Verfügung, wenn der Maustreiber sie an das Spiel liefert.
+
+Bei Doppelbelegung kannst du **Ersetzen**, **Tauschen** oder **Abbrechen** wählen.
+Tauschen ist nur verfügbar, wenn beide Eingaben zur jeweiligen Aktion passen.
+**Übernehmen** speichert alle Änderungen zusammen. **Verwerfen** oder das Schließen
+des Forge-Fensters verwirft den Entwurf; beim Wechsel zu einem anderen Tab bleibt
+er bis dahin erhalten. **Alle zurücksetzen** stellt zunächst einen Entwurf der
+Standardbelegung her. Unbelegte Aktionen sind über ihre bisherigen Menüknöpfe erreichbar.
+
+Die linke und rechte Spielaktion behalten ihre ursprüngliche Bedeutung abhängig
+vom Ziel und der Spielszene: Auswahl, Fliegen, Doppelklick und Kamera-Ziehen.
+Mausklicks auf Menüs und das Ziehen von Komponenten werden nicht umbelegt.
+Chattexte, Dialoge, der Layout-Editor und die Eingabeaufnahme haben Vorrang vor
+Spielaktionen. Esc und Betriebssystemkombinationen wie Alt+Tab bleiben reserviert.
+Es werden keine Makros, automatischen Wiederholungen oder zusätzlichen Serverabfragen eingerichtet.
+
+Vorhandene Komponentenbelegungen und die Diagnose-Zeitmarke werden übernommen.
+Komponententasten beziehen sich weiterhin auf die sichtbare Position nach dem
+Umsortieren. Die HUD-Beschriftung zeigt die aktive Hauptbelegung kompakt an
+(M1–M5: Maustasten, C/S/A: Strg/Umschalt/Alt); die vollständige Belegung steht im Editor.
+Core verwendet weiterhin seine bisherige Belegung.
