@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.64](docs/releases/0.2.0-alpha.64.md) | Sirius: Sprungradius der Auswahl |
 | [0.2.0-alpha.63](docs/releases/0.2.0-alpha.63.md) | Aufgeräumte Tooltips |
 | [0.2.0-alpha.62](docs/releases/0.2.0-alpha.62.md) | Dauerfeuer über Komponententasten wiederhergestellt |
 | [0.2.0-alpha.61](docs/releases/0.2.0-alpha.61.md) | Stabile Bauplananzeige im Scanner |
