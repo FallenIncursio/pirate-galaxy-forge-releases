@@ -208,10 +208,13 @@ Die Familiennamen Parsec, RDX und ne0n bleiben über die Suche auffindbar.
 
 Der Stern links neben dem Verkauf markiert bei Schiffen das **gesamte Modell**:
 alle Konfigurationen und weitere eigene Exemplare desselben Modells. Bei Drohnen
-bleibt er eine Markierung des Exemplars. Eindeutig zuordenbare Drohnenfavoriten
-bleiben pro Pilot gespeichert, auch bei verschiedenen Leveln desselben Modells.
-Identische Duplikate werden beim Hangarwechsel getrennt wiedererkannt; ohne
-dauerhafte Kennung gilt ihre Markierung weiterhin nur für diese Anmeldung.
+teilen **derselbe Typ und dasselbe Level** dauerhaft einen Stern, auch nach
+Szenenwechsel, erneuter Anmeldung und Updates. Verschiedene Level bleiben getrennt.
+Ein im Hangar beobachteter Levelaufstieg übernimmt den Stern für das neue Level;
+die bisherige Levelgruppe bleibt erhalten. Favoriten sind nach Pilot getrennt.
+Solange die gespeicherten Favoriten noch nicht geladen sind, bleiben Sterne
+kurz deaktiviert. Bei einem Speicherfehler erscheint eine Meldung; die bisherige
+Markierung bleibt erhalten. Vorhandene zuordenbare Favoriten werden übernommen.
 Der Stern neben der Suche zeigt nur Favoriten; **×** leert die Suche.
 
 Drohnen lassen sich nach Wirkung sowie **Noch levelbar** oder **Vollgelevelt**

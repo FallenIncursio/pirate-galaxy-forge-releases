@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.67 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.68 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -47,7 +47,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Scanfenster | MÃ¶gliche blaue/goldene BauplÃ¤ne mit eigenem Bestand, einschlieÃŸlich Sirius-Zuordnung; gemeinsame geprÃ¼fte Dropdaten mit der Fundortsuche; begrenzte Wiederherstellung der Anzeige und manuelle Wiederholung | Forge â†’ Anzeige; Giza/Soris/Amarna ausgeschlossen |
 | Sirius | Bekannte Quarc-Freigabe und Teilezahlen gelber BauplÃ¤ne; Sortierung und Merkliste | Forge â†’ Anzeige â†’ HUD & Grafik |
 | Errungenschaften | Suche, einklappbare Status-/System-/Bereichsfilter und Sortierung; aktive Filter sichtbar, Scrollposition erhalten, goldene Abschlussanzeige | Pilotenprofil â†’ Errungenschaften; unter Anzeige abschaltbar |
-| Hangar | Eigene Schiffe und Drohnen suchen, nach Klasse/Technologiestufe beziehungsweise Wirkung/Level filtern; Schiffsfavoriten fÃ¼r alle Konfigurationen desselben Modells, Drohnenfavoriten pro Exemplar | Hangarlager; Forge â†’ Anzeige â†’ HUD & Grafik |
+| Hangar | Eigene Schiffe und Drohnen suchen, nach Klasse/Technologiestufe beziehungsweise Wirkung/Level filtern; Schiffsfavoriten fÃ¼r alle Konfigurationen desselben Modells, dauerhafte Drohnenfavoriten pro Typ und Level | Hangarlager; Forge â†’ Anzeige â†’ HUD & Grafik |
 | Bossleisten | HP, Effekte, bekannte Itemklasse, Schild-/Schutzreserve, Zielwahl per Klick; KÃ¶nigin auch bei alternativer NamensÃ¼bertragung | Forge â†’ Anzeige â†’ Bossleisten |
 | Bossauftritte | Namen und optionale Musik; Remnants nur XC/SC, auÃŸerdem KÃ¶nigin und Sirius-Bosse | Forge â†’ Anzeige â†’ Kampf & Effekte |
 | Staffel | Erweiterte HP-/Effektanzeige und Schild-/Schutzreserve mit optionalen Prozentwerten | Forge â†’ Anzeige â†’ Kampf & Effekte |

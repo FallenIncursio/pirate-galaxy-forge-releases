@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.68](docs/releases/0.2.0-alpha.68.md) | Zuverlässige Hangar-Favoriten |
 | [0.2.0-alpha.67](docs/releases/0.2.0-alpha.67.md) | Gehaltene Aktionen beim Bedienen von Fenstern |
 | [0.2.0-alpha.66](docs/releases/0.2.0-alpha.66.md) | Gehaltene Komponententasten und offene Aktivierungen |
 | [0.2.0-alpha.65](docs/releases/0.2.0-alpha.65.md) | Baupläne mit mehreren Suchwörtern finden |
