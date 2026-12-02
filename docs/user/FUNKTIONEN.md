@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.68 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.69 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -38,6 +38,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 
 | Bereich | ErgÃ¤nzung | Einstellung / Einstieg |
 | --- | --- | --- |
+| Originalansicht | Temporäre Core-nahe Darstellung mit nativen Ansichten und Effekten; HUD-Layout, gespeicherte Einstellungen und Eingabefixes bleiben erhalten. Nur für die laufende Sitzung, standardmäßig aus. | F9, frei belegbar; Forge → Anzeige → HUD & Grafik |
 | Pinganzeige | Signalbalken und Pingwert ein-/ausblenden; FPS-Anzeige rÃ¼ckt nach, passive Diagnose bleibt aktiv | Forge â†’ Anzeige â†’ HUD & Grafik |
 | Bauplanliste | Mehrwortsuche in beliebiger Reihenfolge, Typ-/Bereichs-/Fortschrittsfilter mit originalen Spielbezeichnungen, eigene Bereiche fÃ¼r Events und RDX/Parsec, optionales automatisches Abhaken vollstÃ¤ndiger BPs; stabile Seiten beim Markieren, Vergleich und Einkaufsplan | Forge â†’ BauplÃ¤ne / AusrÃ¼stung; Anzeige â†’ HUD & Grafik |
 | Bauplanexport | CSV aller gefilterten Treffer, einschlieÃŸlich Teilezahlen, System und Bereich | Forge â†’ BauplÃ¤ne â†’ CSV exportieren |

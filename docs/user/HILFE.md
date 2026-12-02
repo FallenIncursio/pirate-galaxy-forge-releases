@@ -396,3 +396,9 @@ Aktivierungsverlauf mit Aufladungsabbrüchen und Cooldown-Übergängen, ohne
 Roh-Tastendrücke oder Spieleridentitäten.
 
 Core verwendet weiterhin seine bisherige Belegung.
+
+## Originalansicht
+
+**F9** schaltet die temporäre Originalansicht um. Alternativ: **Forge → Anzeige → HUD & Grafik → Originalansicht**. Unter **Tasten → Forge & Diagnose** lässt sich die Aktion auf eine andere Taste oder Maustaste legen. Eine bestehende eigene F9-Belegung wird beim Update nicht überschrieben; in diesem Fall bleibt der Knopf verfügbar.
+
+Die Ansicht blendet Zusatzanzeigen aus und stellt native Fenster sowie originale lokale Effekte und Sounds wieder her. HUD-Größen, Positionen, Chat-Deckkraft, Favoriten und andere gespeicherte Einstellungen bleiben erhalten. Eingabe-/Stabilitätsfixes, Diagnose und Discord-Freigaben bleiben aktiv. Der kleine Forge-Einstieg bleibt erreichbar. Erneutes Umschalten stellt die konfigurierte Ansicht wieder her. Der Modus gilt bis zum Umschalten oder Clientende, auch über Szenenwechsel hinweg. Es bleibt der Enhanced-x64-Client, keine 32-Bit-Emulation.
