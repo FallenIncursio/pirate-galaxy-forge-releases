@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.66 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.67 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -54,7 +54,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Clan-Sperrfrist | Restzeit fÃ¼r das ausgewÃ¤hlte Mitglied aus bereits bekannten Beitrittsdaten; unbekannte Werte bleiben gekennzeichnet | Clankasse â†’ SchÃ¤del-/Gravitonen-/Kryonit-Zuweisung |
 | Reparaturfelder | Spieler, PvE und feindliche Spieler getrennt: Original, leicht/stark reduziert, Kontur; PvP-Felder optional rot | Forge â†’ Anzeige â†’ Kampf & Effekte |
 | Komponenten | Eigene Tasten, Reichweitenmarkierungen, Zahlen-/Kreis-Zeitanzeige | Forge â†’ Anzeige â†’ Komponenten / Forge â†’ Tasten |
-| Tasten & Maus | Suchbarer Editor, zwei Belegungen pro Aktion, direkte Eingabeaufnahme, KonfliktauflÃ¶sung, ProfilÃ¼bernahme und wiederholbare Komponententasten sowie Schutz bei offenen Aktivierungsanfragen | Forge â†’ Tasten |
+| Tasten & Maus | Suchbarer Editor, zwei Belegungen pro Aktion, direkte Eingabeaufnahme, KonfliktauflÃ¶sung, ProfilÃ¼bernahme und wiederholbare Komponententasten sowie Schutz bei offenen Aktivierungsanfragen; gehaltene und neu gedrückte Aktionen bleiben beim Bedienen normaler Fenster und Filter aktiv, Texteingaben und modale Dialoge haben Vorrang | Forge â†’ Tasten |
 | Kampfansicht | Orbitalschlaghinweise, HP-Warnschwelle, rote BildschirmrÃ¤nder | Forge â†’ Anzeige â†’ Kampf & Effekte |
 | Remnants | Beutekarten und VariantenbestÃ¤nde, ergÃ¤nzte Warte-/HP-Anzeigen, lokale Kampfberichte | Remnant-Anzeige / Forge |
 | OTB | Lokale AktivitÃ¤tswerte und Warn-Countdown mit Testvorschau | Forge â†’ Anzeige â†’ Widgets |
