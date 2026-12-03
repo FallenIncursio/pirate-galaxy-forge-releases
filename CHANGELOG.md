@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.72](docs/releases/0.2.0-alpha.72.md) | Ruhiger Himmel mit Bildnachbearbeitung |
 | [0.2.0-alpha.71](docs/releases/0.2.0-alpha.71.md) | Bildqualität und Grafikprofile |
 | [0.2.0-alpha.70](docs/releases/0.2.0-alpha.70.md) | Komponentenfilter im Hangar |
 | [0.2.0-alpha.69](docs/releases/0.2.0-alpha.69.md) | Temporäre Originalansicht |
