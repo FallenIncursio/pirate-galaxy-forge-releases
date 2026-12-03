@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.70 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.71 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -84,3 +84,12 @@ Core enthÃ¤lt keine versteckt aktivierbaren Enhanced-Module.
 KamerabhÃ¤ngige Terrainhelligkeit, einzelne Ruckler sowie weitere native Grafik-/AbsturzfÃ¤lle
 bleiben offene Untersuchungen. Wine/macOS, zusÃ¤tzliche GPUs und LangzeitlÃ¤ufe sind
 keine vollstÃ¤ndig bestÃ¤tigten Plattformabnahmen. Forge ist ein inoffizieller Alpha-Client.
+
+## Enhanced-Bildqualität
+
+Separate Auflösung/Qualität, FPS/VSync, Hintergrundlimit, MSAA, Texturfilter,
+Modelldetails, Schatten, Farben, Renderauflösung, Wasser und Kamerabewegung.
+Alle Seiten verwenden eine gemeinsame Live-Vorschau mit Übernehmen/Verwerfen;
+der Status prüft aktive Rendererwerte und tatsächlich gezeichnete Bildnachbearbeitung.
+Temporale Glättung ist experimentell; DLSS und Raytracing sind nicht verfügbar.
+Einzelheiten und Grenzen stehen in der [Enhanced-Hilfe](HILFE.md).

@@ -10,6 +10,40 @@ Widgets sowie Meldungen & Discord geordnet. **Übernehmen** speichert den Entwur
 **Verwerfen** oder Schließen verwirft ungespeicherte Änderungen. Hinweise an den
 Bedienelementen erklären den jeweiligen Umfang.
 
+## Bildqualität
+
+**Anzeige → Bildqualität** bietet Bildschirm, Qualität, Farben und Effekte.
+Der Status zeigt, ob der Renderer die Werte übernommen hat; bei einem Fehler
+bleibt dieser sichtbar und wird im lokalen Diagnosebericht erfasst.
+Spielvorgabe erhält die nativen Einstellungen. Qualitätsprofile setzen MSAA,
+Texturfilter, Modelldetails und Schatten gemeinsam; einzelne Werte bleiben anpassbar.
+Alle Seiten zeigen Änderungen als ungespeicherte Live-Vorschau, einschließlich
+FPS und VSync. **Übernehmen** speichert; **Verwerfen** oder Schließen stellt den
+gespeicherten Stand wieder her. Schnelle Reglerbewegungen werden kurz zusammengefasst.
+Forge sperrt die von der Vorschau gesteuerten nativen Qualitäts- bzw. Auflösungsfelder.
+**Spielvorgabe** gibt diese wieder frei. Fensteränderungen müssen innerhalb von
+15 Sekunden bestätigt werden, andernfalls wird die vorherige Anzeige wiederhergestellt.
+Bei D3D9 kann VSync dafür das Renderfenster kurz neu aufbauen.
+
+Helligkeit, Kontrast, Farbsättigung und Nachschärfung verändern nur das 3D-Bild.
+Renderauflösung 150 % berechnet 2,25-mal so viele Bildpunkte,
+200 % viermal so viele. Die HUD-Auflösung bleibt erhalten. Höhere Werte benötigen
+mehr GPU-Zeit und Grafikspeicher. Wasserreflexionen besitzen eine begrenzte
+Aktualisierungsrate; der native Schutz gegen häufigere Berechnungen bleibt bestehen.
+Die Dämpfung heller Effekte reduziert helle Bildwerte, sie erkennt keine Blitze.
+Schatten benötigen eine Szene mit Schatten; Modelldetails steuern vorhandene
+Detailstufen entfernter Modelle. Texturfilter wirken besonders auf schräge Flächen.
+Die Diagnose protokolliert die letzten Änderungen und die tatsächlichen Rendererwerte.
+
+Die temporale Glättung ist **experimentell**: begrenzte Historie ohne
+Objekt-Bewegungsvektoren, deshalb sind Nachzieheffekte möglich. Bei Kamerabewegung
+wird die Historie verworfen. **DLSS und Raytracing sind nicht implementiert**;
+die Oberfläche nennt die fehlenden technischen Voraussetzungen. D3D9 kann
+MSAA und diese Bildnachbearbeitung nicht kombinieren: MSAA bleibt erhalten,
+die Bildnachbearbeitung pausiert mit Hinweis. D3D11 unterstützt die Kombination.
+Die Originalansicht neutralisiert Farbkorrektur, Schärfung, temporale Glättung
+und Highlight-Dämpfung vorübergehend; die gespeicherten Werte bleiben erhalten.
+
 ## Diagnose im Spiel
 
 **Diagnose** steht direkt links neben **Updates**. Die linke Navigation führt zu
