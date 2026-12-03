@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.73](docs/releases/0.2.0-alpha.73.md) | Rettungsmeldung und Wiederbelebung |
 | [0.2.0-alpha.72](docs/releases/0.2.0-alpha.72.md) | Ruhiger Himmel mit Bildnachbearbeitung |
 | [0.2.0-alpha.71](docs/releases/0.2.0-alpha.71.md) | Bildqualität und Grafikprofile |
 | [0.2.0-alpha.70](docs/releases/0.2.0-alpha.70.md) | Komponentenfilter im Hangar |
