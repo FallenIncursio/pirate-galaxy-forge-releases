@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.75](docs/releases/0.2.0-alpha.75.md) | Herstellervergleich und Kompatibilitätsdiagnose |
 | [0.2.0-alpha.74](docs/releases/0.2.0-alpha.74.md) | Locator-Drohnen und Kartenortung |
 | [0.2.0-alpha.73](docs/releases/0.2.0-alpha.73.md) | Rettungsmeldung und Wiederbelebung |
 | [0.2.0-alpha.72](docs/releases/0.2.0-alpha.72.md) | Ruhiger Himmel mit Bildnachbearbeitung |

@@ -61,7 +61,12 @@ und Highlight-Dämpfung vorübergehend; die gespeicherten Werte bleiben erhalten
   **Aufnahme beenden** und anschließend **Bericht öffnen** wählen.
 - **Berichte** bietet den bereinigten ZIP-Bericht, die letzte Ruckleraufnahme
   und den Diagnoseordner. Der ZIP-Bericht führt Zeitmarken, Version, Renderer und
-  den Aufnahmekontext zusammen. Die Dateien bleiben lokal.
+  den Aufnahmekontext zusammen. Die Dateien bleiben lokal. Darunter stehen die
+  installierte Spielbasis, Forge-Version, Java, Renderer und die datierte
+  Herstellerreferenz. Die Anzeige prüft lokale Voraussetzungen; sie bestätigt
+  keine Verbindung zum Spielserver. Der ZIP-Bericht ergänzt `compatibility.txt`.
+  Bei der Gerätekennung wird nur angezeigt, ob eine lokale Datei vorhanden ist;
+  Kennungsinhalt, Schlüssel und Fingerprints werden nicht ausgelesen oder exportiert.
 
 Für Startprobleme und ein eingefrorenes Spiel ist die Diagnose im Starter
 erreichbar. [Diagnoseanleitung](DIAGNOSE.md).
