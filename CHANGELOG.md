@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.77](docs/releases/0.2.0-alpha.77.md) | Schlankere Bildqualitätsprüfung und Langzeitdiagnose |
 | [0.2.0-alpha.76](docs/releases/0.2.0-alpha.76.md) | Herstellerreferenz und Downloadhost aktualisiert |
 | [0.2.0-alpha.75](docs/releases/0.2.0-alpha.75.md) | Herstellervergleich und Kompatibilitätsdiagnose |
 | [0.2.0-alpha.74](docs/releases/0.2.0-alpha.74.md) | Locator-Drohnen und Kartenortung |

@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.76 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.77 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -100,3 +100,8 @@ Folgeaufträge an Dosen-/Wiederbelebungsgrenzen. Rettungskosten, Ziele und
 Abklingzeiten bleiben serverseitig bestimmt.
 
 Enhanced zeigt unter Diagnose → Berichte lokale Kompatibilitätsdaten und eine datierte Herstellerreferenz. Spielbasis, Forge-Version, Java und Renderer werden getrennt ausgewiesen; Gerätekennungen und Schlüssel werden nicht exportiert. Die Anzeige bestätigt keine Spielserver-Verbindung.
+
+Enhanced prüft die Bildqualität pro Frame über wiederverwendete Zahlenpuffer.
+Unter **Forge → Diagnose → Aufnahmen** steht eine freiwillige **Langzeitaufnahme · 90 min**
+für FPS-, Speicher- und Ressourcenverläufe bereit; kurze Ruckleraufnahmen können
+parallel laufen. Der schleichende Erebos-FPS-Abfall bleibt bis zur Langzeitabnahme offen.

@@ -42,6 +42,16 @@ Enhanced bietet zusätzlich **Forge → Diagnose** im Spiel. Ein einzelner hoher
 Heapwert oder ein Java-Fehlereintrag belegt noch keine Ursache für einen FPS-Abfall
 oder einen nativen Absturz. Screenshots und Aufnahmen ergänzen den Bericht.
 
+Für einen schleichenden FPS-Abfall bietet Enhanced unter **Diagnose → Aufnahmen**
+die **Langzeitaufnahme · 90 min**. Sie erfasst einmal pro Sekunde Leistung und
+Speicher. **Fehler markieren** hält den Zeitpunkt fest; **Ruckler · 30 s** kann
+parallel Details aufnehmen. **Aufnahme beenden** stoppt beide Aufnahmen. Unter
+**Berichte → Bereinigten Bericht speichern** wird der lokale Verlauf exportiert;
+die kurzen Rucklerdateien bleiben über **Letzte Ruckleraufnahme öffnen** erreichbar.
+Es erfolgt kein automatischer Upload. Für einen Vergleich nach Möglichkeit
+dieselben Einstellungen nutzen und anschließend den Wechsel in den Orbit markieren.
+Ein hoher Heapwert allein beweist kein Speicherleck.
+
 Bei Grafikaufnahmen erfasst die gemeinsame Diagnose begrenzte Zustände aktiver
 normaler Blasterschüsse: Größe, Richtung, Sichtbarkeitsgrenzen und letzte Übergabe
 an den Renderer. Das belegt noch keine tatsächlich sichtbaren Bildpunkte.
