@@ -436,3 +436,32 @@ Core verwendet weiterhin seine bisherige Belegung.
 **F9** schaltet die temporäre Originalansicht um. Alternativ: **Forge → Anzeige → HUD & Grafik → Originalansicht**. Unter **Tasten → Forge & Diagnose** lässt sich die Aktion auf eine andere Taste oder Maustaste legen. Eine bestehende eigene F9-Belegung wird beim Update nicht überschrieben; in diesem Fall bleibt der Knopf verfügbar.
 
 Die Ansicht blendet Zusatzanzeigen aus und stellt native Fenster sowie originale lokale Effekte und Sounds wieder her. HUD-Größen, Positionen, Chat-Deckkraft, Favoriten und andere gespeicherte Einstellungen bleiben erhalten. Eingabe-/Stabilitätsfixes, Diagnose und Discord-Freigaben bleiben aktiv. Der kleine Forge-Einstieg bleibt erreichbar. Erneutes Umschalten stellt die konfigurierte Ansicht wieder her. Der Modus gilt bis zum Umschalten oder Clientende, auch über Szenenwechsel hinweg. Es bleibt der Enhanced-x64-Client, keine 32-Bit-Emulation.
+
+
+## Locator-Drohnen und Geschenkortung
+
+Unter **Anzeige → Widgets** schaltest du **Locator-Drohnen: Schnellansicht** und
+**Locator-Drohnen: Kartenortung** getrennt ein. Beide beginnen ausgeschaltet.
+Position und Größe des Widgets sind unter **Layout → Locator-Drohnen** anpassbar;
+dort gibt es auch ohne ausgerüstete Ortungsdrohne eine gekennzeichnete Vorschau.
+
+Die Zeilen zeigen Originalsymbol, Slotnummer, Level und die letzte gemeldete
+Entfernung samt Alter. Grün bedeutet unter 3.000, Orange 3.000–6.500, Rot über
+6.500 Distanzeinheiten. Der Distanzbalken reicht bis 10.000 Einheiten. Ein Klick
+wechselt nach bestätigter Deaktivierung zur anderen Ortungsdrohne. Ein Klick auf
+die aktive Drohne schaltet sie aus. Bei fehlender Bestätigung wird abgebrochen;
+es gibt keine automatischen Wiederholungen. Andere Drohnentypen bleiben erhalten.
+
+Der Countdown ist der **erwartete nächste Scan**, keine Aktivierungssperre.
+Nach einem Wechsel wartet die Zuordnung ein vollständiges Scanintervall ab.
+Für die Kartenortung drei ausreichend getrennte Positionen in einem Dreieck
+anfliegen, dort mindestens drei Sekunden anhalten und jeweils einen Scan abwarten.
+Ein Kreis zeigt die erste Messung; zwei mögliche Positionen tragen `?`; eine
+berechnete Position trägt Drohnennummer, `~` und Unsicherheitskreis. Vom Spiel
+gemeldete Zielkoordinaten haben Vorrang. Schlechte Messgeometrie oder mehrdeutige
+aktive Drohnen ergeben keine angeblich sichere Position.
+
+**Messungen zurücksetzen** beginnt eine neue Ortung. Alte Messungen verfallen;
+Szenen-/Pilotenwechsel und Relog verwerfen sie. Die Originalansicht blendet die
+Zusatzanzeigen aus. Das Feature aktiviert kein Event und erzeugt keine neuen
+Scanabfragen. Der echte Eventbetrieb muss noch ingame abgenommen werden.

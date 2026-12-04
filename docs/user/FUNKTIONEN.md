@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.73 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.74 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -68,6 +68,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Meldungen | Native PG-Leiste, Alle / Nur wichtige, Testmeldung | Forge â†’ Anzeige â†’ Meldungen & Discord |
 | Anpassung | Statusfarben, eigene Sounds/Musik und lokale Antriebsspuren | Forge â†’ Anzeige / Audio / Antrieb |
 | Legierungen | 27 Legierungen mit Familien-/Farbfilter vergleichen und vorÃ¼bergehend oder dauerhaft nur lokal am eigenen Schiff anzeigen | Forge â†’ Legierungen |
+| Locator-Drohnen | Optionales Widget mit Originalsymbolen, Distanzfarben und erwartetem Scanintervall; bestätigter manueller Wechsel und lokale Kartenortung mit Unsicherheit. Event-Ingame-Abnahme noch ausstehend | Forge → Anzeige → Widgets; Layout → Locator-Drohnen |
 
 Die Originalhilfe bleibt in Core erhalten. Enhanced verwendet den Forge-Einstieg.
 Core enthÃ¤lt keine versteckt aktivierbaren Enhanced-Module.
