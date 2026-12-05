@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.77 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.78 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -90,6 +90,9 @@ keine vollstÃ¤ndig bestÃ¤tigten Plattformabnahmen. Forge ist ein inoffiziell
 
 Separate Auflösung/Qualität, FPS/VSync, Hintergrundlimit, MSAA, Texturfilter,
 Modelldetails, Schatten, Farben, Renderauflösung, Wasser und Kamerabewegung.
+Bei Modelldetails hält **Ultra (Original)** die originalen hohen Detailstufen länger
+sichtbar als **Hoch**; dabei kann die Grafiklast steigen. **Spielvorgabe** folgt
+weiterhin den Spieleinstellungen. Bestehende Auswahlen bleiben erhalten.
 Alle Seiten verwenden eine gemeinsame Live-Vorschau mit Übernehmen/Verwerfen;
 der Status prüft aktive Rendererwerte und tatsächlich gezeichnete Bildnachbearbeitung.
 Temporale Glättung ist experimentell; DLSS und Raytracing sind nicht verfügbar.
@@ -102,6 +105,8 @@ Abklingzeiten bleiben serverseitig bestimmt.
 Enhanced zeigt unter Diagnose → Berichte lokale Kompatibilitätsdaten und eine datierte Herstellerreferenz. Spielbasis, Forge-Version, Java und Renderer werden getrennt ausgewiesen; Gerätekennungen und Schlüssel werden nicht exportiert. Die Anzeige bestätigt keine Spielserver-Verbindung.
 
 Enhanced prüft die Bildqualität pro Frame über wiederverwendete Zahlenpuffer.
+Unveränderte Forge-Tabs verwenden ihre bereits ermittelte Schriftanpassung erneut;
+häufige Layout-Geometrieabfragen vermeiden temporäre Java-Hilfsobjekte.
 Unter **Forge → Diagnose → Aufnahmen** steht eine freiwillige **Langzeitaufnahme · 90 min**
 für FPS-, Speicher- und Ressourcenverläufe bereit; kurze Ruckleraufnahmen können
 parallel laufen. Der schleichende Erebos-FPS-Abfall bleibt bis zur Langzeitabnahme offen.

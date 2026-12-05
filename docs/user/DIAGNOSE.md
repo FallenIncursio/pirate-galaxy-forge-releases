@@ -52,6 +52,10 @@ Es erfolgt kein automatischer Upload. Für einen Vergleich nach Möglichkeit
 dieselben Einstellungen nutzen und anschließend den Wechsel in den Orbit markieren.
 Ein hoher Heapwert allein beweist kein Speicherleck.
 
+Enhanced ergänzt im Layoutbericht Zähler für Tab-Anpassungen, wiederverwendete
+Ergebnisse, Textmessungen, neu erkannte Fenster und Geometrieabfragen. Sie helfen,
+UI-Arbeit bei Ruckleraufnahmen einzuordnen; allein belegen sie keine Rucklerursache.
+
 Bei Grafikaufnahmen erfasst die gemeinsame Diagnose begrenzte Zustände aktiver
 normaler Blasterschüsse: Größe, Richtung, Sichtbarkeitsgrenzen und letzte Übergabe
 an den Renderer. Das belegt noch keine tatsächlich sichtbaren Bildpunkte.
