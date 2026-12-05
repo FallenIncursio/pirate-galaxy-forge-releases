@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.81 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.82 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -38,38 +38,39 @@ Fehler in jeder Version des 32-Bit-Originals.
 
 | Bereich | ErgÃ¤nzung | Einstellung / Einstieg |
 | --- | --- | --- |
-| Originalansicht | Temporäre Core-nahe Darstellung mit nativen Ansichten und Effekten; HUD-Layout, gespeicherte Einstellungen und Eingabefixes bleiben erhalten. Nur für die laufende Sitzung, standardmäßig aus. | F9, frei belegbar; Forge → Anzeige → HUD & Grafik |
-| Pinganzeige | Signalbalken und Pingwert ein-/ausblenden; FPS-Anzeige rÃ¼ckt nach, passive Diagnose bleibt aktiv | Forge â†’ Anzeige â†’ HUD & Grafik |
-| Bauplanliste | Mehrwortsuche in beliebiger Reihenfolge, Typ-/Bereichs-/Fortschrittsfilter mit originalen Spielbezeichnungen, eigene Bereiche fÃ¼r Events und RDX/Parsec, optionales automatisches Abhaken vollstÃ¤ndiger BPs; stabile Seiten beim Markieren, Vergleich und Einkaufsplan | Forge â†’ BauplÃ¤ne / AusrÃ¼stung; Anzeige â†’ HUD & Grafik |
+| Anzeige-Einstellungen | Acht Themenbereiche, Suche über alle Optionen, ausklappbare Details und gemeinsame Übernehmen-/Verwerfen-Fußzeile für Grafik und Anzeige; bestehende Werte bleiben erhalten | Forge → Anzeige |
+| Originalansicht | Temporäre Core-nahe Darstellung mit nativen Ansichten und Effekten; HUD-Layout, gespeicherte Einstellungen und Eingabefixes bleiben erhalten. Nur für die laufende Sitzung, standardmäßig aus. | F9, frei belegbar; Forge → Anzeige → HUD & Widgets |
+| Pinganzeige | Signalbalken und Pingwert ein-/ausblenden; FPS-Anzeige rÃ¼ckt nach, passive Diagnose bleibt aktiv | Forge â†’ Anzeige â†’ HUD & Widgets |
+| Bauplanliste | Mehrwortsuche in beliebiger Reihenfolge, Typ-/Bereichs-/Fortschrittsfilter mit originalen Spielbezeichnungen, eigene Bereiche fÃ¼r Events und RDX/Parsec, optionales automatisches Abhaken vollstÃ¤ndiger BPs; stabile Seiten beim Markieren, Vergleich und Einkaufsplan | Forge â†’ BauplÃ¤ne / AusrÃ¼stung; Anzeige â†’ Spielkomfort |
 | Bauplanexport | CSV aller gefilterten Treffer, einschlieÃŸlich Teilezahlen, System und Bereich | Forge â†’ BauplÃ¤ne â†’ CSV exportieren |
 | Layout-Editor | Forge-Fenster, fÃ¼nf Forge-Anzeigen und sieben native Standardbereiche und Kurzmeldungen sowie Bossleiste und Boss-/Staffel-/Remnant-Zusatzfenster anordnen; Chatleisten-Deckkraft, Suche/Kategorien, individuelle GrÃ¶ÃŸe mit originalen Icons, gekoppelte SeitenmenÃ¼s, Vorschau, Ãœbernehmen/Verwerfen und bestehende Widget-Sperren | Forge â†’ Layout |
-| Karten-Zielmarkierung | GrÃ¼nes originales Missionsziel-Symbol am anvisierten Gegner auf der groÃŸen Planetenkarte; standardmÃ¤ÃŸig ein, abschaltbar; GrÃ¶ÃŸe von 50â€“150 % einstellbar | Forge â†’ Anzeige â†’ HUD & Grafik |
+| Karten-Zielmarkierung | GrÃ¼nes originales Missionsziel-Symbol am anvisierten Gegner auf der groÃŸen Planetenkarte; standardmÃ¤ÃŸig ein, abschaltbar; GrÃ¶ÃŸe von 50â€“150 % einstellbar | Forge â†’ Anzeige â†’ Karte & Navigation |
 | Bauplan-Fundorte | Planet/System, Gegner, bekannte Level und Kartenbereiche mit Gegnerbildern | Forge â†’ BauplÃ¤ne â†’ Fundorte |
 | Scanfenster | MÃ¶gliche blaue/goldene BauplÃ¤ne mit eigenem Bestand, einschlieÃŸlich Sirius-Zuordnung; gemeinsame geprÃ¼fte Dropdaten mit der Fundortsuche; begrenzte Wiederherstellung der Anzeige und manuelle Wiederholung | Forge â†’ Anzeige; Giza/Soris/Amarna ausgeschlossen |
-| Sirius | Bekannte Quarc-Freigabe und Teilezahlen gelber BauplÃ¤ne; Sortierung und Merkliste | Forge â†’ Anzeige â†’ HUD & Grafik |
+| Sirius | Bekannte Quarc-Freigabe und Teilezahlen gelber BauplÃ¤ne; Sortierung und Merkliste | Forge â†’ Anzeige â†’ Karte & Navigation |
 | Errungenschaften | Suche, einklappbare Status-/System-/Bereichsfilter und Sortierung; aktive Filter sichtbar, Scrollposition erhalten, goldene Abschlussanzeige | Pilotenprofil â†’ Errungenschaften; unter Anzeige abschaltbar |
-| Hangar | Eigene Schiffe und Drohnen suchen, nach Klasse/Technologiestufe beziehungsweise Wirkung/Level filtern; Modell-Komponenten mit originalen Icons und kombinierbarer Auswahl (ohne Zusatzslot, unabhängig von eingebauter Ausrüstung); Schiffsfavoriten fÃ¼r alle Konfigurationen desselben Modells, dauerhafte Drohnenfavoriten pro Typ und Level | Hangarlager; Forge â†’ Anzeige â†’ HUD & Grafik |
+| Hangar | Eigene Schiffe und Drohnen suchen, nach Klasse/Technologiestufe beziehungsweise Wirkung/Level filtern; Modell-Komponenten mit originalen Icons und kombinierbarer Auswahl (ohne Zusatzslot, unabhängig von eingebauter Ausrüstung); Schiffsfavoriten fÃ¼r alle Konfigurationen desselben Modells, dauerhafte Drohnenfavoriten pro Typ und Level | Hangarlager; Forge â†’ Anzeige â†’ Spielkomfort |
 | Bossleisten | HP, Effekte, bekannte Itemklasse, Schild-/Schutzreserve, Zielwahl per Klick; KÃ¶nigin auch bei alternativer NamensÃ¼bertragung | Forge â†’ Anzeige â†’ Bossleisten |
 | Remnant-Fähigkeiten | Optional gemerkte, eindeutig beobachtete Fähigkeiten als zunächst eingeklappte Iconleiste unter den Lebenspunkten; Namen im Tooltip, keine Zeitangaben | Forge → Anzeige → Bossleisten |
-| Bossauftritte | Namen und optionale Musik; Remnants nur XC/SC, auÃŸerdem KÃ¶nigin und Sirius-Bosse | Forge â†’ Anzeige â†’ Kampf & Effekte |
-| Staffel | Erweiterte HP-/Effektanzeige und Schild-/Schutzreserve mit optionalen Prozentwerten | Forge â†’ Anzeige â†’ Kampf & Effekte |
+| Bossauftritte | Namen und optionale Musik; Remnants nur XC/SC, auÃŸerdem KÃ¶nigin und Sirius-Bosse | Forge â†’ Anzeige â†’ Bossleisten |
+| Staffel | Erweiterte HP-/Effektanzeige und Schild-/Schutzreserve mit optionalen Prozentwerten | Forge â†’ Anzeige â†’ Kampf & Staffel |
 | Clan-Sperrfrist | Restzeit fÃ¼r das ausgewÃ¤hlte Mitglied aus bereits bekannten Beitrittsdaten; unbekannte Werte bleiben gekennzeichnet | Clankasse â†’ SchÃ¤del-/Gravitonen-/Kryonit-Zuweisung |
-| Reparaturfelder | Spieler, PvE und feindliche Spieler getrennt: Original, leicht/stark reduziert, Kontur; PvP-Felder optional rot | Forge â†’ Anzeige â†’ Kampf & Effekte |
+| Reparaturfelder | Spieler, PvE und feindliche Spieler getrennt: Original, leicht/stark reduziert, Kontur; PvP-Felder optional rot | Forge â†’ Anzeige â†’ Kampf & Staffel |
 | Komponenten | Eigene Tasten, Reichweitenmarkierungen, Zahlen-/Kreis-Zeitanzeige | Forge â†’ Anzeige â†’ Komponenten / Forge â†’ Tasten |
 | Tasten & Maus | Suchbarer Editor, zwei Belegungen pro Aktion, direkte Eingabeaufnahme, KonfliktauflÃ¶sung, ProfilÃ¼bernahme und wiederholbare Komponententasten sowie Schutz bei offenen Aktivierungsanfragen; gehaltene und neu gedrückte Aktionen bleiben beim Bedienen normaler Fenster und Filter aktiv, Texteingaben und modale Dialoge haben Vorrang | Forge â†’ Tasten |
-| Kampfansicht | Orbitalschlaghinweise, HP-Warnschwelle, rote BildschirmrÃ¤nder | Forge â†’ Anzeige â†’ Kampf & Effekte |
+| Kampfansicht | Orbitalschlaghinweise, HP-Warnschwelle, rote BildschirmrÃ¤nder | Forge â†’ Anzeige â†’ Kampf & Staffel |
 | Remnants | Beutekarten und VariantenbestÃ¤nde, ergÃ¤nzte Warte-/HP-Anzeigen, lokale Kampfberichte | Remnant-Anzeige / Forge |
-| OTB | Lokale AktivitÃ¤tswerte und Warn-Countdown mit Testvorschau | Forge â†’ Anzeige â†’ Widgets |
-| Gravitonen | Beobachteter Drop oder geschÃ¤tzter Countdown im sechsten Slot | Forge â†’ Anzeige â†’ Widgets |
-| Reisekosten | NÃ¤chster niedrigerer Hypersprungpreis mit Countdown und gÃ¼ltigem Mitgliedschaftsrabatt | Reisefenster; Forge â†’ Anzeige â†’ HUD & Grafik |
-| Sammeln | GroÃŸe Energiekugel markieren, Kryonitstatistik, Drohnen-LevelzeitschÃ¤tzung | Forge â†’ Anzeige â†’ Widgets |
-| Kriegswertung | KW-Tracker, letzte Gutschriften, Kategorien, Verlauf und CSV | Forge â†’ Anzeige â†’ Widgets |
+| OTB | Lokale AktivitÃ¤tswerte und Warn-Countdown mit Testvorschau | Forge â†’ Anzeige â†’ HUD & Widgets |
+| Gravitonen | Beobachteter Drop oder geschÃ¤tzter Countdown im sechsten Slot | Forge â†’ Anzeige â†’ HUD & Widgets |
+| Reisekosten | NÃ¤chster niedrigerer Hypersprungpreis mit Countdown und gÃ¼ltigem Mitgliedschaftsrabatt | Reisefenster; Forge â†’ Anzeige â†’ Karte & Navigation |
+| Sammeln | GroÃŸe Energiekugel markieren, Kryonitstatistik, Drohnen-LevelzeitschÃ¤tzung | Forge â†’ Anzeige â†’ HUD & Widgets / Spielkomfort |
+| Kriegswertung | KW-Tracker, letzte Gutschriften, Kategorien, Verlauf und CSV | Forge â†’ Anzeige â†’ HUD & Widgets |
 | Updates | Lokale Releasehistorie mit Datum, Versionsreihen und Seitenwechsel; leuchtendes F und einmalige PG-Meldung bei ungelesenen Neuigkeiten | Forge â†’ Updates; Anzeige â†’ Meldungen & Discord |
 | Discord-AktivitÃ¤t | Aktive Mission, StaffelgrÃ¶ÃŸe, Teilnahme an einer Orbitalen Schlacht und optionales Planeten- oder Systembild mit Vorschau und getrennten Freigaben | Forge â†’ Anzeige â†’ Meldungen & Discord |
 | Meldungen | Native PG-Leiste, Alle / Nur wichtige, Testmeldung | Forge â†’ Anzeige â†’ Meldungen & Discord |
 | Anpassung | Statusfarben, eigene Sounds/Musik und lokale Antriebsspuren | Forge â†’ Anzeige / Audio / Antrieb |
 | Legierungen | 27 Legierungen mit Familien-/Farbfilter vergleichen und vorÃ¼bergehend oder dauerhaft nur lokal am eigenen Schiff anzeigen | Forge â†’ Legierungen |
-| Locator-Drohnen | Optionales Widget mit Originalsymbolen, Distanzfarben und erwartetem Scanintervall; bestätigter manueller Wechsel und lokale Kartenortung mit Unsicherheit. Event-Ingame-Abnahme noch ausstehend | Forge → Anzeige → Widgets; Layout → Locator-Drohnen |
+| Locator-Drohnen | Optionales Widget mit Originalsymbolen, Distanzfarben und erwartetem Scanintervall; bestätigter manueller Wechsel und lokale Kartenortung mit Unsicherheit. Event-Ingame-Abnahme noch ausstehend | Forge → Anzeige → HUD & Widgets / Karte & Navigation; Layout → Locator-Drohnen |
 
 Die Originalhilfe bleibt in Core erhalten. Enhanced verwendet den Forge-Einstieg.
 Core enthÃ¤lt keine versteckt aktivierbaren Enhanced-Module.

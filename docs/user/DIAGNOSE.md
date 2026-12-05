@@ -126,3 +126,14 @@ Der Enhanced-Export enthält `mining-assignments.txt`: Anzahl bestätigter, erle
 abgelehnter und ungeklärter Vorgänge sowie lokaler Sperren und Fehler. Beide Editionen
 halten Zustandswechsel in der Laufzeitdiagnose fest. Das lokale Auftragsjournal mit
 Identitäten wird nicht exportiert. Zusätzliche Serverabfragen und Wiederholungen: keine.
+
+## Anzeige-Einstellungen (Enhanced)
+
+`display-settings.txt` enthält einen auf dem HUD-Thread erfassten Zustandsauszug:
+Anzahl der Kategorien, Einträge, sichtbaren Zeilen, Listenaufbauten und noch nicht
+übernommenen Werte sowie aktive Suche/Bildschirmbestätigung. Inhaltshöhe,
+Innenhöhe, Innenabstand, Vorschauart und Scrollbedarf helfen bei Layoutfehlern; die Höhen beziehen sich
+auf den logischen Aufbau vor der HUD-Skalierung. Suchtexte und
+Profilwerte werden nicht aufgenommen. Bei geschlossenem Dialog steht dort nur
+`open=false`. `image-quality.txt` bleibt für Rendererwerte und die Grafikvorschau
+zuständig. Die neue Menüstruktur erzeugt keine zusätzlichen Serverabfragen.

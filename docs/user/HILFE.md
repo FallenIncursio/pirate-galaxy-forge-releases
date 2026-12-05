@@ -5,14 +5,35 @@
 ## Forge öffnen und Einstellungen übernehmen
 
 Der **F-/Forge-Knopf** in der oberen Menüleiste öffnet den Dialog.
-Unter **Anzeige** sind die Optionen nach HUD & Grafik, Komponenten, Kampf & Effekte,
-Widgets sowie Meldungen & Discord geordnet. **Übernehmen** speichert den Entwurf;
-**Verwerfen** oder Schließen verwirft ungespeicherte Änderungen. Hinweise an den
-Bedienelementen erklären den jeweiligen Umfang.
+Unter **Anzeige** findest du acht Bereiche: **Grafik & Leistung**, **HUD & Widgets**,
+**Karte & Navigation**, **Komponenten**, **Kampf & Staffel**, **Bossleisten**,
+**Spielkomfort** sowie **Meldungen & Discord**. Die Suche durchsucht alle Bereiche,
+auch eingeklappte Details. Mehrere Wörter lassen sich kombinieren; beispielsweise
+„Remnant Fähigkeiten“ oder „Ultra“. Die Ergebnisliste scrollt, Suche und Fußzeile
+bleiben erreichbar. Selten benötigte Details lassen sich mit **+ / −** ausklappen.
+Der markierte Bereich links zeigt, wo du bist. Fette Abschnittstitel mit klaren Innenabständen
+gliedern die Einstellungen; eine Scrollleiste erscheint nur, wenn der Inhalt nicht
+vollständig hineinpasst. **Layout …** am Abschnittstitel öffnet Position und Größe
+des zugehörigen Elements. Kleine **Vorschau**-Knöpfe stehen direkt bei der jeweiligen
+Einstellung, bei wenig Platz darunter. **Originalansicht · nur diese Sitzung**
+wirkt sofort und speichert keine dauerhafte Änderung.
+
+OTB-, Gravitonen- und Discord-Vorschauen verwenden dieselben Spielbuttons und
+dieselbe Fußzeile. **Zurück** kehrt zur vorherigen Scrollposition zurück. Die
+Discord-Vorschau zeigt ein Beispiel deiner Auswahl; die Einstellungen stehen
+einmalig unter **Meldungen & Discord**. Vorschauen selbst speichern keine Werte.
+
+**Übernehmen** und **Verwerfen** gelten gemeinsam für alle Anzeige- und Grafikänderungen.
+Die Fußzeile zählt noch nicht übernommene Werte. Ein Bereichswechsel oder eine Suche
+behält deinen Entwurf; Schließen verwirft ihn. Abhängige Optionen bleiben sichtbar,
+sind bei ausgeschalteter Hauptfunktion aber nicht bedienbar. Ihr gespeicherter Wert
+bleibt erhalten. Vorschau- und Layoutknöpfe stehen direkt bei der jeweiligen Funktion.
+Layoutänderungen werden weiterhin im Layout-Editor übernommen.
 
 ## Bildqualität
 
-**Anzeige → Bildqualität** bietet Bildschirm, Qualität, Farben und Effekte.
+**Anzeige → Grafik & Leistung** bündelt Bildschirm, FPS/VSync und Bildqualität.
+**Farben und weitere Grafikoptionen** enthält die ausklappbaren Detailregler.
 Der Status zeigt, ob der Renderer die Werte übernommen hat; bei einem Fehler
 bleibt dieser sichtbar und wird im lokalen Diagnosebericht erfasst.
 Spielvorgabe erhält die nativen Einstellungen. Qualitätsprofile setzen MSAA,
@@ -73,7 +94,7 @@ erreichbar. [Diagnoseanleitung](DIAGNOSE.md).
 
 ## HUD und Komponentenzeiten
 
-Unter **Anzeige → HUD & Grafik** stehen HUD-Größe und Leistungsanzeige.
+Unter **Anzeige → HUD & Widgets** stehen HUD-Größe und Leistungsanzeige.
 FPS und Ping erscheinen unten rechts. Die ursprünglichen Spieleinstellungen
 behalten Sprache, Auflösung, Grafikqualität und Lautstärke.
 
@@ -102,7 +123,7 @@ Während eines interplanetaren Flugs zeigt die zusätzliche Zeile neben dem
 Energiepreis den nächsten niedrigeren Hypersprungpreis und die verbleibende
 Wartezeit. Gültige Mitgliedschaftsrabatte werden berücksichtigt. Bei kostenlosen
 Sprüngen oder fehlender Zeitbasis wird die Zeile ausgeblendet.
-**Forge → Anzeige → HUD & Grafik → Reisekosten-Vorschau** schaltet sie ein oder aus.
+**Forge → Anzeige → Karte & Navigation → Reisekosten-Vorschau** schaltet sie ein oder aus.
 Der Hypersprung wird weiterhin ausschließlich über den ursprünglichen Knopf ausgelöst.
 
 ## Baupläne, Fundorte und CSV
@@ -118,7 +139,7 @@ Auf dem passenden Planeten lässt sich ein Suchziel auf der Karte vormerken.
 **Hier erhältlich** kombiniert den aktuellen Ort mit den übrigen Filtern.
 
 Bestätigte vollständige Baupläne werden bei der vorhandenen Profilaktualisierung
-automatisch von der Merkliste entfernt. **Anzeige → HUD & Grafik → Vollständige BPs
+automatisch von der Merkliste entfernt. **Anzeige → Spielkomfort → Vollständige BPs
 automatisch abhaken** schaltet dies aus oder ein. Ungeklärte Sammelstände bleiben
 markiert, der Einkaufsplan bleibt erhalten. Bei wiederholt sammelbaren Bauplänen
 zählt der aktuelle vollständige Teilesatz, nicht eine frühere Herstellung.
@@ -144,7 +165,7 @@ das Symbol wird nach Möglichkeit später ergänzt.
 
 Die Sirius-Karte zeigt bekannte Quarc-Freigaben. Fehlen Daten, bleibt der Status
 unbekannt. Gelbe Bauplaneinträge ergänzen bekannte Teilezahlen, etwa **2/6**.
-Die Sirius-Erweiterung lässt sich unter **Anzeige → HUD & Grafik** abschalten.
+Die Sirius-Erweiterung lässt sich unter **Anzeige → Karte & Navigation** abschalten.
 
 Im **Pilotenprofil → Errungenschaften** stehen Suche, Status-, System- und
 Bereichsfilter sowie Sortierung bereit. **Filter** klappt die Auswahlfelder ein und
@@ -164,11 +185,11 @@ Randanimation verwenden; MN/DL erhalten keinen Remnant-Bossauftritt.
 Bekannte Schild-/Schutzreserven umhüllen den Lebensbalken blau und nehmen von
 rechts nach links ab. Entsprechende Reserven sind auch in der Staffelleiste mit
 optionalem Prozentwert sichtbar. Unbekannte Reserven werden nicht als voll ausgegeben.
-Die Einstellungen stehen unter **Anzeige → Kampf & Effekte / Bossleisten**.
+Die Einstellungen stehen unter **Anzeige → Kampf & Staffel / Bossleisten**.
 
 ## Reparaturfelder
 
-Unter **Anzeige → Kampf & Effekte** gibt es getrennte Auswahlen für **Spieler**,
+Unter **Anzeige → Kampf & Staffel** gibt es getrennte Auswahlen für **Spieler**,
 **PvE-Gegner** und **PvP-Gegner**. Alle bieten **Original**, **Leicht reduziert**, **Stark reduziert**
 und **Nur Kontur**. Stark reduziert entspricht dem früheren Reduziert.
 
@@ -187,7 +208,7 @@ Herkunft bleibt die Darstellung original. Heilung und Reichweite bleiben gleich.
 Das OTB-Widget zeigt lokale Aktivitätswerte und einen Warn-Countdown. Die
 **Serverwertung bleibt unbekannt**; ein lokaler Aktivitätswert garantiert keine
 Belohnung und verhindert keine Sperre. Abschalten und Testvorschau stehen unter
-**Anzeige → Widgets**.
+**Anzeige → HUD & Widgets**.
 
 Im sechsten Gravitonen-Slot erscheint ein beobachteter Drop, ein unbekannter
 Zustand oder eine geschätzte einzeilige Restzeit. Details stehen im Tooltip.
@@ -196,7 +217,7 @@ Einstellung und Vorschau stehen ebenfalls unter **Widgets**.
 
 ## Discord-Spielstatus
 
-Unter **Forge → Anzeige → Meldungen & Discord** öffnet **Einrichten** den Spielstatus.
+Unter **Forge → Anzeige → Meldungen & Discord** stehen die Freigaben direkt in der Liste; **Discord-Vorschau** zeigt den Spielstatus.
 Wenn **Aktivität und Staffel teilen** aktiv ist, zeigt Discord eine laufende
 Mission oder die eigene Teilnahme an einer Orbitalen Schlacht sowie die eigene
 Staffel an. **Missionstitel teilen** ergänzt den Namen der aktiven Mission.
@@ -262,7 +283,7 @@ zu jeder betreffenden Kategorie. Unbekannte Level zählen zu keinem der beiden
 Levelfilter. Nach dem Installieren bleibt die Liste möglichst beim bisher
 sichtbaren Eintrag; am neuen Listenende wird die Position entsprechend begrenzt.
 
-Unter **Anzeige → HUD & Grafik → Hangar: Suche, Filter und Favoriten** lässt sich
+Unter **Anzeige → Spielkomfort → Hangar: Suche, Filter und Favoriten** lässt sich
 die ursprüngliche Ansicht wiederherstellen. Unbekannte Modelle bleiben in
 **Alle** und **Sonstige** sichtbar. Es gibt keine zusätzlichen Serverabfragen.
 
@@ -438,15 +459,15 @@ Core verwendet weiterhin seine bisherige Belegung.
 
 ## Originalansicht
 
-**F9** schaltet die temporäre Originalansicht um. Alternativ: **Forge → Anzeige → HUD & Grafik → Originalansicht**. Unter **Tasten → Forge & Diagnose** lässt sich die Aktion auf eine andere Taste oder Maustaste legen. Eine bestehende eigene F9-Belegung wird beim Update nicht überschrieben; in diesem Fall bleibt der Knopf verfügbar.
+**F9** schaltet die temporäre Originalansicht um. Alternativ: **Forge → Anzeige → HUD & Widgets → Originalansicht**. Unter **Tasten → Forge & Diagnose** lässt sich die Aktion auf eine andere Taste oder Maustaste legen. Eine bestehende eigene F9-Belegung wird beim Update nicht überschrieben; in diesem Fall bleibt der Knopf verfügbar.
 
 Die Ansicht blendet Zusatzanzeigen aus und stellt native Fenster sowie originale lokale Effekte und Sounds wieder her. HUD-Größen, Positionen, Chat-Deckkraft, Favoriten und andere gespeicherte Einstellungen bleiben erhalten. Eingabe-/Stabilitätsfixes, Diagnose und Discord-Freigaben bleiben aktiv. Der kleine Forge-Einstieg bleibt erreichbar. Erneutes Umschalten stellt die konfigurierte Ansicht wieder her. Der Modus gilt bis zum Umschalten oder Clientende, auch über Szenenwechsel hinweg. Es bleibt der Enhanced-x64-Client, keine 32-Bit-Emulation.
 
 
 ## Locator-Drohnen und Geschenkortung
 
-Unter **Anzeige → Widgets** schaltest du **Locator-Drohnen: Schnellansicht** und
-**Locator-Drohnen: Kartenortung** getrennt ein. Beide beginnen ausgeschaltet.
+Unter **Anzeige → HUD & Widgets** schaltest du **Locator-Drohnen: Schnellansicht** ein. Unter **Anzeige → Karte & Navigation** findest du
+**Locator-Drohnen: Kartenortung** als getrennte Option. Beide beginnen ausgeschaltet.
 Position und Größe des Widgets sind unter **Layout → Locator-Drohnen** anpassbar;
 dort gibt es auch ohne ausgerüstete Ortungsdrohne eine gekennzeichnete Vorschau.
 
