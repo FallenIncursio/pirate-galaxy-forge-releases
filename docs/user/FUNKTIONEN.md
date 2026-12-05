@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.82 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.83 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -102,7 +102,10 @@ Einzelheiten und Grenzen stehen in der [Enhanced-Hilfe](HILFE.md).
 
 Enhanced sichert die Rettungsmeldung nach Wiederverbindung ab und beendet alte
 Folgeaufträge an Dosen-/Wiederbelebungsgrenzen. Rettungskosten, Ziele und
-Abklingzeiten bleiben serverseitig bestimmt.
+Abklingzeiten bleiben serverseitig bestimmt. Wartende, aktive und ausblendende
+Rettungsmeldungen werden gemeinsam abgeglichen: eine gültige Anzeige bleibt erhalten,
+Duplikate und alte Löschaufträge werden entfernt. Fehler beim HUD-Abgleich starten
+den Todesübergang nicht erneut.
 
 Enhanced zeigt unter Diagnose → Berichte lokale Kompatibilitätsdaten und eine datierte Herstellerreferenz. Spielbasis, Forge-Version, Java und Renderer werden getrennt ausgewiesen; Gerätekennungen und Schlüssel werden nicht exportiert. Die Anzeige bestätigt keine Spielserver-Verbindung.
 

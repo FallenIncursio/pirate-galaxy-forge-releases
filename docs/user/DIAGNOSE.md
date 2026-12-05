@@ -137,3 +137,14 @@ auf den logischen Aufbau vor der HUD-Skalierung. Suchtexte und
 Profilwerte werden nicht aufgenommen. Bei geschlossenem Dialog steht dort nur
 `open=false`. `image-quality.txt` bleibt für Rendererwerte und die Grafikvorschau
 zuständig. Die neue Menüstruktur erzeugt keine zusätzlichen Serverabfragen.
+
+## Rettungsmeldung (Enhanced)
+
+`rescue.json` enthält höchstens 128 lokale Ereignisse. Schema 2 ergänzt die zuletzt
+auf dem Spielthread beobachteten Anzahlen wartender, aktiver und ausblendender
+Rettungsmeldungen, deren Zustand sowie Zähler für Erstellung, Bereinigung und
+Wiederherstellung. Fehler nennen nur Phase und Ausnahmetyp; ein ausstehender
+HUD-Abbau wird separat ausgewiesen. Namen, Kontodaten und Fehlertexte fehlen.
+Die bestehenden kurzen Positionsbeobachtungen an Dosen-/Wiederbelebungsgrenzen
+bleiben lokale Modellwerte und belegen keine Serverposition. Keine zusätzlichen
+Serverabfragen, automatischen Rettungsanfragen oder Uploads.
