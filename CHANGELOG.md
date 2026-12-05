@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.84](docs/releases/0.2.0-alpha.84.md) | Vollständige Eroberungs-Teamlisten |
 | [0.2.0-alpha.83](docs/releases/0.2.0-alpha.83.md) | Rettungsmeldung ohne Duplikate |
 | [0.2.0-alpha.82](docs/releases/0.2.0-alpha.82.md) | Anzeige mit nativen Buttons und einheitlichen Vorschauen |
 | [0.2.0-alpha.81](docs/releases/0.2.0-alpha.81.md) | Remnant-Fähigkeiten: Speicherung und kompakte Anzeige |

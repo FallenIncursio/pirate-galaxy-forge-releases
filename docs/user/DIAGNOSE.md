@@ -148,3 +148,15 @@ HUD-Abbau wird separat ausgewiesen. Namen, Kontodaten und Fehlertexte fehlen.
 Die bestehenden kurzen Positionsbeobachtungen an Dosen-/Wiederbelebungsgrenzen
 bleiben lokale Modellwerte und belegen keine Serverposition. Keine zusätzlichen
 Serverabfragen, automatischen Rettungsanfragen oder Uploads.
+
+## Eroberungs-Teamlisten (Enhanced)
+
+`conquest-roster.json` enthält je Team die lokal empfangene Teilnehmerzahl sowie
+fertige, wartende und noch nicht eindeutig zuordenbare Einträge. `received: -1`
+bedeutet, dass das Teammodell noch fehlt; `0` ist eine empfangene leere Liste.
+Zähler zeigen Zeilenerstellungen, Bereinigungen, Fehler und ausgeschöpfte
+Wiederholungen. Höchstens 64 Ereignisse bleiben im Speicher. Namen, Pilot- und
+Matchkennungen, Rohdaten und Fehlertexte werden nicht exportiert.
+Die Werte stammen vom UI-Thread; der Export liest keine nativen Widgets.
+Der Bericht unterscheidet lokal fehlende Daten von fehlenden Zeilen, bestätigt
+aber nicht, ob der Server weitere Teilnehmer hätte liefern müssen.
