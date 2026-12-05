@@ -85,6 +85,17 @@ Diese bleiben innerhalb der Sitzung auch nach einem Despawn erhalten. Nur
 bekannte interne Spielkennungen werden übernommen, keine Spielernamen,
 Objektkennungen oder zusätzlichen Serverabfragen.
 
+Die Bossleisten-Diagnose zählt unter `icon_bindings` erneuerte Bildzuordnungen und
+unter `presentation_resets` zurückgesetzte HUD-/Texturzustände. Diese skalaren
+Zähler helfen bei fehlenden Symbolen nach erneutem Landen; sie enthalten keine
+Widgetadressen, Bossnamen oder Spielerkennungen.
+
+Bei aktivierter Beobachtung von Remnant-Fähigkeiten ergänzt `remnant-abilities.json`
+begrenzte Zähler für Aktivierungen, Schüsse, Löschungen und ungeklärte Zuordnungen.
+Bis zu 32 technische Komponenten-/Vorlagensignaturen helfen bei fehlenden Icons.
+Der Bericht enthält keine Namen, Boss-IDs oder Zeitverläufe und wird nur beim
+manuellen Export geschrieben. Eine fehlende Zuordnung ist kein Einsatznachweis.
+
 Bei aktivierter OTB-Anzeige und OTB-Diagnose zeichnet Enhanced außerdem Phasenwechsel,
 die letzten Countdown-Sekunden und das Ende der lokalen Zuordnung auf. Verwendet
 werden bereits empfangene Modelle, keine zusätzlichen Serverabfragen. Die
