@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.86](docs/releases/0.2.0-alpha.86.md) | Bossauswahl per Klick korrigiert |
 | [0.2.0-alpha.85](docs/releases/0.2.0-alpha.85.md) | Leere Reiseziele ausblenden |
 | [0.2.0-alpha.84](docs/releases/0.2.0-alpha.84.md) | Vollständige Eroberungs-Teamlisten |
 | [0.2.0-alpha.83](docs/releases/0.2.0-alpha.83.md) | Rettungsmeldung ohne Duplikate |

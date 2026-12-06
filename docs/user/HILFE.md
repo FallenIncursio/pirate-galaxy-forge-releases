@@ -178,8 +178,10 @@ Medaille. Unter **Forge → Anzeige** lässt sich die Originalansicht wiederhers
 ## Bossleisten und Staffel
 
 Bossleisten zeigen HP, bekannte Itemklasse und beobachtete Effekte. Ein Klick auf
-Name oder Lebensbalken wählt den Boss als Ziel. Effektsymbole öffnen weiterhin
-deren Details. XC und SC können unterschiedliche Farben und eine abschaltbare
+Name oder Lebensbalken wählt den angezeigten Boss als Ziel; der Hinweis lautet
+**Boss anvisieren**. Erneutes Klicken auf denselben ausgewählten Boss behält das Ziel.
+Der Wechselknopf **1 / N**, das Ein-/Ausklappen beobachteter Fähigkeiten und die
+Effektsymbole behalten ihre eigenen Funktionen. XC und SC können unterschiedliche Farben und eine abschaltbare
 Randanimation verwenden; MN/DL erhalten keinen Remnant-Bossauftritt.
 
 Bekannte Schild-/Schutzreserven umhüllen den Lebensbalken blau und nehmen von

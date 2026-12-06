@@ -90,6 +90,15 @@ unter `presentation_resets` zurückgesetzte HUD-/Texturzustände. Diese skalaren
 Zähler helfen bei fehlenden Symbolen nach erneutem Landen; sie enthalten keine
 Widgetadressen, Bossnamen oder Spielerkennungen.
 
+Bei fehlender Zielauswahl nach einem Klick auf Name oder Lebensbalken den Bericht
+exportieren. `bossbar.json` (Format 3) enthält unter `selection` begrenzte Zähler:
+`requested` zählt abgeschlossene Klicks, `selected` die bestätigte lokale Zielauswahl
+und `already_selected` unverändert beibehaltene Ziele. Weitere Zähler unterscheiden
+veraltete Klicks, Szenen-/Zielwechsel, nicht mehr wählbare Gegner, gesperrte UI sowie
+fehlende oder nicht reagierende Zielwähler. Die Bestätigung prüft Zielmarkierung,
+Kampfziel und originales Zielpanel; sie ist keine Serverbestätigung. Keine Namen,
+Objektkennungen oder Klickverläufe werden gespeichert.
+
 Bei aktivierter Beobachtung von Remnant-Fähigkeiten ergänzt `remnant-abilities.json`
 begrenzte Zähler für Aktivierungen, Schüsse, Löschungen und ungeklärte Zuordnungen.
 Bis zu 32 technische Komponenten-/Vorlagensignaturen helfen bei fehlenden Icons.
