@@ -42,6 +42,8 @@ Alle Seiten zeigen Änderungen als ungespeicherte Live-Vorschau, einschließlich
 FPS und VSync. **Übernehmen** speichert; **Verwerfen** oder Schließen stellt den
 gespeicherten Stand wieder her. Schnelle Reglerbewegungen werden kurz zusammengefasst.
 Forge sperrt die von der Vorschau gesteuerten nativen Qualitäts- bzw. Auflösungsfelder.
+Andere Spieleinstellungen sowie **OK** und **Abbrechen** bleiben bedienbar.
+Der Hinweis auf Forge steht mit Abstand oberhalb der Schaltflächen.
 **Spielvorgabe** gibt diese wieder frei. Fensteränderungen müssen innerhalb von
 15 Sekunden bestätigt werden, andernfalls wird die vorherige Anzeige wiederhergestellt.
 Bei D3D9 kann VSync dafür das Renderfenster kurz neu aufbauen.
