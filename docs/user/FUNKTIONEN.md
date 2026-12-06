@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.84 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.85 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -122,3 +122,9 @@ häufige Layout-Geometrieabfragen vermeiden temporäre Java-Hilfsobjekte.
 Unter **Forge → Diagnose → Aufnahmen** steht eine freiwillige **Langzeitaufnahme · 90 min**
 für FPS-, Speicher- und Ressourcenverläufe bereit; kurze Ruckleraufnahmen können
 parallel laufen. Der schleichende Erebos-FPS-Abfall bleibt bis zur Langzeitabnahme offen.
+
+Enhanced kann **leere Reiseziele ausblenden**: Jupiter, Neptun, Uranus, Bantia und
+Caliris verschwinden aus Sternkarte, Ortsliste und Auswahl samt Umlaufbahnen und
+grünen Verbindungen. Die Option unter **Anzeige → Karte & Navigation** ist
+standardmäßig aktiv. Aktueller Aufenthaltsort, laufende Reisen, Sonderziele und
+unbekannte neue Orte bleiben erhalten; die Reiselogik wird nicht verändert.

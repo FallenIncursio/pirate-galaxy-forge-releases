@@ -160,3 +160,11 @@ Matchkennungen, Rohdaten und Fehlertexte werden nicht exportiert.
 Die Werte stammen vom UI-Thread; der Export liest keine nativen Widgets.
 Der Bericht unterscheidet lokal fehlende Daten von fehlenden Zeilen, bestätigt
 aber nicht, ob der Server weitere Teilnehmer hätte liefern müssen.
+
+## Sternkartenfilter (Enhanced)
+
+`starmap-filter.json` enthält Katalogversion, Optionszustand und aggregierte Zähler
+für Ausblendungen, Listenaufbauten, Umwahlen, abgefangene Maus-/Zielauswahl, Hover und Fehlerklassen.
+Es werden keine Namen, Kennungen, Routen, Pfade oder Fehlertexte exportiert.
+Der lokale Filter erzeugt keine zusätzlichen Spielserverabfragen. Der Bericht
+bestätigt keine Landeberechtigungen und ersetzt keine Ingame-Abnahme.

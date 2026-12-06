@@ -491,3 +491,13 @@ aktive Drohnen ergeben keine angeblich sichere Position.
 Szenen-/Pilotenwechsel und Relog verwerfen sie. Die Originalansicht blendet die
 Zusatzanzeigen aus. Das Feature aktiviert kein Event und erzeugt keine neuen
 Scanabfragen. Der echte Eventbetrieb muss noch ingame abgenommen werden.
+
+## Leere Reiseziele
+
+Unter **Anzeige → Karte & Navigation → Sternkarte** ist **Leere Reiseziele ausblenden**
+standardmäßig eingeschaltet. Jupiter, Neptun, Uranus, Bantia und Caliris werden
+samt Ortsliste, Auswahl, Umlaufbahn und grünen Verbindungen ausgeblendet.
+Armene und andere nutzbare Sonderziele bleiben sichtbar. Dein aktueller Aufenthaltsort
+und laufende Erkundungen bleiben erhalten; während einer Reise ist der Filter ausgesetzt.
+Unbekannte neue Orte werden angezeigt. **Übernehmen** speichert die Auswahl,
+**Verwerfen** setzt den Entwurf zurück. Abschalten oder Originalansicht zeigt alle Orte.
