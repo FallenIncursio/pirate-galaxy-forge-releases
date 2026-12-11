@@ -74,6 +74,9 @@ und Highlight-Dämpfung vorübergehend; die gespeicherten Werte bleiben erhalten
 
 - **Übersicht** zeigt die letzten Bildzeitwerte, den Java-Speicher und den
   verfügbaren Ping. **30 s Ruckler aufnehmen** startet die kurze Detailaufnahme.
+  Beim Fliegen erfasst sie auch die Wartezeit des FPS-Begrenzers, den Abstand
+  zwischen Schiff und Kameraziel sowie lokale Abbrüche von Komponenten.
+  Für einen Vergleich dieselbe Strecke mit nahem und weitem Zoom fliegen.
 - **Fehler markieren** setzt bei einer laufenden Aufnahme einen Zeitmarker.
   Ohne Aufnahme sichert Forge die vorhandenen Werte aus bis zu zehn Sekunden.
   Unter **Tasten** lässt sich dafür ein Kürzel festlegen. Die Voreinstellung ist
@@ -97,7 +100,10 @@ erreichbar. [Diagnoseanleitung](DIAGNOSE.md).
 ## HUD und Komponentenzeiten
 
 Unter **Anzeige → HUD & Widgets** stehen HUD-Größe und Leistungsanzeige.
-FPS und Ping erscheinen unten rechts. Die ursprünglichen Spieleinstellungen
+FPS und Ping erscheinen unten rechts. Beim Fliegen verwendet die Kamera die
+aktualisierte Position deines Schiffs. Die Darstellung reagiert auf die
+tatsächliche Bilddauer und begrenzt das Aufholen nach einem verspäteten Bild.
+Die ursprünglichen Spieleinstellungen
 behalten Sprache, Auflösung, Grafikqualität und Lautstärke.
 
 Unter **Anzeige → Komponenten** lassen sich Aktiv- und Abklingzeiten als Zahlen,
@@ -109,6 +115,9 @@ Abklingzeit bestimmt weiterhin das Spiel; beim Loslassen endet die Wiederholung.
 Gleichzeitiges Fliegen unterbricht das Halten nicht. Außer Reichweite pausiert die
 Aktivierung; zurück in Reichweite geht sie bei weiterhin gehaltener Taste weiter.
 Chat, Dialoge und Fokusverlust beenden das Halten; danach die Taste neu drücken.
+Stirbt das benötigte Gegnerziel oder verschwindet es beim Aufladen, bricht
+Forge die noch lokale Aktivierung ab. Andere bereite Komponenten bleiben
+benutzbar. Bereits gesendete Aktivierungen und reguläre Abklingzeiten gelten weiter.
 
 ## Clankasse und Sperrfrist
 
