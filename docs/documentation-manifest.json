@@ -2,10 +2,10 @@
   "edition": "enhanced",
   "files": {
     ".gitattributes": "514051d98e9e983969d595584d352c4a1e9d207dc6497f4f3637a0be9716bdfa",
-    "CHANGELOG.md": "5795f03cf33f20d313f010619dcc34f4dee0d9c8d5e5a95a82fa30f454e3754d",
+    "CHANGELOG.md": "e2d45117a4fedf0b656d06fffe999348da8cb2fc32f6b33d374a491d84a07159",
     "FEATURES.md": "efeb9d6602c1239eac8c02987971ef9044e9d79e19a71b7bac40be598d6e6b9a",
     "INSTALLER-UPDATER.md": "b04dbf2cf57cea06fcec383cf442027899bd5ddfe71d4a6696a2dc671ebf8ddb",
-    "README.md": "d657e4fe90a5f744965f07742f1434144ba53ad2dbda2ea1582b356ca9293f6c",
+    "README.md": "dfc7d378cc8b1ba23def79114981580838ee832456bce6a544744cd6d0cb1fd2",
     "docs/BILDER.md": "934ebe6b3bd78bd95706574b93a6efa9faa46009f96ee752d1894f0c29cdbd35",
     "docs/DATENSCHUTZ.md": "84095f36922ea70384bec2d5009c5d7972e876a21ffa2a2577fd76a75cff0338",
     "docs/FUNKTIONEN.md": "7385b7b82d0fb5797a9ed47ce3ccd3cfc6b89cff83175686c4993c2b154f5451",
@@ -206,21 +206,21 @@
     "docs/releases/0.2.0-alpha.9.md": "93f5d3fca7259997fdf2382991f3e3cdef4432229cb10645b183a150c74ef473",
     "docs/releases/0.2.0-alpha.92.md": "70f739b8a38db71eb24d15211500bc132359f4f5811f786a4df4c738bddc0a08",
     "docs/releases/0.2.0-alpha.95.md": "d2c0e4c22b34ab0f91d827d0f8f0d84c563f22d1c1cc8bd13aa6efa82f1bfa8c",
-    "docs/releases/0.2.0-alpha.97.md": "8c34fb133eb92115469a5c3e712e278ace64abbf89d4fa66b400828d23618ba1",
-    "docs/sources/QUELLEN.md": "a11bf468134cfc3d364cca2dbbcc713d2a550f5cae07656dae15c35d6e465a47",
+    "docs/releases/0.2.0-alpha.97.md": "27f5be76b520943e64b820031400101ffb4caa24838345c5c392d42b45ac5255",
+    "docs/releases/0.2.0-alpha.98.md": "546e3b773ac2fc0911367d5fd8f01aa388fd793da5a9721c96455ea2496a8e37",
+    "docs/sources/QUELLEN.md": "f60a2085264429f920d631b2da2453c3a9d6796261f077c2881ca407cdaad5a9",
     "docs/user/BILDER.md": "59491eb03c0400847edd7c60c84c825782d42a1706a020fb73df0bbfa4670f2e",
     "docs/user/DATENSCHUTZ.md": "d92310a5783ac95272efa0b79d827ded4c39db55bff5282852fa67053ca1837d",
     "docs/user/DIAGNOSE.md": "0225772107d1b19a443765d7e747ab3a1e8c2e4a98eadc7e324bf5cd978f1483",
-    "docs/user/FUNKTIONEN.md": "4140e067db62b7561d4cf686b02786543d35ae9e6ba9da2eab094a21509f4d1b",
-    "docs/user/HILFE.md": "4ca136ccb23d0411ebe237ed7a9d9ef4aca6921c834723fdc45f7d5aaeaf1eff",
-    "docs/user/INSTALLATION.md": "43ac0e0236766135a72df7e7e8c8f01006f402bbbd9610f63a060d0b17b2f05e",
-    "docs/user/MAC.md": "f0f4ce43ad7dfe4ad072d80ba0419ae4b0af1b43a0d8bcf5db945435e7775d22",
-    "docs/releases/0.2.0-alpha.98.md": "51b3221768c9903e2ec5eecf09600ce1f4c3a8d9d162597a3411fb6ce292d969"
+    "docs/user/FUNKTIONEN.md": "8fe2dc17bc803f92fe02c14b88eb1a216b2dc0f2a3cd4282abfedeaeb471d555",
+    "docs/user/HILFE.md": "7440163ccd5a62861c9df48fdb937c38dcd50bf40e92146d56bcfa59a31c48ae",
+    "docs/user/INSTALLATION.md": "e598e83fce67192101dd8f6b213f6122623fda8242642c8d141fdc94452e8711",
+    "docs/user/MAC.md": "d01620164bf6df97916a4b2124222003001405f0d973c9724b6aec085e868b12"
   },
   "game_build": "1002133",
   "legacy_snapshot_commit": "3fead6732226665fad24b776a8f6f90546e438cb",
-  "local_links_checked": 1798,
+  "local_links_checked": 1801,
   "published": true,
   "schema": 1,
-  "version": "0.2.0-alpha.97"
+  "version": "0.2.0-alpha.98"
 }

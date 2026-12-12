@@ -67,6 +67,23 @@ die Bildnachbearbeitung pausiert mit Hinweis. D3D11 unterstützt die Kombination
 Die Originalansicht neutralisiert Farbkorrektur, Schärfung, temporale Glättung
 und Highlight-Dämpfung vorübergehend; die gespeicherten Werte bleiben erhalten.
 
+## Wenn das Bild beim Laden stehen bleibt
+
+Meldet der Windows-Starter **Grafikfehler erkannt**, hat der Spielprozess
+die Bildausgabe nach der Anmeldung beendet. Du kannst zuerst **Diagnose
+speichern** wählen. Das speichert eine ZIP-Datei auf deinem Rechner.
+
+- **Mit Direct3D 9 starten** steht nach einem Ausfall unter Direct3D 11 zur
+  Verfügung. Der Starter beendet dieses Spielfenster und startet dieselbe
+  Version einmal mit Direct3D 9. Beim nächsten normalen Start gilt wieder
+  deine gespeicherte Grafikauswahl.
+- **Normal neu starten** verwendet die bisherige Grafikauswahl.
+- **Spiel beenden** schließt nur das betroffene Spiel.
+
+Dein Profil bleibt erhalten. Bei einem längeren Ladevorgang ohne bestätigten
+Ausfall kannst du weiterhin warten. Ein einfacher dargestelltes Modell oder
+ein fehlender Partikeleffekt kann auf einen abgefangenen Shaderfehler hinweisen.
+
 ## Diagnose im Spiel
 
 **Diagnose** steht direkt links neben **Updates**. Die linke Navigation führt zu

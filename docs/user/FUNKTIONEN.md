@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.97 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.98 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -51,6 +51,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Errungenschaften | Suche, einklappbare Status-/System-/Bereichsfilter und Sortierung; aktive Filter sichtbar, Scrollposition erhalten, goldene Abschlussanzeige | Pilotenprofil â†’ Errungenschaften; unter Anzeige abschaltbar |
 | Hangar | Eigene Schiffe und Drohnen suchen, nach Klasse/Technologiestufe beziehungsweise Wirkung/Level filtern; Modell-Komponenten mit originalen Icons und kombinierbarer Auswahl (ohne Zusatzslot, unabhängig von eingebauter Ausrüstung); Schiffsfavoriten fÃ¼r alle Konfigurationen desselben Modells, dauerhafte Drohnenfavoriten pro Typ und Level | Hangarlager; Forge â†’ Anzeige â†’ Spielkomfort |
 | Bossleisten | HP, Effekte, bekannte Itemklasse, Schild-/Schutzreserve, Zielwahl per Klick; KÃ¶nigin auch bei alternativer NamensÃ¼bertragung | Forge â†’ Anzeige â†’ Bossleisten |
+| Grafikrettung | Ersatzmaterial für geeignete Modelle bei lokalen Shaderfehlern. Nach einem Ausfall der Bildausgabe unter D3D11 ist ein einmaliger Neustart mit D3D9 möglich. | Windows-Starter → Grafikfehler erkannt |
 | Kampfrückblicke | Letzte Treffer und Effekte beim eigenen Abschuss, sortierbare Beiträge und Unterstützung am Remnanten über Orbitwechsel hinweg, Baupläne, Kryonit und eigene Funde | Forge → Drops → Kampfrückblicke |
 | Remnant-Fähigkeiten | Optional gemerkte, eindeutig beobachtete Fähigkeiten als zunächst eingeklappte Iconleiste unter den Lebenspunkten; Namen im Tooltip, keine Zeitangaben | Forge → Anzeige → Bossleisten |
 | Bossauftritte | Namen und optionale Musik; Remnants nur XC/SC, auÃŸerdem KÃ¶nigin und Sirius-Bosse | Forge â†’ Anzeige â†’ Bossleisten |
