@@ -189,6 +189,60 @@ den gewählten Informationstab und die Scrollposition.
 Ein fehlendes oder noch nicht geladenes Bauplan-Icon unterbricht die Liste nicht;
 das Symbol wird nach Möglichkeit später ergänzt.
 
+## Kampfrückblicke
+
+Nach deinem Abschuss öffnet **Todesrückblick** über der Rettungsmeldung die
+letzten 15 Sekunden deines Schiffs. Die Rettung bleibt unabhängig bedienbar.
+**Angreifer** zeigt den tatsächlichen Verlust an Lebenspunkten (LP).
+Klicke auf eine Zeile, um die Systeme, Treffer und kritischen Treffer zu sehen.
+**Treffer & Heilung** zeigt den zeitlichen Ablauf, **Effekte & CC** die
+beobachteten Wirkungen. Die Zeiten sind relativ zum Abschuss. Sich überlappende
+Beeinträchtigungen zählen nur einmal. Schildverluste werden nicht als LP gezählt.
+
+Nach einem beobachteten Remnant-Sieg öffnet die Meldung den Kampfbericht.
+Klicke auf eine Spaltenüberschrift, um die Piloten zu sortieren. Ein zweiter
+Klick kehrt die Reihenfolge um. Der längste Balken entspricht dem höchsten
+beobachteten Schaden. Deine Zeile ist grün. Klicke auf einen Piloten für
+Systeme, kritische Treffer und erlittenen Schaden.
+**Unterstützung** zeigt positive Effekte auf andere Teilnehmer und die beim
+jeweiligen Empfänger beobachtete Heilung. Der Client kennt die genaue
+Heilmenge des Absenders nicht.
+Die Schadensanteile beziehen sich auf alle beobachteten Treffer einschließlich
+unbekannter Quellen. Für Schaden pro Sekunde (DPS) zählt die Beobachtungszeit.
+Die Staffelansicht verwendet die bekannte eigene Staffel bei der ersten
+Zuordnung eines Piloten. Bei mehreren gleichzeitig beobachteten Kämpfen
+bleiben Heilung und Unterstützung ohne eindeutigen Bezug offen.
+
+Dein Tod, die Rettung und der Weg über den Orbit löschen den laufenden Kampf
+nicht. Bei der Rückkehr zum selben Remnanten zeigt der Bericht die Veränderung
+der LP während der Beobachtungspause getrennt. Sie wird niemandem zugerechnet.
+Verschwindet der Träger aus der bestätigten Kopfliste oder erscheint ein neuer
+mit demselben Namen, endet der vorige Bericht ohne Siegesmeldung.
+
+**Beute** berücksichtigt neue Bodenfunde von kurz vor dem Sieg bis zehn
+Sekunden danach. Bereits registrierte Gegenstände können noch nachladen.
+Wenn der Client die Daten liefert, siehst du Namen, Varianten und Symbole der
+Baupläne. Die Zuordnung im Umkreis ist eine lokale Schätzung. Unklare
+Funde bleiben separat. Ein Strich steht für einen noch offenen oder nicht
+zuverlässig messbaren Wert.
+
+**Am Boden** zählt beobachtete Funde, auch wenn ein anderer Pilot den
+letzten Treffer landet. Für Kryonit mit fehlender Menge bleibt die Zahl der
+Stapel sichtbar. **Selbst gesammelt** zählt die Aufnahme durch dein Schiff,
+auch nach Ablauf des Zeitfensters in derselben Szene. Gutschriften im Gebiet
+während der ersten zehn Sekunden können aus anderen Quellen stammen.
+Sie werden getrennt ausgewiesen und gehen nicht in die Bodenmenge ein.
+
+**Forge → Drops → Kampfrückblicke** zeigt die letzten fünf abgeschlossenen
+Berichte im Arbeitsspeicher. Mit **<** und **>** wechselst du den Bericht.
+Ein laufender Kampf belegt keinen dieser fünf Plätze. Abmelden oder ein
+Pilotenwechsel löscht den Verlauf. Unter **Anzeige → Kampf & Staffel** kannst
+du Todesrückblick, Remnanten-Kampfbericht und Beute einzeln einstellen.
+Alle drei Optionen sind anfangs aktiv. Die manuelle Aufnahme unter
+**Diagnose → Spielsysteme** bleibt unabhängig verfügbar.
+Der Diagnoseexport enthält in `combat-recap.json` ausschließlich technische Zähler
+ohne Pilotennamen, Combat-Log oder Positionsdaten.
+
 ## Persönliche Drop-Statistik
 
 Unter **Forge → Drops** wählst du **Sitzung**, **Heute** oder **Gesamt**.
