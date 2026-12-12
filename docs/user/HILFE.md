@@ -155,7 +155,11 @@ Der Hypersprung wird weiterhin ausschließlich über den ursprünglichen Knopf a
 **Forge → Baupläne** bietet Suche, Typ-, Bereichs- und Fortschrittsfilter sowie eine
 Merkliste. Typen verwenden die Originalbezeichnungen des Spiels; bisherige Begriffe
 wie Nanitenwolke sowie Angriffsbuff bleiben als Suchbegriffe verfügbar.
-**Alle Bereiche** enthält die Systeme, **Events**, **RDX / Parsec** und
+Mit **Alle Varianten** schränkst du die Liste auf **Standard**, **Gold**,
+**Ancient**, **Event**, **Remnanten** oder **Unbekannt** ein. Gold entspricht
+„Selten“ im Katalog, Ancient entspricht „Antik“. Baupläne ohne eindeutige
+Zuordnung findest du unter **Unbekannt**. Der CSV-Export berücksichtigt
+auch diesen Filter. Der Filter **Alle Bereiche** enthält die Systeme, **Events**, **RDX / Parsec** und
 **Remnant**. Beim Markieren oder Aktualisieren bleiben Seite und Auswahl erhalten;
 eine neue Suche oder Filterauswahl beginnt auf der ersten passenden Seite.
 **Fundorte** zeigt zugeordnete Planeten, Systeme, Gegner und bekannte Level.
@@ -185,7 +189,64 @@ den gewählten Informationstab und die Scrollposition.
 Ein fehlendes oder noch nicht geladenes Bauplan-Icon unterbricht die Liste nicht;
 das Symbol wird nach Möglichkeit später ergänzt.
 
+## Persönliche Drop-Statistik
+
+Unter **Forge → Drops** wählst du **Sitzung**, **Heute** oder **Gesamt**.
+Die Messung beginnt mit diesem Update. Die Filter grenzen Planet, Gegner,
+Gruppe und Bauplan-Booster ein. Über das Scanfenster kannst du den gescannten
+Gegner direkt aufrufen. **CSV exportieren** speichert die gefilterte
+Auswahl im selben lokalen Exportordner wie die Bauplanliste.
+
+Die Tabelle berücksichtigt Gegner, bei denen du den letzten Treffer hattest.
+Für die Quote braucht Forge eine bekannte Position und einen eindeutig
+zuordenbaren sichtbaren Bauplan in der Nähe. Gezählt werden Abschüsse mit
+mindestens einem solchen Bauplan. Das Zeitfenster reicht von 1,2 Sekunden
+vor bis 1,2 Sekunden nach dem Treffer. In einem dichten Kampf können
+Beobachtungen fehlen oder falsch zugeordnet werden. Die Prozentwerte sind
+persönliche Schätzungen. Die tatsächliche Serverchance ist unbekannt.
+
+Die Gebietssumme trennt sichtbare von selbst eingesammelten Bauplänen.
+Kryonit stammt aus den erhaltenen Meldungen. Der Energieverbrauch ist aus
+Änderungen des Energievorrats geschätzt. Stundensätze erscheinen ab einer
+Minute Messzeit. Die Summen bleiben pro Pilot auf diesem Rechner.
+
 ## Sirius und Errungenschaften
+
+Öffne mit deinem Clan zunächst die Sirius-Sternkarte. **Forge → Sirius**
+zeigt dir anschließend auch außerhalb der Singularität die zuletzt erfasste
+Karte mit Zeitstempel. Forge trennt die Daten nach Pilot, Server und Clan.
+Beim Wechsel der Enhanced-Sandbox bleiben Karte und Landungen im Profil
+erhalten. Ohne gespeicherte Karte oder nach sieben Tagen musst du die
+Sirius-Sternkarte wieder öffnen. Neue Planeten kennt Forge erst nach ihrer Beobachtung.
+
+- Ziehe die 3D-Karte zum Drehen. Das Mausrad oder **+** und **−** ändern
+  den Zoom. Ein Klick zeigt die Details eines Planeten, ein Doppelklick
+  zentriert ihn. **Groß** erweitert die Karte. **Gesamt** kehrt zur zuletzt
+  erkannten Ausrichtung der Sternkarte zurück. Fehlt diese, nutzt Forge
+  die Standardansicht.
+- Der goldene Pfeil markiert das Sprungschiff. Weiß zeigt die Auswahl,
+  der grüne Kreis die Sprungreichweite. Wenn das Originalmaterial fehlt,
+  verwendet Forge eine Ersatzkugel in der Farbe des Rings.
+- Auf Ring 1 bis 4 zeigen grüner Leuchtring und Haken eine abgeschlossene
+  Clanmission. Ein fehlender Haken bedeutet, dass kein Abschluss belegt ist.
+  Ein blauer Ring kennzeichnet deine eigenen Landungen, ein goldener Kristall
+  die Quarc-Freigabe. **Markierungen ausblenden** schaltet die drei Zeichen aus.
+  Forge speichert die Historie lokal je Pilot und Server für bis zu 512 Ziele.
+  Ein Clanwechsel überträgt keine Clanabschlüsse in deine persönliche Historie.
+- Beim Öffnen und mit **Aktualisieren** liest Forge vorhandene Spieldaten.
+  Fehlen die Claninformationen, kann einmal pro Minute eine zusätzliche
+  Clanabfrage erfolgen. Die Uhrzeit des Kartenstands ändert sich erst mit
+  echten Bahndaten. **Berechnet** zeigt die fortgeschriebenen Positionen.
+  Nach einer Stunde ist der Stand als alt markiert, nach sieben Tagen verfällt er.
+- Verschiebe den Zeitstrahl um bis zu 72 Stunden oder gib eine Ortszeit
+  als **TT.MM.JJJJ HH:mm** oder **HH:mm** ein und drücke **Anzeigen**.
+  **Jetzt** beendet die Simulation.
+- Steht das Sprungschiff im fünften Ring, sucht Forge den frühesten Weg
+  über Ring 4 zu einem anderen Ring-5-Planeten mit bekannten Bahndaten.
+  **Über Ring 4** und **Ziel Ring 5** zeigen die Stationen der goldenen Route.
+  Die Zeiten beschreiben die berechnete Reichweite. Prüfe vor dem Sprung
+  zusätzlich Quarc, Schiffsstatus und die Freigabe im Spiel. Der Planer
+  löst keine Sprünge aus.
 
 Die Sirius-Karte zeigt bekannte Quarc-Freigaben. Fehlen Daten, bleibt der Status
 unbekannt. Gelbe Bauplaneinträge ergänzen bekannte Teilezahlen, etwa **2/6**.
@@ -212,6 +273,15 @@ Bekannte Schild-/Schutzreserven umhüllen den Lebensbalken blau und nehmen von
 rechts nach links ab. Entsprechende Reserven sind auch in der Staffelleiste mit
 optionalem Prozentwert sichtbar. Unbekannte Reserven werden nicht als voll ausgegeben.
 Die Einstellungen stehen unter **Anzeige → Kampf & Staffel / Bossleisten**.
+
+## Rettung durch andere Piloten
+
+In der eigenen Kapsel zeigt ein grüner Bildschirmrand an, dass Forge die
+Materialisierung durch einen anderen Piloten erkannt hat. Bei einem Abbruch
+verblasst er. Eine grün-weiße Lichtwelle zeigt die bestätigte Rettung an.
+**Anzeige → Kampf & Staffel → Grüner Rand bei Rettung** schaltet die
+Rückmeldung unabhängig von der roten Lebenswarnung ein und aus. Die Option
+ist anfangs aktiv. Reduzierte Blitze dämpfen den Effekt.
 
 ## Reparaturfelder
 
@@ -326,7 +396,13 @@ Unter **Legierungen** neben **Antrieb** stehen 27 originale Varianten aus neun
 Familien zur Auswahl. **Familie** und **Farbe** grenzen die Liste ein. Rechts
 siehst du die Auswahl am drehbaren Modell deines aktuellen Schiffs. Passende
 Schiffsfamilien stehen zuerst; inkompatible Varianten sind deaktiviert. Deine
-Lackierung und dein Logo bleiben erhalten.
+Lackierung und dein Logo bleiben erhalten. Die Vorschau übernimmt auch die
+sichtbaren Waffen deiner aktiven Ausrüstung, sobald die Modelle vorliegen.
+Bei manchen Familien ist **Blau** bereits das Grundmaterial. Entspricht
+die Auswahl dem aktuellen Aussehen, zeigt die Vorschau einen Hinweis.
+Für Gemini Components und Antares Industries / SC gibt es zusätzlich
+**Forge-Blau**. Die kräftigere Farbe ist nur auf deinem Gerät sichtbar.
+Die ursprünglichen Legierungen bleiben auswählbar.
 
 - **Normal** stellt dein tatsächlich ausgerüstetes Aussehen wieder her.
 - **Vorschau** zeigt die Auswahl auch an deinem eigenen Schiff im Orbit oder
@@ -487,7 +563,7 @@ Core verwendet weiterhin seine bisherige Belegung.
 
 **F9** schaltet die temporäre Originalansicht um. Alternativ: **Forge → Anzeige → HUD & Widgets → Originalansicht**. Unter **Tasten → Forge & Diagnose** lässt sich die Aktion auf eine andere Taste oder Maustaste legen. Eine bestehende eigene F9-Belegung wird beim Update nicht überschrieben; in diesem Fall bleibt der Knopf verfügbar.
 
-Die Ansicht blendet Zusatzanzeigen aus und stellt native Fenster sowie originale lokale Effekte und Sounds wieder her. HUD-Größen, Positionen, Chat-Deckkraft, Favoriten und andere gespeicherte Einstellungen bleiben erhalten. Eingabe-/Stabilitätsfixes, Diagnose und Discord-Freigaben bleiben aktiv. Der kleine Forge-Einstieg bleibt erreichbar. Erneutes Umschalten stellt die konfigurierte Ansicht wieder her. Der Modus gilt bis zum Umschalten oder Clientende, auch über Szenenwechsel hinweg. Es bleibt der Enhanced-x64-Client, keine 32-Bit-Emulation.
+Die Ansicht blendet Zusatzanzeigen aus und stellt native Fenster sowie originale lokale Effekte und Sounds wieder her. HUD-Größen, Positionen, Chat-Deckkraft, Favoriten und andere gespeicherte Einstellungen bleiben erhalten. Eingabe-/Stabilitätsfixes, Diagnose und Discord-Freigaben bleiben aktiv. In der oberen Leiste ersetzt das originale **?** den Forge-Knopf. Linksklick öffnet die Spielhilfe. Mit Rechtsklick auf das **?** kehrst du auch ohne Tastenkürzel zu Forge zurück. Erneutes Umschalten stellt die konfigurierte Ansicht wieder her. Der Modus gilt bis zum Umschalten oder Clientende, auch über Szenenwechsel hinweg. Es bleibt der Enhanced-x64-Client, keine 32-Bit-Emulation.
 
 
 ## Locator-Drohnen und Geschenkortung
@@ -497,8 +573,9 @@ Unter **Anzeige → HUD & Widgets** schaltest du **Locator-Drohnen: Schnellansic
 Position und Größe des Widgets sind unter **Layout → Locator-Drohnen** anpassbar;
 dort gibt es auch ohne ausgerüstete Ortungsdrohne eine gekennzeichnete Vorschau.
 
-Die Zeilen zeigen Originalsymbol, Slotnummer, Level und die letzte gemeldete
-Entfernung samt Alter. Grün bedeutet unter 3.000, Orange 3.000–6.500, Rot über
+Die Karten zeigen Originalsymbol, Slotnummer und letzte Entfernung samt
+Alter. Auf breiten Bildschirmen stehen zwei Drohnen nebeneinander.
+Fahre mit der Maus über eine Karte, um die gemeldete Stufe zu sehen. Grün bedeutet unter 3.000, Orange 3.000–6.500, Rot über
 6.500 Distanzeinheiten. Der Distanzbalken reicht bis 10.000 Einheiten. Ein Klick
 wechselt nach bestätigter Deaktivierung zur anderen Ortungsdrohne. Ein Klick auf
 die aktive Drohne schaltet sie aus. Bei fehlender Bestätigung wird abgebrochen;
