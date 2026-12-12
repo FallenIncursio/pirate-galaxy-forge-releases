@@ -77,6 +77,12 @@ und Highlight-Dämpfung vorübergehend; die gespeicherten Werte bleiben erhalten
   Beim Fliegen erfasst sie auch die Wartezeit des FPS-Begrenzers, den Abstand
   zwischen Schiff und Kameraziel sowie lokale Abbrüche von Komponenten.
   Für einen Vergleich dieselbe Strecke mit nahem und weitem Zoom fliegen.
+  Bei Flackern oder vielen Gegnern kannst du den Moment mit **Fehler markieren**
+  kennzeichnen. Die Datei `scene.csv` im Aufnahmeordner erfasst Explosionsreflexe
+  und unter D3D11 auch Licht, Schatten, Partikeleffekte und die Zeichenzeiten
+  der Zielvorschauen. Auf Calon lässt sich zusätzlich prüfen, ob das Nachtlicht
+  beim Drehen der Kamera sichtbar bleibt. Die Aufnahme enthält keine Bild- oder
+  Videodaten.
 - **Fehler markieren** setzt bei einer laufenden Aufnahme einen Zeitmarker.
   Ohne Aufnahme sichert Forge die vorhandenen Werte aus bis zu zehn Sekunden.
   Unter **Tasten** lässt sich dafür ein Kürzel festlegen. Die Voreinstellung ist
@@ -93,6 +99,13 @@ und Highlight-Dämpfung vorübergehend; die gespeicherten Werte bleiben erhalten
   keine Verbindung zum Spielserver. Der ZIP-Bericht ergänzt `compatibility.txt`.
   Bei der Gerätekennung wird nur angezeigt, ob eine lokale Datei vorhanden ist;
   Kennungsinhalt, Schlüssel und Fingerprints werden nicht ausgelesen oder exportiert.
+
+Wenn der Einstieg auf einem Planeten oder die Landung hängen bleibt, beendet
+Forge die Vorbereitung nach drei Minuten ohne neue Ladestufe, spätestens nach
+fünf Minuten in der Warteschleife. Bei einem erkannten Ladefehler kann die
+Rückkehr zur Anmeldung früher erfolgen. Im lokalen Bericht steht unter
+`scene.json` auch nach einem erneuten Versuch die zuletzt fehlgeschlagene
+Ladestufe. Der Bericht enthält keine Namen von Piloten oder Lackierungen.
 
 Für Startprobleme und ein eingefrorenes Spiel ist die Diagnose im Starter
 erreichbar. [Diagnoseanleitung](DIAGNOSE.md).

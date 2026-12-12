@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.92](docs/releases/0.2.0-alpha.92.md) | Planeten laden, Nachtlicht auf Calon und Bildzeiten |
 | [0.2.0-alpha.88](docs/releases/0.2.0-alpha.88.md) | Flugbewegung, Bildzeiten und Zielverlust |
 | [0.2.0-alpha.87](docs/releases/0.2.0-alpha.87.md) | OK und Abbrechen in den Spieleinstellungen korrigiert |
 | [0.2.0-alpha.86](docs/releases/0.2.0-alpha.86.md) | Bossauswahl per Klick korrigiert |
