@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.100 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.101 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -68,7 +68,8 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Reisekosten | NÃ¤chster niedrigerer Hypersprungpreis mit Countdown und gÃ¼ltigem Mitgliedschaftsrabatt | Reisefenster; Forge â†’ Anzeige â†’ Karte & Navigation |
 | Sammeln | GroÃŸe Energiekugel markieren, Kryonitstatistik, Drohnen-LevelzeitschÃ¤tzung | Forge â†’ Anzeige â†’ HUD & Widgets / Spielkomfort |
 | Kriegswertung | KW-Tracker, letzte Gutschriften, Kategorien, Verlauf und CSV | Forge â†’ Anzeige â†’ HUD & Widgets |
-| Updates | Lokale Releasehistorie mit Datum, Versionsreihen und Seitenwechsel; leuchtendes F und einmalige PG-Meldung bei ungelesenen Neuigkeiten | Forge â†’ Updates; Anzeige â†’ Meldungen & Discord |
+| Updates | Lokale Historie, Hinweis auf signierte neue Enhanced-Versionen während des Spiels, leuchtendes F und einmalige Meldung | Forge → Updates und Anzeige → Meldungen & Discord |
+| Booster | Originalsymbole am Radar mit Status und Restlaufzeit im Tooltip, Modussperren und Countdown für den Antriebsoptimierer | Anzeige → HUD & Widgets und Layout → Booster |
 | Discord-AktivitÃ¤t | Aktive Mission, StaffelgrÃ¶ÃŸe, Teilnahme an einer Orbitalen Schlacht und optionales Planeten- oder Systembild mit Vorschau und getrennten Freigaben | Forge â†’ Anzeige â†’ Meldungen & Discord |
 | Meldungen | Native PG-Leiste, Alle / Nur wichtige, Testmeldung | Forge â†’ Anzeige â†’ Meldungen & Discord |
 | Anpassung | Statusfarben, eigene Sounds/Musik und lokale Antriebsspuren | Forge â†’ Anzeige / Audio / Antrieb |

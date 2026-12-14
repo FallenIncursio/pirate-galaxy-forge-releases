@@ -429,7 +429,24 @@ und eine kurze Beschreibung. **Neuer**, **Älter** und die Auswahl der Versionsr
 erschließen die gesamte Historie. **Installiert** markiert den aktuellen Client;
 **Neu** am Tab verschwindet, sobald der aktuelle Eintrag angezeigt wurde. Historische Daten sind
 Veröffentlichungsdaten, **Stand** bezeichnet einen noch vorbereiteten Eintrag.
-Die Anzeige benötigt keine Internetabfrage.
+Die Historie ist im Client enthalten und auch offline lesbar.
+
+### Neue Version während des Spielens
+
+Eine öffentliche Enhanced-Installation prüft bei sichtbarem HUD nach etwa
+45 Sekunden und dann alle 15 Minuten den signierten Updatehinweis auf GitHub.
+Bei einer neuen Version zeigt **Updates** oben die Versionsnummer an.
+Ein Klick auf das leuchtende **F** öffnet diesen Hinweis. Du kannst weiterspielen
+und Forge später über den Starter neu starten. Während des Spiels wird kein
+Updatepaket geladen. Die Sandbox prüft den öffentlichen Kanal nicht.
+
+Für die Prüfung sendet Forge keine Pilotennamen, Anmeldedaten oder Spielstände.
+GitHub erhält bei der HTTPS-Anfrage die übliche Verbindungsinformation einschließlich
+der IP-Adresse. **Aus** unter **Anzeige → Meldungen & Discord → Updatehinweise**
+unterbindet weitere automatische Prüfungen im Spiel. Die Prüfung im Starter bleibt
+davon unabhängig. **Nur Leuchten** lässt die Prüfung aktiv.
+
+### Installierte Neuigkeiten
 
 Bei ungelesenen Neuigkeiten leuchtet und glitzert das **F**. Ein Klick öffnet
 direkt den aktuellen Updateeintrag. Zusätzlich erscheint einmal je Version die
@@ -679,6 +696,26 @@ Core verwendet weiterhin seine bisherige Belegung.
 
 Die Ansicht blendet Zusatzanzeigen aus und stellt native Fenster sowie originale lokale Effekte und Sounds wieder her. HUD-Größen, Positionen, Chat-Deckkraft, Favoriten und andere gespeicherte Einstellungen bleiben erhalten. Eingabe-/Stabilitätsfixes, Diagnose und Discord-Freigaben bleiben aktiv. In der oberen Leiste ersetzt das originale **?** den Forge-Knopf. Linksklick öffnet die Spielhilfe. Mit Rechtsklick auf das **?** kehrst du auch ohne Tastenkürzel zu Forge zurück. Erneutes Umschalten stellt die konfigurierte Ansicht wieder her. Der Modus gilt bis zum Umschalten oder Clientende, auch über Szenenwechsel hinweg. Es bleibt der Enhanced-x64-Client, keine 32-Bit-Emulation.
 
+
+## Booster am Radar
+
+**Anzeige → HUD & Widgets → Booster anzeigen** ist voreingestellt. Die Symbolreihe
+erscheint rechts unten neben dem Radar, bei Platzmangel darüber. Ohne laufende
+Booster bleibt sie ausgeblendet. Unter **Layout → Booster** kannst du sie verschieben
+und skalieren. Die Symbole lassen Mausklicks durch. Zeige mit der Maus auf ein
+Symbol, um Namen, Status und gekaufte Restlaufzeit zu sehen.
+
+- **Aktiv** erscheint in Grün, solange der Booster läuft und Forge keine Sperre erkennt.
+- Ein kleines Schloss am Symbol zeigt eine Sperre durch den Spielmodus an.
+- Ein abgedunkeltes Symbol mit Countdown zeigt die vorübergehende Sperre des
+  Antriebsoptimierers. **~** kennzeichnet eine Schätzung. Beim Wechsel vom
+  abgelaufenen Countdown zur aktiven Anzeige leuchtet der Rand kurz grün.
+- Ein gelber Rand am aktiven Symbol zeigt die letzten fünf Minuten der Laufzeit.
+
+Forge merkt sich den Ablauf einer laufenden Sperre je Pilot über einen
+Szenenwechsel hinweg. Die Zeit läuft während des Ladens weiter. Eine
+Zielreparatur allein startet keinen Countdown. Falls der Server seine Wertung
+nicht an den Client meldet, kann die Anzeige abweichen.
 
 ## Locator-Drohnen und Geschenkortung
 
