@@ -331,6 +331,24 @@ her, während Suche und Kategorie bleiben. Die Ansicht wird lokal pro Pilot geme
 Abgeschlossene Einträge behalten die goldene
 Medaille. Unter **Forge → Anzeige** lässt sich die Originalansicht wiederherstellen.
 
+### Einzelabschlüsse prüfen
+
+Beim ersten Öffnen der eigenen Errungenschaften gleicht Forge den vorhandenen
+Stand mit dem Server ab. **Aktualisieren** wiederholt den Abgleich frühestens
+nach 30 Sekunden. Währenddessen kannst du weiter suchen. Bei einer fehlenden
+Antwort bleibt der bisherige Stand lesbar.
+
+Öffne das **?** einer Sammlung, um die Einzelziele zu sehen. **Offen** und
+**Erledigt** filtern die Liste. **[+]** bedeutet bestätigt, **[–]** offen
+und **[?]** unbekannt. Fehlen Einzelwerte, lässt sich aus einem Zähler wie
+10 von 15 allein keine Liste der fehlenden Missionen ableiten. Achte auch
+auf die Bedingungen für Staffel und Piratenmodus.
+
+Bei widersprüchlichen Zahlen zeigt Forge die Abweichung. **Diagnose kopieren**
+übernimmt die Zusammenfassung und die verfügbaren Einträge in die Zwischenablage.
+Du entscheidest selbst, ob du sie an den Support weitergibst. Den Fortschritt
+schreibt weiterhin das Spiel gut.
+
 ## Bossleisten und Staffel
 
 Bossleisten zeigen HP, bekannte Itemklasse und beobachtete Effekte. Ein Klick auf
@@ -450,9 +468,29 @@ zu jeder betreffenden Kategorie. Unbekannte Level zählen zu keinem der beiden
 Levelfilter. Nach dem Installieren bleibt die Liste möglichst beim bisher
 sichtbaren Eintrag; am neuen Listenende wird die Position entsprechend begrenzt.
 
+Das **Drohnensymbol zwischen Filter und Stern** blendet die Bestückung ein
+und aus. Forge merkt sich die Anzeige. Ausblenden lässt den Filter aktiv.
+Die zusätzliche Zeile behält beim Laden ihre Höhe. Forge prüft zuerst die
+sichtbaren Schiffe und merkt sich die Daten je Schiffsinstanz bis zum
+Pilotenwechsel oder einer neuen Verbindung.
+
+Öffne im **Schiffslager → Filter → Drohnen** die Prüfung der eingelagerten
+Schiffe. Wähle einen Zustand und bei Bedarf einen oder mehrere Drohnentypen.
+**Anwenden** übernimmt die Auswahl, **Zurücksetzen** leert die Vorauswahl.
+Bei mehreren Typen genügt ein passender Typ. Bei **Mit aktiven Drohnen**
+muss mindestens eine der gesuchten Drohnen aktiv sein. Die übrigen Hangarfilter
+gelten weiterhin.
+
+Der grüne Rahmen kennzeichnet aktive Drohnen. Inaktive Symbole sind abgedunkelt.
+Ein Ausrufezeichen kennzeichnet eine leere Drohne. Zeige auf die Symbolreihe
+für Name, Stufe und verfügbare Energiedaten. Weitere Symbole fasst Forge bei
+Platzmangel zusammen. Der Server liefert Details schrittweise für die jeweilige
+Schiffsinstanz. Unbekannte Bestückungen kannst du gesondert filtern und über
+**Prüfen** erneut anfragen. Forge wechselt dabei kein Schiff.
+
 Unter **Anzeige → Spielkomfort → Hangar: Suche, Filter und Favoriten** lässt sich
 die ursprüngliche Ansicht wiederherstellen. Unbekannte Modelle bleiben in
-**Alle** und **Sonstige** sichtbar. Es gibt keine zusätzlichen Serverabfragen.
+**Alle** und **Sonstige** sichtbar. Nur die zusätzliche Prüfung der Drohnenbestückung fragt bei Bedarf Schiffsdetails ab.
 
 ## Eigene Sounds und Antriebsspuren
 
@@ -579,7 +617,12 @@ angepasst. Auch Drohnenslots, aktive Markierungen und Energiebalken folgen der
 Größe, einschließlich des Ein- und Ausklappens. Die Tabs in Missionen/Meldungen und Zonenmenü reagieren auch bei schneller
 Klickfolge direkt.
 
-Ein **Rechtsklick auf das Forge-Symbol** öffnet den Layout-Tab mit einem zentrierten
+Ein **Rechtsklick auf das Forge-Symbol** oder das **?** neben dem Schließen-Knopf
+von Forge öffnet die ursprüngliche Hilfe. Dort kannst du **GM kontaktieren**
+oder **Problem melden** wählen. Das Spiel entscheidet, ob ein GM erreichbar ist.
+Ist niemand online, zeigt die Spielhilfe den Hinweis zum Support-Ticket.
+
+**Umschalt + Rechtsklick auf das Forge-Symbol** öffnet den Layout-Tab mit einem zentrierten
 Forge-Fenster bei 100 % als Vorschau. Damit bleibt die Wiederherstellung auch bei
 einer unpraktischen Fenstergröße erreichbar; andere Layouts werden dabei nicht geändert.
 

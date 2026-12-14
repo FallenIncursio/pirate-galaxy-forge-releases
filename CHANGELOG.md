@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.100](docs/releases/0.2.0-alpha.100.md) | Drohnen im Hangar, Hilfe und Errungenschaften |
 | [0.2.0-alpha.98](docs/releases/0.2.0-alpha.98.md) | Grafikfehler beim Laden der Spielwelt |
 | [0.2.0-alpha.97](docs/releases/0.2.0-alpha.97.md) | Todesrückblick und Remnanten-Kampfberichte |
 | [0.2.0-alpha.95](docs/releases/0.2.0-alpha.95.md) | Sirius in 3D, persönliche Drop-Statistik und Rettungseffekt |
