@@ -546,6 +546,56 @@ zuschneiden und mit Einzelpegeln verwenden. **Antrieb** bietet lokale Spuren fü
 das eigene Schiff und zugehörige Drohnen. Diese Vorschauen verändern nicht die
 Darstellung bei anderen Spielern. Die originalen Inhalte bleiben Spielbestandteile.
 
+### Eigene Farben für den Antrieb
+
+Unter **Antrieb → Eigene Farben** gestaltest du eine eigene Spur. Die Vorschau
+im Fenster zeigt eine Beispielszene mit dem Ingenieur. Das Schiff fliegt,
+bremst, hält kurz an und beschleunigt wieder. Wechsle
+zwischen heller und dunkler Umgebung, Nah- und Fernansicht sowie zwei Winkeln.
+**Vergleich** zeigt die Originalfarbe deiner letzten Katalogauswahl für
+die gewählte Form, sonst Blau. Ein weiterer Klick zeigt wieder den Entwurf.
+
+1. Wähle **Uni**, **Zwilling** oder **Tristar** und bei Bedarf eines von acht
+   Designs. Der Name bleibt oben sichtbar. Nach Änderungen steht dort zusätzlich
+   **angepasst**. Hast du unter **Original** eine der 27 farbigen Spuren ausgewählt,
+   kannst du sie mit **Originalfarbe** als Ausgangspunkt übernehmen.
+2. Wähle **Düsenfarbe**, **Düsensaum**, **Spuranfang** oder **Spurende**. Ziehe am senkrechten
+   Farbstreifen für den Farbton und im Feld für Sättigung und Helligkeit.
+   Du kannst auch sechs HEX-Ziffern eingeben, etwa `A855F7` oder `000000`.
+   Die beiden Hälften des Verlaufs wählen Anfang und Ende. **Tauschen** kehrt
+   den Verlauf um. **Leuchten** regelt den Schein unabhängig von der Düse.
+   Änderst du an einer übernommenen Originalfarbe nur Leuchten, Düsenfarbe
+   oder Düsensaum, zeichnet das Spiel weiterhin die originale Spur.
+   **Feinschliff** öffnet die Regler für Breite, Länge und beide Säume.
+   Bei **100 %** übernimmt die Spur die Flugbahn und das Ausklingen der
+   Spielspur. Beim Bremsen verblassen ältere Abschnitte mitsamt ihrem Saum.
+   Im Stand bleibt das Düsenlicht. Deine Drohne kann noch eine eigene Spur
+   ziehen, während sie sich bewegt. Längere Spuren bauen sich im Flug auf.
+   Mit **100 %** setzt du Breite oder Länge einzeln zurück.
+   Die Vorlage behält deine Feinwerte bei. Klicke neben **Düsensaum** oder
+   **Spursaum** auf die Modustaste, um zwischen **Auto**, **Farbe** und
+   **Aus** zu wechseln. Auto leitet den Ton aus deinem Design ab. Eine
+   Farbänderung lässt einen ausgeschalteten Saum aus. Bei Schwarz hilft
+   ein schwacher farbiger Rand, die Spur vor dunklem Hintergrund zu erkennen.
+3. **+ Farbe** merkt sich die ausgewählte Farbe. **+ Design** merkt sich
+   Spurform, alle Farben, die Reglerwerte und die zugrunde liegende
+   Spielspur. So bleibt das Ausklingen beim Laden gleich. Pro Pilot bleiben je sechs
+   Favoriten erhalten. Ein siebter verdrängt den ältesten. Klicke auf einen
+   Favoriten zum Laden und auf **Entfernen** zum Löschen.
+4. **Am Schiff** schaltet die Vorschau am eigenen Schiff ein oder aus.
+   **Drohnen** bezieht deine Drohnen ein. Im Flug beeinflussen Geschwindigkeit,
+   Perspektive und Hintergrund die sichtbare Länge und Farbe der Spur.
+5. **Übernehmen** speichert die aktuelle Form mit ihren Farben und aktiviert
+   sie lokal, auch nach einer Landung oder Anmeldung. **Verwerfen** und das
+   Verlassen des Editors verwerfen offene Änderungen. Favoriten bleiben
+   gespeichert. **Standard** schaltet auf den ausgerüsteten Antrieb zurück.
+
+Bei vermessenen Düsen, etwa am META-SDX Ingenieur oder an der Fußballdrohne,
+färbt Forge die Düsenfläche.
+Bei anderen Formen setzt Forge das Licht und den weichen Saum direkt an
+den jeweiligen Anschluss. Die ursprüngliche Oberfläche bleibt sichtbar.
+Andere Spieler sehen weiterhin die echte Ausrüstung.
+
 ## Legierungen vergleichen
 
 Unter **Legierungen** neben **Antrieb** stehen 27 originale Varianten aus neun
