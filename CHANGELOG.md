@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.102](docs/releases/0.2.0-alpha.102.md) | Schadensvorschau für große Remnant-Orbitalschläge |
 | [0.2.0-alpha.101](docs/releases/0.2.0-alpha.101.md) | Booster am Radar und Updates im Spiel |
 | [0.2.0-alpha.100](docs/releases/0.2.0-alpha.100.md) | Drohnen im Hangar, Hilfe und Errungenschaften |
 | [0.2.0-alpha.98](docs/releases/0.2.0-alpha.98.md) | Grafikfehler beim Laden der Spielwelt |

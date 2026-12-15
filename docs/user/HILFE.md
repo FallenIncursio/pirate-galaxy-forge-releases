@@ -372,6 +372,36 @@ verblasst er. Eine grün-weiße Lichtwelle zeigt die bestätigte Rettung an.
 Rückmeldung unabhängig von der roten Lebenswarnung ein und aus. Die Option
 ist anfangs aktiv. Reduzierte Blitze dämpfen den Effekt.
 
+## Schadensvorschau bei Remnant-Orbitalschlägen
+
+Unter **Anzeige → Kampf & Staffel → Warnungen** ist **Schadensvorschau am
+Lebensbalken** anfangs eingeschaltet. Sobald du in einer bekannten großen
+Remnant-Warnfläche stehst, zeigt dir die untere HUD-Leiste den geschätzten
+Verlust. Hellblau pulsiert auf der Schutzspur für Schild und Protektor.
+Orange markiert gefährdete LP. Rot warnt vor einer möglichen Zerstörung.
+Fängt der Schutz voraussichtlich den gesamten Schaden ab, siehst du nur
+die hellblaue Markierung. Kleine Verluste bekommen eine Mindesthöhe,
+soweit der gefüllte Balken Platz bietet. Bei reduzierten Blitzen bleiben
+beide Markierungen ruhig.
+
+Die Vorschau passt sich an, wenn du aus einem Kreis fliegst, repariert
+wirst oder sich deine Schutzreserve ändert. Bei mehreren Kreisen wird
+der vorhandene Schutz nur einmal angerechnet. Ohne verlässliche
+Schutzwerte rechnet Forge vorsichtshalber ohne Schild.
+
+Unter **Diagnose → Remnant-Aufnahme starten** kannst du den Verlauf lokal
+aufzeichnen. Beende die Aufnahme und öffne den Remnant-Bericht. Für jeden
+beobachteten großen Schlag siehst du den letzten Stand im Kreis, Schutz und
+LP-Prognose sowie den bestätigten LP-Abzug, falls der Client ihn gemeldet
+hat. Eine Null bedeutet gemessene null LP, ein Strich einen fehlenden Wert.
+Auch bei erneutem Eintritt zählt derselbe Kreis nur einmal. Die Zuordnung
+zum Träger bleibt offen, wenn die Quelle nicht eindeutig erkennbar ist.
+
+Der tatsächliche Schaden kann abweichen. Forge nutzt zunächst die gemeldete
+Angriffsstärke und lernt lokal aus vergleichbaren eigenen Treffern. Bei
+ausgeschalteten Orbitalschlaghinweisen und in der Originalansicht entfällt
+die Markierung.
+
 ## Reparaturfelder
 
 Unter **Anzeige → Kampf & Staffel** gibt es getrennte Auswahlen für **Spieler**,
