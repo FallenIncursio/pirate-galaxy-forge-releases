@@ -86,6 +86,22 @@ ein fehlender Partikeleffekt kann auf einen abgefangenen Shaderfehler hinweisen.
 
 ## Diagnose im Spiel
 
+### Automatische Clientdiagnose
+
+Sobald dein Pilot geladen ist, sendet Enhanced den Clienttyp und eine für diese
+Verbindung erzeugte Pilotenkennung über HTTPS an `forge-api.arcenciel.io`.
+Die Meldung erfolgt automatisch bei jeder neuen Verbindung. Den Verbindungsstatus
+siehst du unter **Übersicht**. Bei einer Störung kannst du weiterspielen.
+
+Der Forge-Entwickler kann den Typ bei der Fehlersuche an sichtbaren Schiffen und
+in der Freundesliste zuordnen. Die Kennung entsteht aus Spielserver und Piloten-ID
+mit einem neuen Zufallswert. Die Meldung enthält weder den Pilotennamen noch
+Chat, Freundesliste oder Zugangsdaten. Der Dienst verarbeitet die IP-Adresse für
+die Verbindung und entfernt die Meldung aus dem Arbeitsspeicher, sobald er das
+Verbindungsende erkennt. Er führt keinen Verlauf der Sitzungen.
+
+### Weitere Diagnosefunktionen
+
 **Diagnose** steht direkt links neben **Updates**. Die linke Navigation führt zu
 **Übersicht**, **Aufnahmen**, **Spielsysteme** und **Berichte**.
 

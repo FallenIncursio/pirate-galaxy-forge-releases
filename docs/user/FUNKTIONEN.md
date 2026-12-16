@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.103 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.104 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -41,6 +41,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Anzeige-Einstellungen | Acht Themenbereiche, Suche über alle Optionen, ausklappbare Details und gemeinsame Übernehmen-/Verwerfen-Fußzeile für Grafik und Anzeige; bestehende Werte bleiben erhalten | Forge → Anzeige |
 | Originalansicht | Temporäre Core-nahe Darstellung mit nativen Ansichten und Effekten; HUD-Layout, gespeicherte Einstellungen und Eingabefixes bleiben erhalten. Nur für die laufende Sitzung, standardmäßig aus. | F9, frei belegbar; Forge → Anzeige → HUD & Widgets |
 | Pinganzeige | Signalbalken und Pingwert ein-/ausblenden; FPS-Anzeige rÃ¼ckt nach, passive Diagnose bleibt aktiv | Forge â†’ Anzeige â†’ HUD & Widgets |
+| Automatische Clientdiagnose | Enhanced meldet beim Anmelden den Clienttyp und eine wechselnde Pilotenkennung an forge-api.arcenciel.io. Nur der Forge-Entwickler sieht die Zuordnung für die laufende Sitzung. | Forge → Diagnose → Übersicht |
 | Bauplanliste | Mehrwortsuche in beliebiger Reihenfolge, Typ-/Bereichs-/Fortschrittsfilter mit originalen Spielbezeichnungen, eigene Bereiche fÃ¼r Events und RDX/Parsec, optionales automatisches Abhaken vollstÃ¤ndiger BPs; stabile Seiten beim Markieren, Vergleich und Einkaufsplan | Forge â†’ BauplÃ¤ne / AusrÃ¼stung; Anzeige â†’ Spielkomfort |
 | Bauplanexport | CSV aller gefilterten Treffer, einschlieÃŸlich Teilezahlen, System und Bereich | Forge â†’ BauplÃ¤ne â†’ CSV exportieren |
 | Layout-Editor | Forge-Fenster, fÃ¼nf Forge-Anzeigen und sieben native Standardbereiche und Kurzmeldungen sowie Bossleiste und Boss-/Staffel-/Remnant-Zusatzfenster anordnen; Chatleisten-Deckkraft, Suche/Kategorien, individuelle GrÃ¶ÃŸe mit originalen Icons, gekoppelte SeitenmenÃ¼s, Vorschau, Ãœbernehmen/Verwerfen und bestehende Widget-Sperren | Forge â†’ Layout |
