@@ -2,23 +2,23 @@
 
 Inoffizieller 64-Bit-Communityclient für Pirate Galaxy.
 
-**[Windows-Installer herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.104/PirateGalaxyForge-0.2.0-alpha.104-Setup.exe)** · **0.2.0-alpha.104**
+**[Windows-Installer herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.105/PirateGalaxyForge-0.2.0-alpha.105-Setup.exe)** · **0.2.0-alpha.105**
 
 Die gemeinsame Core-Technik mit zusätzlichen Forge-Anzeigen: Baupläne mit Fundorten und CSV, Boss-/Staffelleisten, Errungenschaftenfilter, OTB-/Gravitonen-Widgets und anpassbare Effekte.
 
 [Installation](docs/user/INSTALLATION.md) · [Funktionen und 32-Bit-Vergleich](docs/user/FUNKTIONEN.md) · [Bedienung](docs/user/HILFE.md) · [Diagnose](docs/user/DIAGNOSE.md) · [Quellen](docs/sources/QUELLEN.md)
 
-**[Mac-Starter herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.104/PirateGalaxyForge-Enhanced-0.2.0-alpha.104-macOS.zip)** · [Apple-Silicon-Anleitung](docs/user/MAC.md) · CrossOver separat erforderlich; Mac-App noch nicht notarisiert.
+**[Mac-Starter herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.105/PirateGalaxyForge-Enhanced-0.2.0-alpha.105-macOS.zip)** · [Apple-Silicon-Anleitung](docs/user/MAC.md) · CrossOver separat erforderlich; Mac-App noch nicht notarisiert.
 
-## Neu in 0.2.0-alpha.104
+## Neu in 0.2.0-alpha.105
 
-Automatische Clientdiagnose. [Änderungen und Prüfstand](docs/releases/0.2.0-alpha.104.md) · [Alle Versionen](CHANGELOG.md).
+Bauplanfunde und eigene Aufnahmen. [Änderungen und Prüfstand](docs/releases/0.2.0-alpha.105.md) · [Alle Versionen](CHANGELOG.md).
 
 ## Core und Enhanced
 
 | Core | Enhanced |
 | --- | --- |
-| [0.2.0-alpha.50](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.104](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
+| [0.2.0-alpha.50](https://github.com/FallenIncursio/pirate-galaxy-forge-core-releases) | [0.2.0-alpha.105](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) |
 | Gemeinsame Technik und ausgewählter Komfort | Core plus zusätzliche Forge-Funktionen |
 
 Getrennte Installationen und Updatekanäle; eine gemeinsame Core-Implementierung.

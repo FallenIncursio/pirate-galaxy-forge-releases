@@ -279,20 +279,64 @@ ohne Pilotennamen, Combat-Log oder Positionsdaten.
 ## Persönliche Drop-Statistik
 
 Unter **Forge → Drops** wählst du **Sitzung**, **Heute** oder **Gesamt**.
-Die Messung beginnt mit diesem Update. Die Filter grenzen Planet, Gegner,
-Gruppe und Bauplan-Booster ein. Über das Scanfenster kannst du den gescannten
-Gegner direkt aufrufen. **CSV exportieren** speichert die gefilterte
-Auswahl im selben lokalen Exportordner wie die Bauplanliste.
+Seit alpha.105 beginnt eine getrennte Messung. **Altstand bis .104** zeigt
+die alten Gesamtwerte mit ihren damaligen Einschränkungen. Der Altstand bleibt
+unverändert und fließt nicht in neue Quoten ein.
 
-Die Tabelle berücksichtigt Gegner, bei denen du den letzten Treffer hattest.
-Für die Quote braucht Forge eine bekannte Position und einen eindeutig
-zuordenbaren sichtbaren Bauplan in der Nähe. Gezählt werden Abschüsse mit
-mindestens einem solchen Bauplan. Das Zeitfenster reicht von 1,2 Sekunden
-vor bis 1,2 Sekunden nach dem Treffer. In einem dichten Kampf können
-Beobachtungen fehlen oder falsch zugeordnet werden. Die Prozentwerte sind
-persönliche Schätzungen. Die tatsächliche Serverchance ist unbekannt.
+- **Am Boden** zählt aktuell beobachtbare Baupläne im aktiven Gebiet. Auch bei **Heute** und **Gesamt** ist das eine Momentaufnahme.
+- **Abschüsse** zählt jeden besiegten Gegner pro Leben einmal. Forge prüft die Quelle, den gemeldeten Schaden und die Lebenspunkte. Zeigt der Treffer schon null Lebenspunkte, kann Forge einen zuvor lebend beobachteten Gegner über denselben Schuss oder im Solospiel über die kurz zuvor beobachtete Zielauswahl zuordnen. Ein Schuss oder das Verschwinden eines Gegners allein reicht nicht.
+- **Beim Eintritt** erfasst den beobachteten Anfangsbestand. **Neu gesehen** zählt weitere Sichtungen je Objekt einmal. **BP offen** wird noch geprüft. **Ungeklärt** bleibt als Gebietsfund erhalten, wenn sich keine eindeutige Gegnerzeile bestimmen lässt.
+- **Gesammelt** und **Gold gesammelt** zählen bestätigte eigene Aufnahmen auch später und unabhängig vom letzten Treffer.
 
-Die Gebietssumme trennt sichtbare von selbst eingesammelten Bauplänen.
+Planet, Gruppe und BP-Booster filtern die Auswahl. Der Gegnerfilter gilt für
+die Tabelle. Über das Scanfenster rufst du den gescannten Gegner direkt auf.
+**CSV exportieren** speichert Gebiets- und Gegnerzeilen im lokalen Exportordner
+der Bauplanliste. Du siehst dort auch, wie viele Abschüsse noch in Prüfung
+sind und wie viele gesammelte Baupläne keinem Gegner zugeordnet sind.
+Zwei zusätzliche Spalten zeigen, wie viele Abschüsse Forge bei einem Wechsel
+auf null ohne weiteren abgezogenen Schaden und wie viele über den früheren
+Zielverlauf erkannt hat. Beide Zahlen sind in der Abschusssumme enthalten.
+Die Gegnerzeilen sind Teilmengen der Gebietssummen. Addiere sie getrennt.
+
+**BP** zählt einzelne zugeordnete Baupläne, **Gold** die goldenen darunter.
+Die **BP-Quote** zeigt den Anteil auswertbarer eigener Abschüsse mit mindestens
+einem Bauplan. **Auswertbar** zeigt, wie viele Abschüsse dafür berücksichtigt
+wurden. „—“ steht für fehlende Messwerte oder eine unsichere Nullquote.
+Eine positive Quote kann sich auf einen Teil der Abschüsse beziehen.
+Die Quote ist eine lokale Schätzung. Die Serverchance ist unbekannt.
+
+Für einen Treffer ohne weiteren Lebenspunktverlust muss der gemeldete
+Schaden zum letzten beobachteten Lebenspunktestand passen. Bei konkurrierenden
+Angriffen verzichtet Forge auf diese Zuordnung. Für denselben Schuss gilt eine
+Grenze von drei Sekunden. Eine alleinige Zielbeobachtung gilt höchstens
+1,2 Sekunden und nur im Solospiel. Fehlen die Belege, können Abschüsse fehlen.
+
+Forge prüft die Position vor der Aufnahme mehrfach. Der Suchradius beträgt
+**4,0 Kartenkoordinaten** (600 Welteinheiten). Maßgeblich ist die erste Meldung
+des Bauplans, auch wenn er erst später sichtbar wird. Forge berücksichtigt
+Abschüsse bis zu 1,2 Sekunden davor oder danach. Hat der Beschuss eines Gegners
+erst nach der Meldung begonnen, scheidet er aus. Im Solospiel kann eine Meldung
+bis drei Sekunden nach dem Abschuss zählen, wenn Gebiet, Gruppe und Booster
+gleich geblieben sind. Forge wartet bis zu vier Sekunden auf Sichtbarkeit und
+Position. Bereits gezählte Abschüsse bleiben bis zu sieben Sekunden in Prüfung.
+
+Passen mehrere eigene Abschüsse zur **selben Gegnerzeile**, zählt der Bauplan
+dort genau einmal. Auch die eigene Aufnahme erscheint in der Zeile. Die
+betroffenen Abschüsse bleiben außerhalb der Quote und **Seit BP** bleibt
+für diese Zeile im gewählten Zeitraum offen. Bei verschiedenen Gegnerzeilen,
+unklarer Herkunft oder unsicherer Position bleibt der Fund ungeklärt.
+Die CSV trennt Funde mit eindeutigem Abschuss von Funden nur mit Gegnerzeile
+und zeigt die eigenen Aufnahmen aus der zweiten Gruppe separat.
+
+Im lokalen Diagnosebericht enthält **drop-statistics.json** Zähler und bis zu
+96 Ereignisse der aktuellen Szene. Eine lokale Nummer je Gegnerleben verbindet
+Zielbeobachtung, Beschuss, Treffer und zugeordneten Fund. Die Fundnummer
+verbindet die Sichtung mit der Aufnahme. Relative Zeiten, Lebenspunkte, Quellenart,
+Entfernungen in Welt- und Karteneinheiten, die Zahl passender Abschüsse und
+wegen späteren Beschusses ausgeschlossene Gegner helfen bei der Prüfung.
+Die Datei enthält keine Namen, Spielkennungen oder absoluten Koordinaten.
+Die Messung verwendet vorhandene Spielereignisse ohne zusätzliche Serveranfragen.
+
 Kryonit stammt aus den erhaltenen Meldungen. Der Energieverbrauch ist aus
 Änderungen des Energievorrats geschätzt. Stundensätze erscheinen ab einer
 Minute Messzeit. Die Summen bleiben pro Pilot auf diesem Rechner.

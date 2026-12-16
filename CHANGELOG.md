@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.105](docs/releases/0.2.0-alpha.105.md) | Bauplanfunde und eigene Aufnahmen |
 | [0.2.0-alpha.104](docs/releases/0.2.0-alpha.104.md) | Automatische Clientdiagnose |
 | [0.2.0-alpha.103](docs/releases/0.2.0-alpha.103.md) | Eigene Antriebsdesigns |
 | [0.2.0-alpha.102](docs/releases/0.2.0-alpha.102.md) | Schadensvorschau für große Remnant-Orbitalschläge |
