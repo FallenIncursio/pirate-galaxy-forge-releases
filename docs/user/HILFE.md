@@ -343,6 +343,10 @@ Minute Messzeit. Die Summen bleiben pro Pilot auf diesem Rechner.
 
 ## Sirius und Errungenschaften
 
+Beim Öffnen der Sirius-Sternenkarte erscheinen Quarc-Markierungen, Sprungkreis und Prognose erst, wenn die Kamera und die Planeten verfügbar sind. Die Karte selbst öffnet das Spiel wie gewohnt. Beim Schließen der Karte verwirft Forge die Verweise auf die Szene. Gespeicherte Routendaten bleiben erhalten.
+
+Nach einem Abbruch zeigt der Starter an, ob das Spiel bereits beendet ist. Über die Diagnose kannst du den zuletzt erreichten Schritt des Kartenaufbaus lokal sichern. Wenn das Spiel noch hängt, kannst du weiter warten. Vor einem erzwungenen Beenden fragt der Starter gesondert nach.
+
 Öffne mit deinem Clan zunächst die Sirius-Sternkarte. **Forge → Sirius**
 zeigt dir anschließend auch außerhalb der Singularität die zuletzt erfasste
 Karte mit Zeitstempel. Forge trennt die Daten nach Pilot, Server und Clan.
