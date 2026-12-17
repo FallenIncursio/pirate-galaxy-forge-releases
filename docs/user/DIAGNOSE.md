@@ -52,6 +52,36 @@ Es erfolgt kein automatischer Upload. Für einen Vergleich nach Möglichkeit
 dieselben Einstellungen nutzen und anschließend den Wechsel in den Orbit markieren.
 Ein hoher Heapwert allein beweist kein Speicherleck.
 
+In Enhanced enthält die lokale Aufnahme **Ruckler · 30 s** in `scene.csv`
+auch die Zeit für HUD, Bossleiste, Staffel, Komponenten, Treffer, Orbitalwarnungen,
+Reparaturfelder und die Vorschau der Antriebsspuren. Die Geländeberechnung ist
+in der Zeit für Orbitalwarnungen enthalten. Die Werte sind in Nanosekunden
+angegeben und können sich überschneiden. Unter D3D11 enthält `gpu_render_ns`
+die GPU-Zeit des Renderabschnitts, sofern sie bereits verfügbar ist. Der Wert
+`-1` bedeutet, dass keine Messung vorliegt, auch bei D3D9. Für diese zusätzlichen
+Werte speichert Forge keine Namen oder Positionen.
+
+In derselben Datei zählen `buddy_icons` und `message_icons` die angeforderten
+Symbole. Die jeweiligen `*_icon_hits` zählen bereits passende Texturen.
+`buddy_text_hits` erfasst unveränderte Beschriftungen, `stale_icons` verworfene
+Ladeantworten und `message_updates` Aktualisierungen der Meldungsliste.
+`target_fits`, `target_fallbacks` und `target_fit_ns` beziehen sich auf die
+Größenberechnung der Zielanzeige. Das Laden des Layouts wird weiterhin in
+`frames.csv` gemessen.
+
+Bei `memory_sample=1` enthält die Zeile eine im Hintergrund erfasste
+Speicherstichprobe. `memory_delay_ns` gibt den Abstand zur Anforderung an.
+Vergleiche privaten Prozessspeicher, Arbeitssatz, Java-Heap, direkte und
+eingeblendete Puffer sowie lokalen und nicht lokalen GPU-Speicher getrennt.
+Einige Werte überschneiden sich. Forge fordert höchstens eine Stichprobe pro
+Sekunde an. Bei `resource_sample=1` kommen höchstens alle fünf Sekunden
+Bestände für Texturen, Meshes und Materialien hinzu. `*_complete=0` kennzeichnet
+unvollständige Zählungen. Unverfügbare oder übergelaufene Bytewerte erhalten
+`-1`. Die Ressourcenverwaltung liefert Schätzwerte. Für den belegten
+Grafikspeicher nutze die gesonderten GPU-Werte, sofern verfügbar.
+Für längere Vergleiche empfiehlt sich die Langzeitaufnahme mit wiederholtem
+Szenenwechsel und dem Heapwert nach der Speicherbereinigung.
+
 Enhanced ergänzt im Layoutbericht Zähler für Tab-Anpassungen, wiederverwendete
 Ergebnisse, Textmessungen, neu erkannte Fenster und Geometrieabfragen. Sie helfen,
 UI-Arbeit bei Ruckleraufnahmen einzuordnen; allein belegen sie keine Rucklerursache.
