@@ -214,7 +214,7 @@ Fliege mit einer aktiven A036 bis zum zweiten Scan geradeaus, biege ab und
 fliege mindestens bis zum dritten Scan weiter. Öffne die Planetenkarte und
 warte möglichst eine direkte Zielmeldung ab. Speichere dann unter
 **Diagnose → Berichte → Bereinigten Bericht speichern** den Bericht.
-Der Eintrag `locator.json` (Format 4) enthält bis zu 64 Ortungsereignisse.
+Der Eintrag `locator.json` (Format 5) enthält bis zu 256 Ortungsereignisse.
 Eine Ruckleraufnahme ist dafür nicht erforderlich.
 
 - `in_flight_accepted` zählt angenommene Flugmessungen. `grouped` und `range_de`
@@ -233,6 +233,21 @@ Eine Ruckleraufnahme ist dafür nicht erforderlich.
   `fault_phase`, `error_type` und `fault_count` grenzen lokale Fehler ein.
   Ein Fehlerereignis enthält die betroffene Anzeige, den Slot und soweit bekannt
   die Quellzeile. Das Widget und die Karte können unabhängig neu aufgebaut werden.
+
+- `session_reset_reason`, `tracks_preserved` und `tracks_restored` zeigen den
+  letzten Szenenwechsel und die Anzahl der gesicherten und wiederhergestellten
+  Messreihen. `marker_removed_reason` benennt den letzten Löschgrund.
+- `stash_detected` zählt beobachtete eigene Treffer am Versteck, `stash_destroyed`
+  die erkannten tödlichen Treffer. `stash_matched_slot` gibt die Drohnennummer
+  an, bei fehlender oder mehrdeutiger Zuordnung steht dort null.
+- `timers` enthält je Drohne `cooldown_remaining_ms`, `cooldown_source` und
+  `first_scan_delay_ms`. −1 bedeutet, dass der Zeitwert noch fehlt.
+  `early_scan_recovered` zählt nachgeholte Entfernungsmeldungen beim Landen.
+
+Für einen Rückkehrtest mit abgeschalteter Drohne in den Orbit fliegen, erneut
+landen und die Karte öffnen. Dasselbe nach einer Wiederbelebung prüfen. Nach
+einem eigenen Abschuss eines Geschenkverstecks die gelbe Kachel und den
+Wechsel auf Grau beobachten und den Bericht speichern.
 
 Für einen Wechseltest kurz vor dem erwarteten Scan die Drohne wechseln und nach
 der nächsten Meldung exportieren. Bei längeren Versuchen zwischendurch speichern.

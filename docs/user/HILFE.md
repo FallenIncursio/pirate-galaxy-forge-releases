@@ -921,16 +921,26 @@ aktiven Ortungsdrohnen ist eine sichere Zuordnung nicht immer möglich.
 
 **Grob** kennzeichnet einen besonders großen Suchbereich. Fliege für die nächste
 Messung seitlich weiter. Das verfeinert die Schätzung oft schon beim nächsten Scan.
-Ein kurzer Durchflug durch einen Suchbereich lässt die Schätzung bestehen. Nach
-einem längeren Besuch in der Zielmitte und anschließendem Weiterflug entfernt
-Forge den alten Marker.
+Deine Markierungen bleiben während der Anmeldung erhalten, auch wenn du die
+Drohne ausschaltest, dein Schiff zerstört wird oder du in den Orbit fliegst.
+Auf der Karte siehst du immer nur Ziele der aktuellen Oberfläche. Bei der
+Rückkehr werden auch angefangene Messreihen fortgesetzt. Einzelne Messpunkte
+verfallen nach fünf Minuten. Ein fertiger Zielpunkt bleibt erhalten.
 
-**Messungen zurücksetzen** beginnt eine neue Ortung. Einzelne Messpunkte verfallen
-nach fünf Minuten. Bestätigte Ziele verschwinden beim Verlassen des besuchten
-Zielbereichs oder nach 45 Sekunden ohne erneute Bestätigung. Forge erkennt das
-Einsammeln nur indirekt. Ein neues Energiemuster, eine widersprechende Entfernung,
-Szenenwechsel oder Relog verwerfen alte Ziele. Die Originalansicht blendet die
-Zusatzanzeigen aus. Die Ortung verwendet vorhandene Meldungen ohne neue Abfragen.
+**Erster Scan erwartet** erscheint beim Start der Suche. Vor dem ersten
+Zeitwert zeigt eine inaktive Drohne ihr Intervall. Sobald eine Meldung
+eintrifft, läuft der Countdown unabhängig von der Auswahl weiter.
+
+**Gelb** bedeutet, dass Forge deinen Abschuss eines Geschenkverstecks eindeutig
+zuordnen konnte. Die Markierung verschwindet sofort. Die Kachel wird wieder
+grau, wenn der nächste Scan möglich ist. Bei überlappenden Zielen lässt Forge
+die Markierungen im Zweifel stehen. Weiterfliegen allein löscht kein Ziel.
+
+**Messungen zurücksetzen** löscht die Ortungen auf allen Planeten. Auch ein
+Schiffwechsel, ein Pilotwechsel und die Abmeldung beginnen eine neue Suche.
+Eine ausgetauschte Drohne oder ein neues Energiemuster betrifft nur den
+jeweiligen Slot. Die Originalansicht blendet die Zusatzanzeigen aus.
+Forge verwendet bereits empfangene Meldungen ohne neue Abfragen.
 
 ## Leere Reiseziele
 
