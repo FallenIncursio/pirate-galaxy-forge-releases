@@ -2,6 +2,21 @@
 
 [Übersicht](../../README.md) · [Alle Funktionen und Vergleich](FUNKTIONEN.md) · [Installation](INSTALLATION.md) · [Diagnose](DIAGNOSE.md)
 
+## Wenn das Spiel beim ersten Start wieder verschwindet
+
+Der Starter prüft das Spielarchiv vor dem ersten Bild. Windows-Benutzernamen
+mit Umlauten und internationalen Zeichen kannst du beibehalten. Die Prüfung
+gilt für Direct3D 11 und Direct3D 9.
+
+- **Datei gesperrt** – Warte, bis die andere Anwendung die Datei freigibt, und wähle **Erneut versuchen**.
+- **Zugriff verweigert** – Prüfe die Leserechte für den Forge-Datenordner. Den Pfad findest du im Startmenü unter **Pirate Galaxy Forge - Einstellungen**.
+- **Archiv fehlt oder ist beschädigt** – Wähle **Installation reparieren**. Dein Profil, deine Einstellungen und gespeicherten Anmeldedaten bleiben erhalten.
+
+Über **Diagnose speichern** kannst du direkt im Fehlerfenster eine lokale ZIP-Datei
+erstellen. Der Bericht hält die Prüfstufe, den Fehlercode und die Information
+fest, ob der Pfad Zeichen außerhalb von ASCII enthält. Der Benutzerpfad bleibt
+privat. Das Speichern löst keinen Versand aus.
+
 ## Forge öffnen und Einstellungen übernehmen
 
 Der **F-/Forge-Knopf** in der oberen Menüleiste öffnet den Dialog.
