@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.110 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.50 Â· Enhanced 0.2.0-alpha.111 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -76,7 +76,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Meldungen | Native PG-Leiste, Alle / Nur wichtige, Testmeldung | Forge â†’ Anzeige â†’ Meldungen & Discord |
 | Anpassung | Statusfarben, eigene Sounds/Musik und lokale Antriebsspuren mit Farbverläufen, einstellbarer Länge, getrennten Säumen, 3D-Vorschau mit Bremsmanöver und Designfavoriten | Forge → Anzeige / Audio / Antrieb |
 | Legierungen | 27 Legierungen mit Familien-/Farbfilter vergleichen und vorÃ¼bergehend oder dauerhaft nur lokal am eigenen Schiff anzeigen | Forge â†’ Legierungen |
-| Locator-Drohnen | Drohnenkacheln mit Scanzeit und manueller Auswahl, lokale Kartenortung mit Suchradius und gespeicherten Zielen nach Wiederbelebung und Orbitwechsel | Forge → Anzeige → HUD & Widgets / Karte & Navigation; Layout → Locator-Drohnen |
+| Locator-Drohnen | Ortungsdrohnen mit Sofortscans beim Wechsel, Scanzeit pro Kachel und Kartenmarkierungen, die nach Wiederbelebung und Orbitwechsel erhalten bleiben | Forge → Anzeige → HUD & Widgets / Karte & Navigation; Layout → Locator-Drohnen |
 
 Die Originalhilfe bleibt in Core erhalten. Enhanced verwendet den Forge-Einstieg.
 Core enthÃ¤lt keine versteckt aktivierbaren Enhanced-Module.

@@ -907,15 +907,20 @@ Aktivierung. Diese Anzeige sperrt keine Aktionen.
 
 Bei einer Schätzung steht **~** vor den Zielkoordinaten. Die DE-Zahl daneben
 gibt den ungefähren Suchradius an. Die grüne Nummer auf der Karte entspricht
-dem Drohnenslot. Eine direkte Zielmeldung hat Vorrang. **Bestätigt** bezeichnet
-das vom Spiel gemeldete Kartenfeld und kann auch vor dem dritten Scan erscheinen.
+dem Drohnenslot. Am unteren Kartenrand steht sie über dem Ziel. Meldet das
+Spiel das Kartenfeld direkt, siehst du **Bestätigt** und drei grüne Häkchen
+auch vor dem dritten Scan. Eine unmittelbar wiederholte Bestätigung desselben
+Feldes startet den Countdown nicht neu. Im Orbit zeigen die Kacheln für
+bekannte Zielplaneten den Namen aus dem Spiel.
 
 Ein Klick auf eine andere Kachel wechselt nach bestätigter Deaktivierung zur
 gewählten Ortungsdrohne. Ein Klick auf die aktive Drohne schaltet sie aus.
 Ohne Bestätigung bricht der Wechsel ab. Forge wiederholt ihn nicht automatisch.
-Bereits empfangene Scans der bisherigen Drohne bleiben erhalten. Die erste
-eindeutige Meldung der neuen Drohne kann sofort zählen. Bei **Scan wird zugeordnet**
-prüft Forge die Flugposition und Messreihen beider Drohnen. Eine Meldung ohne
+Bereits empfangene Scans der bisherigen Drohne bleiben erhalten. Meldet die
+neue Drohne schon während der Aktivierung eine Entfernung oder ein Ziel, zählt
+die Meldung mit der Bestätigung des Wechsels. Du kannst weiterfliegen. Forge
+verwendet die Flugposition und Messzeit vom Empfang. Bei **Scan offen · 1 auf 4**
+prüft Forge noch, ob die Meldung zu Drohne 1 oder 4 gehört. Eine Meldung ohne
 eindeutige Zuordnung bleibt bis zu 30 Sekunden offen. Bei mehreren gleichzeitig
 aktiven Ortungsdrohnen ist eine sichere Zuordnung nicht immer möglich.
 
@@ -932,8 +937,9 @@ Zeitwert zeigt eine inaktive Drohne ihr Intervall. Sobald eine Meldung
 eintrifft, läuft der Countdown unabhängig von der Auswahl weiter.
 
 **Gelb** bedeutet, dass Forge deinen Abschuss eines Geschenkverstecks eindeutig
-zuordnen konnte. Die Markierung verschwindet sofort. Die Kachel wird wieder
-grau, wenn der nächste Scan möglich ist. Bei überlappenden Zielen lässt Forge
+zuordnen konnte. Die Markierung verschwindet sofort. Die Kachel bleibt für
+mindestens eine Sekunde gelb. Sobald der Countdown abgelaufen ist, wird sie
+wieder grau und zeigt **Neue Suche möglich**. Bei überlappenden Zielen lässt Forge
 die Markierungen im Zweifel stehen. Weiterfliegen allein löscht kein Ziel.
 
 **Messungen zurücksetzen** löscht die Ortungen auf allen Planeten. Auch ein

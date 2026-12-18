@@ -214,7 +214,7 @@ Fliege mit einer aktiven A036 bis zum zweiten Scan geradeaus, biege ab und
 fliege mindestens bis zum dritten Scan weiter. Öffne die Planetenkarte und
 warte möglichst eine direkte Zielmeldung ab. Speichere dann unter
 **Diagnose → Berichte → Bereinigten Bericht speichern** den Bericht.
-Der Eintrag `locator.json` (Format 5) enthält bis zu 256 Ortungsereignisse.
+Der Eintrag `locator.json` (Format 6) enthält bis zu 256 Ortungsereignisse.
 Eine Ruckleraufnahme ist dafür nicht erforderlich.
 
 - `in_flight_accepted` zählt angenommene Flugmessungen. `grouped` und `range_de`
@@ -237,9 +237,15 @@ Eine Ruckleraufnahme ist dafür nicht erforderlich.
 - `session_reset_reason`, `tracks_preserved` und `tracks_restored` zeigen den
   letzten Szenenwechsel und die Anzahl der gesicherten und wiederhergestellten
   Messreihen. `marker_removed_reason` benennt den letzten Löschgrund.
+  `orbit_entries`, `landings` und `confirmed_deaths` unterscheiden Orbit,
+  Landung und einen belegten Schiffsverlust. Eine Ladepause allein zählt
+  nicht als Abschuss.
 - `stash_detected` zählt beobachtete eigene Treffer am Versteck, `stash_destroyed`
   die erkannten tödlichen Treffer. `stash_matched_slot` gibt die Drohnennummer
   an, bei fehlender oder mehrdeutiger Zuordnung steht dort null.
+  `stash_reconciled` zählt zusätzlich erkannte eigene Abschüsse aus der
+  lokalen Trefferstatistik. Eine Zuordnung erfordert weiterhin genau einen
+  passenden Slot.
 - `timers` enthält je Drohne `cooldown_remaining_ms`, `cooldown_source` und
   `first_scan_delay_ms`. −1 bedeutet, dass der Zeitwert noch fehlt.
   `early_scan_recovered` zählt nachgeholte Entfernungsmeldungen beim Landen.
@@ -258,6 +264,15 @@ Wechselbeginn und kann bei früher empfangenen Meldungen negativ sein.
 - `type` nennt die Meldungsart. `from` und `to` bezeichnen den bisherigen und
   angeforderten Slot, `seen` die letzte bekannte aktive Drohne. Null bedeutet
   keine eindeutige Slotnummer. `route` beschreibt den gewählten Zuordnungsweg.
+- `on_sent_ms`, `on_ack_ms` und `confirmed_ms` geben die Zeit vom Klick bis
+  zum Aktivierungsauftrag, zur erfolgreichen Antwort und zur Bestätigung des
+  aktiven Slots an. −1 bedeutet, dass der Schritt noch fehlt. `native_switch`
+  kennzeichnet einen Wechsel über die ursprüngliche Drohnenbedienung.
+- `activation_pairs` zählt über den bestätigten Wechsel zugeordnete frühe
+  Meldungen mit `route` gleich `activation_pair`. `duplicate_targets` zählt
+  unterdrückte Wiederholungen desselben Zielfelds. `switch_unresolved` zählt
+  abgelaufene Zuordnungen, `retired_messages` zurückgestellte Meldungen zu
+  einem bereits abgelösten Ziel.
 - `before_switch` zählt nachgeholte Meldungen des alten Slots vor der Aktivierung.
   `buffered` zählt zurückgestellte Meldungen, `pending` noch offene und `recovered`
   nachträglich angenommene. `unresolved` markiert erfolglose Zuordnungen nach
