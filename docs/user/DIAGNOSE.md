@@ -207,3 +207,50 @@ für Ausblendungen, Listenaufbauten, Umwahlen, abgefangene Maus-/Zielauswahl, Ho
 Es werden keine Namen, Kennungen, Routen, Pfade oder Fehlertexte exportiert.
 Der lokale Filter erzeugt keine zusätzlichen Spielserverabfragen. Der Bericht
 bestätigt keine Landeberechtigungen und ersetzt keine Ingame-Abnahme.
+
+## Ortungsdrohnen (Enhanced)
+
+Fliege mit einer aktiven A036 bis zum zweiten Scan geradeaus, biege ab und
+fliege mindestens bis zum dritten Scan weiter. Öffne die Planetenkarte und
+warte möglichst eine direkte Zielmeldung ab. Speichere dann unter
+**Diagnose → Berichte → Bereinigten Bericht speichern** den Bericht.
+Der Eintrag `locator.json` (Format 4) enthält bis zu 64 Ortungsereignisse.
+Eine Ruckleraufnahme ist dafür nicht erforderlich.
+
+- `in_flight_accepted` zählt angenommene Flugmessungen. `grouped` und `range_de`
+  zeigen Tausendergruppierung und gelesene Entfernung. Ein Kartenfeld misst 150 DE.
+- `lag_ms`, `rtt_used`, `interpolated`, `gap_ms`, `shift_de` und `sigma_de`
+  beschreiben Verzögerung, Latenzquelle, Interpolation, Frameabstand,
+  Positionskorrektur und geschätzte Messunsicherheit.
+- `reason` erklärt Zuordnung, Fortschritt, Ablauf oder Ablehnung. `flight_gap`
+  bezeichnet eine unsichere Zuordnung bei einem Sprung oder einer Zeitlücke.
+  Die Diagnose enthält Slot, Stufe, Scanabstände, Zeitwertänderungen,
+  Dreiecksqualität, Restfehler und Suchradius. `target_delta_de` vergleicht die
+  Schätzung mit der Mitte des direkt gemeldeten Feldes. −1 bedeutet, dass der
+  Vergleich fehlt.
+- `map_enabled`, `map_visible` und `map_state` unterscheiden die Einstellung,
+  eine geschlossene Karte und tatsächlich gezeichnete Markierungen.
+  `fault_phase`, `error_type` und `fault_count` grenzen lokale Fehler ein.
+  Ein Fehlerereignis enthält die betroffene Anzeige, den Slot und soweit bekannt
+  die Quellzeile. Das Widget und die Karte können unabhängig neu aufgebaut werden.
+
+Für einen Wechseltest kurz vor dem erwarteten Scan die Drohne wechseln und nach
+der nächsten Meldung exportieren. Bei längeren Versuchen zwischendurch speichern.
+Der Zeitwert `ms` bezieht sich bei nachträglichen Zuordnungen auf den Eingang.
+`delay_ms` gibt die Dauer bis zur Entscheidung an. `switch_ms` ist der Abstand zum
+Wechselbeginn und kann bei früher empfangenen Meldungen negativ sein.
+
+- `type` nennt die Meldungsart. `from` und `to` bezeichnen den bisherigen und
+  angeforderten Slot, `seen` die letzte bekannte aktive Drohne. Null bedeutet
+  keine eindeutige Slotnummer. `route` beschreibt den gewählten Zuordnungsweg.
+- `before_switch` zählt nachgeholte Meldungen des alten Slots vor der Aktivierung.
+  `buffered` zählt zurückgestellte Meldungen, `pending` noch offene und `recovered`
+  nachträglich angenommene. `unresolved` markiert erfolglose Zuordnungen nach
+  Ablauf der Frist. Eine Pufferzeile und ihre spätere Entscheidung sind ein Scan.
+- `stale_snapshot` und `overflow` zählen bereits am Eingang fehlende oder zu alte
+  Positionsdaten sowie ungültige oder überzählige Nachrichten. Bei Häufungen
+  protokolliert der nächste Bericht den letzten dieser Gründe und die Zähler.
+  `discarded` betrifft verworfene Einträge nach der Aufnahme in die Warteschlange.
+
+Es werden keine Koordinaten, Energiemuster, Namen, Rohmeldungen oder Zugangsdaten
+aufgezeichnet. Die Diagnose bleibt bis zum Export im Arbeitsspeicher.

@@ -863,32 +863,59 @@ nicht an den Client meldet, kann die Anzeige abweichen.
 
 ## Locator-Drohnen und Geschenkortung
 
-Unter **Anzeige → HUD & Widgets** schaltest du **Locator-Drohnen: Schnellansicht** ein. Unter **Anzeige → Karte & Navigation** findest du
-**Locator-Drohnen: Kartenortung** als getrennte Option. Beide beginnen ausgeschaltet.
-Position und Größe des Widgets sind unter **Layout → Locator-Drohnen** anpassbar;
-dort gibt es auch ohne ausgerüstete Ortungsdrohne eine gekennzeichnete Vorschau.
+Die Schnellansicht erscheint mit einer ausgerüsteten A036. Du findest sie unter
+**Anzeige → HUD & Widgets**. Die Kartenortung schaltest du getrennt unter
+**Anzeige → Karte & Navigation**. Beide sind für neue Einstellungen aktiv.
+Gespeicherte Schalter bleiben erhalten. **Layout → Locator-Drohnen** bietet
+Größe, Position und eine Vorschau mit Beispieldaten.
 
-Die Karten zeigen Originalsymbol, Slotnummer und letzte Entfernung samt
-Alter. Auf breiten Bildschirmen stehen zwei Drohnen nebeneinander.
-Fahre mit der Maus über eine Karte, um die gemeldete Stufe zu sehen. Grün bedeutet unter 3.000, Orange 3.000–6.500, Rot über
-6.500 Distanzeinheiten. Der Distanzbalken reicht bis 10.000 Einheiten. Ein Klick
-wechselt nach bestätigter Deaktivierung zur anderen Ortungsdrohne. Ein Klick auf
-die aktive Drohne schaltet sie aus. Bei fehlender Bestätigung wird abgebrochen;
-es gibt keine automatischen Wiederholungen. Andere Drohnentypen bleiben erhalten.
+1. Aktiviere eine einzelne Ortungsdrohne. Die blaue Umrandung zeigt die aktive Drohne.
+2. Fliege weiter. Der erste Scan zeichnet einen Entfernungskreis auf die Karte.
+3. Biege nach dem zweiten Scan ab. Zwei mögliche Ziele tragen ein Fragezeichen.
+   Ein kurzes L oder eine Kurve genügt oft. Du kannst die ganze Zeit weiterfliegen.
+4. Sobald drei Messungen ein plausibles Ziel ergeben, werden alle drei Häkchen
+   und die Kachel grün. Bei einer geraden Strecke oder unklarer Richtung etwas
+   seitlich fliegen. Weitere Scans verfeinern die Schätzung.
 
-Der Countdown ist der **erwartete nächste Scan**, keine Aktivierungssperre.
-Nach einem Wechsel wartet die Zuordnung ein vollständiges Scanintervall ab.
-Für die Kartenortung drei ausreichend getrennte Positionen in einem Dreieck
-anfliegen, dort mindestens drei Sekunden anhalten und jeweils einen Scan abwarten.
-Ein Kreis zeigt die erste Messung; zwei mögliche Positionen tragen `?`; eine
-berechnete Position trägt Drohnennummer, `~` und Unsicherheitskreis. Vom Spiel
-gemeldete Zielkoordinaten haben Vorrang. Schlechte Messgeometrie oder mehrdeutige
-aktive Drohnen ergeben keine angeblich sichere Position.
+Mit **Karte an** oder **Karte aus** oben im Widget siehst du die gespeicherte
+Einstellung. Ein Klick ändert sie sofort. Die Markierungen sind auf der geöffneten
+Planetenkarte sichtbar. Deine Messungen bleiben beim Ausblenden erhalten.
 
-**Messungen zurücksetzen** beginnt eine neue Ortung. Alte Messungen verfallen;
-Szenen-/Pilotenwechsel und Relog verwerfen sie. Die Originalansicht blendet die
-Zusatzanzeigen aus. Das Feature aktiviert kein Event und erzeugt keine neuen
-Scanabfragen. Der echte Eventbetrieb muss noch ingame abgenommen werden.
+Die Kachel zeigt Slot, Entfernung in DE und Alter der letzten Messung. Die Stufe
+steht beim Überfahren mit der Maus unten im Fenster. **Scan ~9-14 s** bedeutet,
+dass der nächste Scan in etwa 9 bis 14 Sekunden erwartet wird. Die Spanne passt
+sich an die beobachteten Abstände an. Die Zeit läuft auch für inaktive Drohnen
+ab der letzten echten Meldung weiter. **Scan möglich** bedeutet, dass der früheste
+erwartete Zeitpunkt erreicht ist. Ob und wann die Drohne tatsächlich meldet,
+entscheidet das Spiel. **Alt** kennzeichnet die Entfernung in DE aus der letzten
+Aktivierung. Diese Anzeige sperrt keine Aktionen.
+
+Bei einer Schätzung steht **~** vor den Zielkoordinaten. Die DE-Zahl daneben
+gibt den ungefähren Suchradius an. Die grüne Nummer auf der Karte entspricht
+dem Drohnenslot. Eine direkte Zielmeldung hat Vorrang. **Bestätigt** bezeichnet
+das vom Spiel gemeldete Kartenfeld und kann auch vor dem dritten Scan erscheinen.
+
+Ein Klick auf eine andere Kachel wechselt nach bestätigter Deaktivierung zur
+gewählten Ortungsdrohne. Ein Klick auf die aktive Drohne schaltet sie aus.
+Ohne Bestätigung bricht der Wechsel ab. Forge wiederholt ihn nicht automatisch.
+Bereits empfangene Scans der bisherigen Drohne bleiben erhalten. Die erste
+eindeutige Meldung der neuen Drohne kann sofort zählen. Bei **Scan wird zugeordnet**
+prüft Forge die Flugposition und Messreihen beider Drohnen. Eine Meldung ohne
+eindeutige Zuordnung bleibt bis zu 30 Sekunden offen. Bei mehreren gleichzeitig
+aktiven Ortungsdrohnen ist eine sichere Zuordnung nicht immer möglich.
+
+**Grob** kennzeichnet einen besonders großen Suchbereich. Fliege für die nächste
+Messung seitlich weiter. Das verfeinert die Schätzung oft schon beim nächsten Scan.
+Ein kurzer Durchflug durch einen Suchbereich lässt die Schätzung bestehen. Nach
+einem längeren Besuch in der Zielmitte und anschließendem Weiterflug entfernt
+Forge den alten Marker.
+
+**Messungen zurücksetzen** beginnt eine neue Ortung. Einzelne Messpunkte verfallen
+nach fünf Minuten. Bestätigte Ziele verschwinden beim Verlassen des besuchten
+Zielbereichs oder nach 45 Sekunden ohne erneute Bestätigung. Forge erkennt das
+Einsammeln nur indirekt. Ein neues Energiemuster, eine widersprechende Entfernung,
+Szenenwechsel oder Relog verwerfen alte Ziele. Die Originalansicht blendet die
+Zusatzanzeigen aus. Die Ortung verwendet vorhandene Meldungen ohne neue Abfragen.
 
 ## Leere Reiseziele
 

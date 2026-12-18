@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.108](docs/releases/0.2.0-alpha.108.md) | Ortungsdrohnen und Geschenksuche |
 | [0.2.0-alpha.107](docs/releases/0.2.0-alpha.107.md) | Leistung und Diagnose im Gefecht |
 | [0.2.0-alpha.106](docs/releases/0.2.0-alpha.106.md) | Sirius-Kartenwechsel und Fehlerdiagnose |
 | [0.2.0-alpha.105](docs/releases/0.2.0-alpha.105.md) | Bauplanfunde und eigene Aufnahmen |
