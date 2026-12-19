@@ -509,6 +509,41 @@ Zustand oder eine geschätzte einzeilige Restzeit. Details stehen im Tooltip.
 Ein vor der Beobachtung gesammelter Drop wird nicht rückwirkend erraten.
 Einstellung und Vorschau stehen ebenfalls unter **Widgets**.
 
+## Gravitonen-Statistik mit der Ortungsdrohne
+
+Sobald du mit mindestens einer ausgerüsteten **A036** landest, erscheint die
+Statistik neben der Locator-Anzeige. Sie zählt jedes Graviton, das dein Schiff
+auf der Oberfläche einsammelt. Auch Funde außerhalb eines Geschenkverstecks
+zählen. Kaufen, Zuweisen, Verbrauchen und fremde Aufnahmen ändern die Zahlen
+nicht. Die Anzahl der ausgerüsteten Drohnen spielt keine Rolle.
+
+- **Heute** zählt die Aufnahmen seit lokaler Mitternacht. Unter den fünf
+  Originalsymbolen siehst du die jeweilige Menge. Halte den Mauszeiger über
+  eine Sorte, um Namen, Stundenrate, Anteil und letzten Fund zu sehen. Bei
+  fehlender Bildzuordnung steht dort zunächst ein Kürzel.
+- Die Uhr oben misst die Zeit auf der Oberfläche mit ausgerüsteter A036.
+  **Pro Stunde** rechnet die Funde ab einer Minute auf eine Stunde hoch.
+  Der Wechsel oder das Ausschalten der Drohne unterbricht die Messung nicht.
+  Im Orbit, in der Rettungskapsel oder ohne ausgerüstete A036 pausiert die Uhr.
+- Mit **+** öffnest du die tatsächliche Stückzahl der **letzten 60 Minuten**
+  und den Verlauf der letzten sieben Kalendertage. Die letzten 60 Minuten
+  reichen gegebenenfalls in den Vortag zurück.
+- **Start** beginnt die separate Farmmessung. **Pause** hält sie an.
+  Mit **Heute** und **Farm** wechselst du die Ansicht. **Farm-Reset** löscht
+  nur die Farmmessung. Nach einem Neustart kannst du sie mit **Start** fortsetzen.
+- Beim Flug in den Orbit und nach dem Tod bleiben die gewählte Ansicht und
+  der aufgeklappte oder geschlossene Verlauf erhalten. Sobald du mit demselben
+  Piloten und einer A036 wieder auf der Oberfläche bist, läuft eine gestartete
+  Farmmessung automatisch weiter. Eine manuelle Pause bleibt bestehen.
+  Beim Piloten- oder Serverwechsel öffnet sich die kompakte Ansicht **Heute**.
+
+Unter **Forge → Anzeige → HUD & Widgets → Gravitonen-Statistik** kannst du
+das Widget ausblenden. Die Messung läuft weiter, auch in der Originalansicht
+oder bei abgeschalteter Kartenortung. Im Layout-Editor kannst du die Anzeige
+verschieben, skalieren und ohne A036 als Vorschau ansehen. Die Werte werden
+lokal je Pilot und Server gespeichert. Der geschätzte Dropstatus im sechsten
+Gravitonen-Slot bleibt separat.
+
 ## Discord-Spielstatus
 
 Unter **Forge → Anzeige → Meldungen & Discord** stehen die Freigaben direkt in der Liste; **Discord-Vorschau** zeigt den Spielstatus.

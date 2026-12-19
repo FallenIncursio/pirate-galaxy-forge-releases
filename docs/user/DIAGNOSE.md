@@ -208,6 +208,36 @@ Es werden keine Namen, Kennungen, Routen, Pfade oder Fehlertexte exportiert.
 Der lokale Filter erzeugt keine zusätzlichen Spielserverabfragen. Der Bericht
 bestätigt keine Landeberechtigungen und ersetzt keine Ingame-Abnahme.
 
+## Gravitonen-Statistik (Enhanced)
+
+Aktiviere die Gravitonen-Diagnose unter **Diagnose → Spielsysteme**.
+Sammle mit ausgerüsteter A036 mehrere Gravitonen, wechsle die Drohne und
+fliege in den Orbit. Speichere anschließend einen bereinigten Bericht.
+In `graviton-drop.json` (Format 2) ergänzt `hunt` den bisherigen Dropstatus.
+
+- `state`, `equipped`, `measured_ms`, `farm_running`, `equipment_changes`
+  und `pauses` zeigen Ausrüstung, Messzeit und Unterbrechungen.
+- `hunt_suspend` und `hunt_resume` halten die Zählerstände vor der Unterbrechung
+  und bei der Rückkehr fest. Vergleiche `measured_ms` (heute) und `farm_ms`
+  (Farm) in beiden Ereignissen. Die Zeit im Orbit oder in der Rettungskapsel
+  zählt nicht mit. Beim Tageswechsel beginnt die Tageszeit wieder bei null.
+- `view` zeigt `farm` oder `today`, `expanded` den Zustand des Verlaufs.
+  `farm_armed` bleibt während einer automatischen Unterbrechung wahr,
+  `farm_running` wird erst auf der Oberfläche wieder wahr. Nach manueller
+  Pause sind beide Werte falsch. `hunt_view` und `hunt_details` protokollieren
+  die Auswahl, `hunt_start`, `hunt_pause` und `hunt_reset` die Bedienung.
+- `own_by_type` enthält die im aktuellen Beobachtungszeitraum bestätigten Funde
+  für Pyrop, Citrin, Beryll, Jod, Micalite und unbekannte Typen. `inventory_gains`
+  zeigt positive Änderungen der fünf bekannten Bestände als Vergleich. Kauf,
+  Verbrauch und zeitgleiche Änderungen können den Vergleich beeinflussen.
+- `foreign`, `duplicates`, `unassigned` und `skipped` betreffen andere Sammler,
+  unterdrückte Wiederholungen, fehlende Sammler und nicht gewertete Aufnahmen.
+  `storage_error` zeigt einen lokalen Lesefehler oder Schreibfehler.
+- Die Ereignisse `hunt_pickup` verwenden die Typen 0 bis 5 in der genannten
+  Reihenfolge. Die Werte sind unabhängig vom Bildindex. `hunt_restore`
+  kennzeichnet einen geladenen Zählerstand. Die Statistikdatei selbst und
+  die Pilotenkennungen bleiben außerhalb des Berichts.
+
 ## Ortungsdrohnen (Enhanced)
 
 Fliege mit einer aktiven A036 bis zum zweiten Scan geradeaus, biege ab und

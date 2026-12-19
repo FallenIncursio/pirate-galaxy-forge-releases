@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.112](docs/releases/0.2.0-alpha.112.md) | Gravitonen bei der Ortung zählen |
 | [0.2.0-alpha.111](docs/releases/0.2.0-alpha.111.md) | Sofortscans beim Drohnenwechsel |
 | [0.2.0-alpha.110](docs/releases/0.2.0-alpha.110.md) | Ortungsdrohnen und Geschenkverstecke |
 | [0.2.0-alpha.109](docs/releases/0.2.0-alpha.109.md) | Windows-Start und Spielarchive |
