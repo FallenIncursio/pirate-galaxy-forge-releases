@@ -184,7 +184,15 @@ Fenster, die beim Klick oder nach dem Warten auf das Layout bereits offen waren.
 `window_open_success` zählt erfolgreich geladene und geprüfte Fenster.
 `window_open_failed` erfasst Ladefehler und fehlende oder falsche Fenster nach
 dem Laden. `window_stale_requests` zählt überholte Aufträge, etwa nach einem
-Szenenwechsel. Laufende Aufträge können noch ohne Ergebnis sein.
+Szenenwechsel. `window_open_aborted` fasst verworfene Aufträge und Ladefehler
+zusammen. Laufende Aufträge können noch ohne Ergebnis sein.
+
+`window_show_checks` zählt die Sichtprüfungen unmittelbar nach dem Nachladen
+von Shop und Ruhmeshalle. `window_hidden_after_show` zählt weiterhin
+ausgeblendete Fenster, `window_transparent_after_show` Fenster ohne positive
+Deckkraft. Beide Werte können sich überschneiden. Das vorübergehende
+Ausblenden während des Ladens zählt nicht mit. Die Prüfung verändert das
+Fenster nicht und erfasst keine Inhalte.
 
 `minimap_initialized` zählt eingerichtete Karten. `minimap_skipped_orbit` zählt
 Situationen außerhalb einer Planetenoberfläche, `minimap_skipped_mode` die

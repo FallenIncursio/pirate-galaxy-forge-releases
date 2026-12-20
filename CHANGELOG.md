@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.115](docs/releases/0.2.0-alpha.115.md) | Shop und Ruhmeshalle wieder sichtbar |
 | [0.2.0-alpha.114](docs/releases/0.2.0-alpha.114.md) | Ressourcen beim Start und beim Fensterwechsel |
 | [0.2.0-alpha.113](docs/releases/0.2.0-alpha.113.md) | Spielzustand und Aktualisierung der Anzeigen |
 | [0.2.0-alpha.112](docs/releases/0.2.0-alpha.112.md) | Gravitonen bei der Ortung zählen |
