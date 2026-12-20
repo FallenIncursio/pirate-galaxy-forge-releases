@@ -162,6 +162,10 @@ Abfrageparameter werden dafür nicht in den Diagnosebericht übernommen.
 ### Ressourcen beim Start und bei Fensterwechseln
 
 In Enhanced enthält `resource-health.json` die Zähler der aktuellen Sitzung.
+`buddy_online_hidden` und `buddy_offline_hidden` zählen getrennt, wie oft Forge
+einen Online- oder Offline-Hinweis der Freundesliste ausgeblendet hat. Wiederholte
+Meldungen desselben Zustands und Gebietswechsel erhöhen diese Zähler nicht.
+Sie enthalten keine Namen, Texte oder Zeitpunkte.
 `https_upgrades` erfasst die sichere Umstellung bekannter Downloadadressen.
 `optional_404` zeigt das reguläre Ende der nummerierten Sprachpakete. Eine fehlende
 Pflichtdatei bleibt unter `http_404` sichtbar. HTTP-Zähler zählen einzelne Antworten.
