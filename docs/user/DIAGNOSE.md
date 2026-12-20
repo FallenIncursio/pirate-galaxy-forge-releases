@@ -159,6 +159,67 @@ Ressourcen-Downloads melden Weiterleitungen und Fehler als begrenzte Zähler mit
 HTTP-Status, Protokoll und festen Hostkategorien. Vollständige URLs und
 Abfrageparameter werden dafür nicht in den Diagnosebericht übernommen.
 
+### Ressourcen beim Start und bei Fensterwechseln
+
+In Enhanced enthält `resource-health.json` die Zähler der aktuellen Sitzung.
+`https_upgrades` erfasst die sichere Umstellung bekannter Downloadadressen.
+`optional_404` zeigt das reguläre Ende der nummerierten Sprachpakete. Eine fehlende
+Pflichtdatei bleibt unter `http_404` sichtbar. HTTP-Zähler zählen einzelne Antworten.
+
+`dictionary` und `assets` fassen abgeschlossene Ladevorgänge zusammen. Sie zeigen
+Wiederholungen, Erfolge nach erneutem Versuch (`recovered`), Fehlschläge und die
+gesamte sowie die längste Dauer in Mikrosekunden. Bei parallel geladenen Dateien
+kann die Summe länger als der Spielstart sein. Bei `assets` zählen auch Cachetreffer.
+
+Der Bericht unterscheidet geschlossene Fenster und den noch fehlenden Ladetitel
+von einem nach dem Laden weiterhin fehlenden Titel (`title_missing_after_load`).
+Er enthält dafür weder Pfade und Adressen noch Personen- oder Kontodaten.
+
+`closed_windows_skipped` entspricht dem bisherigen Zähler `closed_windows`.
+`window_restores_skipped` zählt davon die beim Wiederherstellen ausgelassenen
+Fenster. Sie sind registriert, aber im Moment geschlossen.
+
+`window_open_requests` zählt Öffnungsversuche. `window_already_open` erfasst
+Fenster, die beim Klick oder nach dem Warten auf das Layout bereits offen waren.
+`window_open_success` zählt erfolgreich geladene und geprüfte Fenster.
+`window_open_failed` erfasst Ladefehler und fehlende oder falsche Fenster nach
+dem Laden. `window_stale_requests` zählt überholte Aufträge, etwa nach einem
+Szenenwechsel. Laufende Aufträge können noch ohne Ergebnis sein.
+
+`minimap_initialized` zählt eingerichtete Karten. `minimap_skipped_orbit` zählt
+Situationen außerhalb einer Planetenoberfläche, `minimap_skipped_mode` die
+Kampfmodi ohne Karte. Beides ist regulär. `minimap_missing_required` zeigt an,
+dass die erwartete Karte oder ihr Bild fehlte. `minimap_cleanup` erfasst das
+Freigeben einer aktiven Karte beim Verlassen der Szene oder des Modus.
+
+`target_observers_registered` und `target_observers_removed` zählen An- und
+Abmeldungen der Zielschilde. Solange Ziele angezeigt werden, können die Werte
+abweichen. `target_updates_discarded` zählt verworfene Aktualisierungen,
+`target_animations_cancelled` die darin enthaltenen abgebrochenen Animationen.
+`target_shield_missing_active` und `target_health_missing_active` zeigen, welcher
+Balken bei einer aktiven Abfrage fehlte. Das sind keine Zähler eindeutiger Ziele.
+
+Unter `messages` zählt `buffered` während des HUD-Wechsels zwischengespeicherte
+Meldungen und `replayed` nachgeholte Anzeigen. Bei mehr als 32 ausstehenden
+Meldungen weicht jeweils die älteste (`evicted`). `stale` erfasst überholte
+Aufträge und beim Verbindungs- oder Pilotenwechsel verworfene Einträge.
+`missing_required` erfasst eine fehlende Nachrichtenliste nach der Registrierung
+einmal je HUD. Der Bericht enthält weder Meldungstexte noch Pilotendaten.
+
+Unter `dialogue` stehen Objektregistrierungen (`type_1`) und Antworten auf
+Clientanfragen (`type_3`). `bursts` zählt abgeschlossene Intervalle mit mehr als
+100 Nachrichten. `peak` ist der höchste dabei beobachtete Zählerstand. Das
+nächste Paket schließt das Intervall ab. Die Werte sind daher keine exakten
+Nachrichtenraten. Für `max_ms` zählt die längste zusammenhängende Folge
+erhöhter Intervalle von jeweils 900 bis 1500 ms. Pausen unterbrechen die Folge.
+`warnings` zählt ab dem dritten aufeinanderfolgenden erhöhten Intervall eine
+Warnung pro Folge. Eine Spitze allein belegt keinen Paketverlust.
+
+`tracking_configured` zeigt, ob Startangaben zum Spieltracking oder ein
+Applet-Kontext vorlagen. Der Wert bestätigt keine erfolgreiche Verbindung.
+`tracking_events_skipped` zählt Ereignisse im inaktiven Modus. Die Angaben
+selbst werden nicht in den Bericht aufgenommen.
+
 ### Abbaulizenzen
 
 Der Enhanced-Export enthält `mining-assignments.txt`: Anzahl bestätigter, erledigter,
