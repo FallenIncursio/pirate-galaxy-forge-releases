@@ -8,6 +8,30 @@
 2. Bei sichtbarem Hänger **30 Sekunden aufnehmen** wählen und die Aufnahme abwarten.
 3. **Diagnose speichern** erstellt einen Bericht. Über **Bericht senden** lässt er sich nach eigener Bestätigung mit einer Problembeschreibung übermitteln.
 
+Bei Problemen mit dem Quantensprung speichere den Bericht kurz nach dem Flug.
+Die Datei **quantum-leap.json** enthält bis zu 32 lokale Sprungverläufe dieser
+Sitzung. Sie zeigt die Bestätigung, relative Zeitpunkte und die Bewegungsaktionen
+bei Auslösung und Landung. Eine gehaltene Vorwärtstaste kann etwa bei gleichzeitiger
+Maussteuerung von der Korrektur ausgeschlossen sein. Der Bericht trennt Anflug und
+Sprungversatz, Grundreichweite und Modifikatoren sowie angezeigte Farbe und aktuelle
+Prognose. Bei vorhandenen Geländedaten enthält er die relativen Hindernisabstände
+und die Prüfdauer. **raster** zeigt den Zustand der Hinderniskarte. **legacyBlocked**
+und **rgbBlocked** vergleichen die Anzahl der vom ursprünglichen Farbvergleich
+und von Forge erkannten Sperrfelder. **bonusSensitive** zeigt an, ob bei erhöhter
+Reichweite ein Hindernis bis in den möglichen Landebereich reicht. **heightStatus**
+und **heightAgeMs** beschreiben die letzte passende Höhenmessung. Die übrigen
+Höhenwerte sind relativ zum Start oder zum vorigen Messpunkt.
+**displayReason** bezeichnet den Grund der sichtbaren Farbe beim Auslösen,
+**reason** die aktuelle Kartenprüfung. **landing-band** warnt vor wenig Platz,
+**side-clearance** vor seitlichen Hindernissen und **height-steep** vor einer
+steilen Landefläche. **confirming** wartet auf die zweite Messung. **lastWallGap**
+ist der Abstand vom letzten gesperrten Messpunkt zum Ziel in Spieleinheiten.
+**landingStep** und **landingSpan** messen Stufen und Höhenunterschiede direkt
+an der Landestelle. **hudShifted** zeigt an, ob das HUD die Spitze verdrängt hat.
+**shortGreen** markiert eine deutlich zu kurze Landung bei
+grüner Anzeige. Die Einträge enthalten weder Namen noch absolute Kartenpositionen.
+Ein fehlender Zeitpunkt hat den Wert −1. Eine Prognose ist keine Serverzusage.
+
 Erneutes Öffnen des Starters erzeugt keinen zweiten Spielclient. **Live-Logs** zeigen
 den technischen Startverlauf. Eine intern gemeldete Loginbereitschaft beweist nicht,
 dass der Ladebildschirm sichtbar verschwunden ist. Die Diagnose bleibt deshalb verfügbar.

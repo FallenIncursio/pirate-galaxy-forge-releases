@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.117](docs/releases/0.2.0-alpha.117.md) | Quantensprung und Weiterflug |
 | [0.2.0-alpha.116](docs/releases/0.2.0-alpha.116.md) | Freundesmeldungen und Staffelanzeige |
 | [0.2.0-alpha.115](docs/releases/0.2.0-alpha.115.md) | Shop und Ruhmeshalle wieder sichtbar |
 | [0.2.0-alpha.114](docs/releases/0.2.0-alpha.114.md) | Ressourcen beim Start und beim Fensterwechsel |

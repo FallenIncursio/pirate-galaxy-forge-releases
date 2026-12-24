@@ -180,6 +180,35 @@ Stirbt das benötigte Gegnerziel oder verschwindet es beim Aufladen, bricht
 Forge die noch lokale Aktivierung ab. Andere bereite Komponenten bleiben
 benutzbar. Bereits gesendete Aktivierungen und reguläre Abklingzeiten gelten weiter.
 
+## Quantensprung
+
+Die **Quantensprung-Reichweite** ist bei neuen Profilen und mit diesem Update
+eingeschaltet. Wenn du sie unter **Forge → Anzeige → Komponenten** ausschaltest,
+bleibt deine Auswahl gespeichert.
+
+Auf Planeten zeigt der Kreis die Reichweite des eingebauten Sprungantriebs.
+Bei gleichmäßigem Flug ohne Ziel verschiebt sich der Kreis um den geschätzten
+Weiterflug bis zum Sprung. Die kleine Spitze zeigt in Sprungrichtung oder zum
+gewählten Ziel. Die umrandete Spitze weicht sichtbaren HUD-Elementen entlang der
+Sprungrichtung aus. Fehlt dort Platz, verschwindet sie vorübergehend. Der Punkt
+auf der Karte bleibt an der berechneten Position.
+Auf der Karte siehst du Kreis, Richtung und geschätzten Landepunkt von oben.
+
+- **Grün** erscheint erst nach wiederholter Prüfung einer freien Landezone.
+  Forge prüft die Hinderniskarte, das Gelände und den Platz hinter der Wand.
+  Dabei zählt die aktuelle Reichweite inklusive Bonus. Auch hinter breiten
+  Wänden oder auf einer anderen Höhe kann die Landezone frei sein.
+- **Rot** warnt vor einem blockierten Punkt oder dem Kartenrand.
+- **Gelb** kennzeichnet wenig Platz, unsichere Hindernisse, fehlende Daten oder
+  eine wechselnde Flugrichtung. Nahe oder bewegliche Ziele können abweichen.
+- **Grau** zeigt die Abklingzeit an. Der Server entscheidet über die Landung.
+
+Du kannst Pfeil, Farben und Kartenanzeige einzeln ausschalten.
+**Weiterflug bei gehaltenem W** funktioniert unabhängig von der Anzeige, auch
+mit deiner eigenen Vorwärtstaste. Der Client aktualisiert das Tastaturflugziel
+nach dem bestätigten Positionswechsel. Lässt du los oder steuerst du neu,
+hat deine Eingabe Vorrang.
+
 ## Clankasse und Sperrfrist
 
 Zuweisungen von Schädeln, Gravitonen und Kryonit bestätigen Empfänger und Menge.
