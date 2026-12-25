@@ -2,6 +2,21 @@
 
 [Übersicht](../../README.md) · [Installation und Reparatur](INSTALLATION.md) · [Datenschutz](DATENSCHUTZ.md)
 
+## Nach längerer Spielzeit sinkt die Bildrate
+
+Starte auf der Oberfläche eine Langzeitaufnahme. Bleibe für einen Vergleich
+auf demselben Planeten und wiederhole nach etwa 40 Minuten einen Abschnitt mit
+ähnlich vielen Gegnern, gleichem Blickwinkel und denselben Grafikeinstellungen.
+Vergleiche ruhige Abschnitte und Gefechte getrennt. Ein Orbitwechsel beginnt
+einen neuen Messabschnitt.
+
+Die Aufnahme zählt lebende computergesteuerte Einheiten und für den Piloten
+sichtbare Gegner aus bereits vorhandenen Umgebungslisten. Sichtbar bedeutet
+hier im Spiel erkennbar. Ein Gegner kann außerhalb des Kamerabilds liegen.
+Die Aufnahme trennt außerdem bestätigte Fähigkeiten, Effektwechsel, die
+Verarbeitung der Oberfläche und unter Direct3D 11 die Zeit bis zur Bildausgabe.
+Fehlende Stichproben sind kein Nachweis für eine leere Szene.
+
 ## Spielfenster verschwunden und Prozess läuft weiter
 
 Wenn der Enhanced-Starter unter Windows einen passenden schweren JVM-Fehler
