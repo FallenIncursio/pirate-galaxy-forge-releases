@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.120](docs/releases/0.2.0-alpha.120.md) | Stabilere 3D-Vorschauen |
 | [0.2.0-alpha.119](docs/releases/0.2.0-alpha.119.md) | Hotfix für 3D-Vorschauen |
 | [0.2.0-alpha.118](docs/releases/0.2.0-alpha.118.md) | Langzeitdiagnose und Gefechte auf Erebos |
 | [0.2.0-alpha.117](docs/releases/0.2.0-alpha.117.md) | Quantensprung und Weiterflug |

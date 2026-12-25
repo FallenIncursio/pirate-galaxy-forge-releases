@@ -99,6 +99,15 @@ Szenenwechseln von Effektknoten und wiederverwendeten Vorschaubildern.
 Bei 3D-Vorschauen zählt sie Kamerawechsel, tatsächlich gezeichnete externe
 Bilder und übersprungene Cachezugriffe einschließlich Größenänderungen.
 Ein übersprungener Cachezugriff bedeutet keinen Bildausfall.
+
+Der bereinigte Bericht enthält in `scene.json` unter `preview_targets` die
+Sitzungszähler für erzeugte und freigegebene Vorschaubindungen, regulär
+geschlossene Fenster, ungültige Zuordnungen, abgewiesene Generationen,
+Wiederherstellungen, verhinderte Zugriffe und Ausnahmen. Der letzte auffällige
+Vorgang nennt die Ansicht, den Arbeitsschritt und den Grund. Bei Ausnahmen
+wird nur die Fehlerklasse erfasst. Eine Wiederherstellung zählt die alte
+Bindung als freigegeben und die neue als erstellt. Reguläre Schließvorgänge
+sind kein Hinweis auf einen Absturz.
 Individuelle Objektnamen, Adressen und Positionen werden dabei nicht erfasst.
 Die Aufnahme zeigt auch, wie viele Effekte mit festem Zeitschritt pausieren
 und weshalb andere weiterlaufen. Sie zählt ungefähr alle 30 Sekunden die
