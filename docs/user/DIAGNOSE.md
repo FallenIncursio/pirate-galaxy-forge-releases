@@ -76,6 +76,32 @@ Es erfolgt kein automatischer Upload. Für einen Vergleich nach Möglichkeit
 dieselben Einstellungen nutzen und anschließend den Wechsel in den Orbit markieren.
 Ein hoher Heapwert allein beweist kein Speicherleck.
 
+System- und GPU-Speicher liest Forge im Hintergrund. Bei einer verspäteten
+Messung siehst du im Bericht das Alter des letzten verfügbaren Werts.
+Die Langzeitaufnahme erfasst unter D3D11 bis zu acht einzelne Bilder pro
+Sekunde für Sichtprüfung, Schatten, Partikel und Renderwarteschlangen.
+Sie unterscheidet laufende, ruhende und zeitverzögerte Effekte. Herkunft,
+Alter und Art des übergeordneten Knotens werden als Gruppen gezählt.
+Für 35 bekannte Vorlagen mit Farbtexturen zählt Forge leere Effekte nach
+Vorlage. Unbekannte Vorlagen fallen in eine Sammelgruppe. Zusätzlich
+unterscheidet die Aufnahme zwischen geladenen und ausstehenden Farbtexturen,
+Szenenwechseln von Effektknoten und wiederverwendeten Vorschaubildern.
+Individuelle Objektnamen, Adressen und Positionen werden dabei nicht erfasst.
+Die Aufnahme zeigt auch, wie viele Effekte mit festem Zeitschritt pausieren
+und weshalb andere weiterlaufen. Sie zählt ungefähr alle 30 Sekunden die
+Windows-Handles des eigenen Clients nach Typ, darunter Ereignisse, Dateien
+und Threads. Fenster- und Grafikobjekte stehen getrennt daneben. Die Prüfung
+läuft im Hintergrund und speichert weder Handlewerte noch Dateinamen.
+Bei fehlender Unterstützung steht dort −1. Ein Anstieg allein belegt noch
+keinen Ressourcenverlust.
+Hinzu kommen Zeiten für Oberfläche, Szenenaufbau und den ersten Hauptdurchgang
+der Weltansicht. Die GPU liefert ihre Zeitstempel verzögert. Ohne gültiges
+Zeitstempelpaar kann die Aufteilung in drei Teilzeiten entfallen.
+Die kurze Ruckleraufnahme hat während ihrer Laufzeit Vorrang.
+Ein fehlender GPU-Messwert ist mit -1 gekennzeichnet.
+Vergleiche bei gleicher Kamera und ähnlichem Gefecht jeweils zwei Minuten
+am Anfang und gegen Ende. Markiere den Übergang in den Orbit getrennt.
+
 In Enhanced enthält die lokale Aufnahme **Ruckler · 30 s** in `scene.csv`
 auch die Zeit für HUD, Bossleiste, Staffel, Komponenten, Treffer, Orbitalwarnungen,
 Reparaturfelder und die Vorschau der Antriebsspuren. Die Geländeberechnung ist
