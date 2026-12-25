@@ -2,6 +2,16 @@
 
 [Übersicht](../../README.md) · [Installation und Reparatur](INSTALLATION.md) · [Datenschutz](DATENSCHUTZ.md)
 
+## Spielfenster verschwunden und Prozess läuft weiter
+
+Wenn der Enhanced-Starter unter Windows einen passenden schweren JVM-Fehler
+mehrfach erkennt und der Spielprozess weiterläuft, erscheint **JVM-Fehler erkannt**.
+Wähle **Diagnose speichern**, bevor du neu startest. Mit **Weiter warten** bleibt
+der Prozess geöffnet. Nur ein ausdrücklich gewählter Neustart oder das Beenden
+stoppt den betroffenen Prozess. Eine normale Beendigung während der Prüfung
+hat Vorrang. Forge übernimmt Fehlercode, Modul und Offset in die Diagnose.
+Die Datei `hs_err_pid…log` bleibt lokal und wird nicht automatisch angehängt.
+
 ## Ladebildschirm vor der Anmeldung
 
 1. Im Starter **Diagnose** öffnen. Ist er ausgeblendet, Forge erneut öffnen, das Forge-Symbol im Windows-Infobereich doppelklicken oder **Forge – Diagnose** im Startmenü wählen.
@@ -86,6 +96,9 @@ Für 35 bekannte Vorlagen mit Farbtexturen zählt Forge leere Effekte nach
 Vorlage. Unbekannte Vorlagen fallen in eine Sammelgruppe. Zusätzlich
 unterscheidet die Aufnahme zwischen geladenen und ausstehenden Farbtexturen,
 Szenenwechseln von Effektknoten und wiederverwendeten Vorschaubildern.
+Bei 3D-Vorschauen zählt sie Kamerawechsel, tatsächlich gezeichnete externe
+Bilder und übersprungene Cachezugriffe einschließlich Größenänderungen.
+Ein übersprungener Cachezugriff bedeutet keinen Bildausfall.
 Individuelle Objektnamen, Adressen und Positionen werden dabei nicht erfasst.
 Die Aufnahme zeigt auch, wie viele Effekte mit festem Zeitschritt pausieren
 und weshalb andere weiterlaufen. Sie zählt ungefähr alle 30 Sekunden die
