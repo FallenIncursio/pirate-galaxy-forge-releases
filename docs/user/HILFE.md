@@ -229,19 +229,72 @@ Der Hypersprung wird weiterhin ausschließlich über den ursprünglichen Knopf a
 
 ## Baupläne, Fundorte und CSV
 
-**Forge → Baupläne** bietet Suche, Typ-, Bereichs- und Fortschrittsfilter sowie eine
-Merkliste. Typen verwenden die Originalbezeichnungen des Spiels; bisherige Begriffe
-wie Nanitenwolke sowie Angriffsbuff bleiben als Suchbegriffe verfügbar.
-Mit **Alle Varianten** schränkst du die Liste auf **Standard**, **Gold**,
-**Ancient**, **Event**, **Remnanten** oder **Unbekannt** ein. Gold entspricht
-„Selten“ im Katalog, Ancient entspricht „Antik“. Baupläne ohne eindeutige
-Zuordnung findest du unter **Unbekannt**. Der CSV-Export berücksichtigt
-auch diesen Filter. Der Filter **Alle Bereiche** enthält die Systeme, **Events**, **RDX / Parsec** und
-**Remnant**. Beim Markieren oder Aktualisieren bleiben Seite und Auswahl erhalten;
-eine neue Suche oder Filterauswahl beginnt auf der ersten passenden Seite.
+Unter **Forge → Baupläne** kannst du zum Beispiel nach goldenen Bauplänen
+suchen, die auf deinem Planeten erhältlich und noch nicht als vollständig
+bestätigt sind. Schalte dazu **Gold**,
+**Fehlend / ungeklärt** und **Hier erhältlich** ein. Mit **Merkliste**
+beschränkst du die Treffer zusätzlich auf deine vorgemerkten Baupläne.
+
+**Suchen und filtern**
+
+- Gib einen Namen oder Typ ein. Mehrere Wörter funktionieren in beliebiger
+  Reihenfolge. Die Typen tragen die Originalbezeichnungen des Spiels. Auch
+  **Nanitenwolke** und **Angriffsbuff** sowie **Lackierungen** für Farbmuster
+  und **Ablenkungsdroide** für Deflexionsdroiden funktionieren als Suchbegriffe.
+  Mit **×** löschst du nur den Suchtext.
+- **Filter (N)** zeigt die Anzahl aktiver Filter. Ein Klick klappt die Leiste
+  ein oder aus. Eingeklappt siehst du die Trefferzahl und eine Zusammenfassung.
+  Bei Typ, Fortschritt, Bereich und Variante zeigt die Zahl in Klammern, wie
+  viele Treffer die jeweilige Option mit deinen übrigen Filtern ergibt.
+  Optionen mit 0 Treffern bleiben sichtbar und erscheinen gedimmt.
+- Unter **Alle Varianten** wählst du **Standard**, **Gold**, **Ancient**,
+  **Event**, **Remnanten** oder **Unbekannt** für unklare Zuordnungen.
+  Gold entspricht „Selten“ im Katalog, Ancient entspricht „Antik“. Auch die
+  Suche nach **Standard** schließt Remnanten aus. **Alle Bereiche** enthält
+  die Systeme einschließlich **Oort** sowie **Events**, **RDX / Parsec** und
+  **Remnant**.
+- **Filter zurücksetzen** löscht die Suche, entfernt alle Filter und öffnet
+  die erste Seite. Sortierung, Gruppierung und Ansicht bleiben erhalten.
+  Beim Markieren oder Aktualisieren bleiben Seite und Auswahl nach Möglichkeit
+  erhalten. Eine neue Suche oder Filterauswahl beginnt auf der ersten Seite.
+
+**Fortschritt und Reihenfolge**
+
+- **Fehlend / ungeklärt** zeigt alle Baupläne, deren Vollständigkeit noch
+  offen ist. Dazu gehören angefangene Baupläne, bestätigte 0 Teile, ungeklärte
+  Sammelstände und Baupläne ohne Profileintrag. **0 / 7** bedeutet, dass dein
+  Profil 0 von 7 Teilen bestätigt. Bei **Kein Profileintrag · Teilezahl unbekannt**
+  weiß Forge noch nicht, wie viele Teile du gesammelt hast.
+- Über der Liste siehst du, wie viele Treffer vollständig oder ungeklärt sind
+  und wie vielen der Profileintrag fehlt. Unter der Liste stehen Treffer,
+  Gesamtzahl und Seite, zum Beispiel **12 von 80 · Seite 1/2**. Die Pfeile
+  sind nur aktiv, wenn du in der jeweiligen Richtung blättern kannst.
+- Zur Wahl stehen **Gesamtteile absteigend**, **Name A–Z** und **Wenigste
+  fehlende Teile**. Bei der letzten Sortierung stehen Baupläne mit unbekannter
+  Teilezahl am Ende. **Nach Bereich gruppieren** wendet die Sortierung innerhalb jedes
+  Bereichs an. Lange Namen kürzt Forge mit **…**. Halte den Mauszeiger 450 ms
+  über eine Zeile, um den ganzen Namen, den Bereich und den Fortschritt zu sehen.
+
+**Profil und Fundorte**
+
+**Profil laden** aktualisiert deinen Sammelstand. Die Anzeige unterscheidet
+zwischen einem laufenden Ladevorgang, einem Fehler und einer Suche ohne Treffer.
+Schlägt das Laden fehl, kennzeichnet Forge den letzten verfügbaren Stand.
+Fehlt dieser, kannst du das Profil erneut laden.
+
 **Fundorte** zeigt zugeordnete Planeten, Systeme, Gegner und bekannte Level.
 Auf dem passenden Planeten lässt sich ein Suchziel auf der Karte vormerken.
-**Hier erhältlich** kombiniert den aktuellen Ort mit den übrigen Filtern.
+Im Orbit oder ohne bekannte Planetenoberfläche liefert **Hier erhältlich**
+keine Treffer. Mit **Hier ausschalten** hebst du in **Fundorte** und **Details**
+nur die Ortsbeschränkung auf.
+
+Solange du denselben Piloten spielst, bleiben Suche, Filter, Sortierung,
+Gruppierung und die Wahl zwischen **Fundorte** und **Details** erhalten.
+Das gilt auch beim Schließen des Forge-Fensters, beim Tabwechsel und beim
+Ändern der Fenstergröße. Bei aktiven Filtern erscheint beim Wiederöffnen
+kurz „Filter dieser Sitzung übernommen“. Beim Pilotwechsel beginnt die
+Bauplanliste wieder mit den Grundeinstellungen. Merkliste und Kartenziel
+bleiben für den jeweiligen Piloten gespeichert.
 
 Bestätigte vollständige Baupläne werden bei der vorhandenen Profilaktualisierung
 automatisch von der Merkliste entfernt. **Anzeige → Spielkomfort → Vollständige BPs
@@ -249,10 +302,10 @@ automatisch abhaken** schaltet dies aus oder ein. Ungeklärte Sammelstände blei
 markiert, der Einkaufsplan bleibt erhalten. Bei wiederholt sammelbaren Bauplänen
 zählt der aktuelle vollständige Teilesatz, nicht eine frühere Herstellung.
 
-**CSV exportieren** exportiert alle passenden Treffer über sämtliche Seiten in
-derselben Reihenfolge. Gesammelte, benötigte und fehlende Teile sowie System und
-Bereich stehen getrennt;
-unbekannte Werte bleiben leer. Die Ergebnisanzeige bietet den Exportordner an.
+**CSV exportieren** übernimmt alle gefilterten Treffer über sämtliche Seiten
+in derselben Reihenfolge wie in der Liste. Für Variante, Sammelstand, gesammelte,
+benötigte und fehlende Teile sowie System und Bereich gibt es eigene Spalten.
+Unbekannte Werte bleiben leer. Die Ergebnisanzeige bietet den Exportordner an.
 In einer Sandbox bezieht sich dieser Pfad auf deren Dateisicht.
 
 Im Scanfenster erscheinen mögliche blaue/goldene Baupläne mit eigenem Bestand.

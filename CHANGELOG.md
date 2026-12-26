@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.122](docs/releases/0.2.0-alpha.122.md) | Baupläne gezielt filtern und sortieren |
 | [0.2.0-alpha.121](docs/releases/0.2.0-alpha.121.md) | Effekte und Bildrate auf Planeten |
 | [0.2.0-alpha.120](docs/releases/0.2.0-alpha.120.md) | Stabilere 3D-Vorschauen |
 | [0.2.0-alpha.119](docs/releases/0.2.0-alpha.119.md) | Hotfix für 3D-Vorschauen |
