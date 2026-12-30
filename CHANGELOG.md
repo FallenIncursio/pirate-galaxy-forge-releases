@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.124](docs/releases/0.2.0-alpha.124.md) | Weniger grelle Planeten im Orbit |
 | [0.2.0-alpha.123](docs/releases/0.2.0-alpha.123.md) | Gleichmäßigere Helligkeit auf Planeten |
 | [0.2.0-alpha.122](docs/releases/0.2.0-alpha.122.md) | Baupläne gezielt filtern und sortieren |
 | [0.2.0-alpha.121](docs/releases/0.2.0-alpha.121.md) | Effekte und Bildrate auf Planeten |
