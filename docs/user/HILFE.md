@@ -180,6 +180,26 @@ Stirbt das benötigte Gegnerziel oder verschwindet es beim Aufladen, bricht
 Forge die noch lokale Aktivierung ab. Andere bereite Komponenten bleiben
 benutzbar. Bereits gesendete Aktivierungen und reguläre Abklingzeiten gelten weiter.
 
+### Schiffskomponenten sperren
+
+Klicke kurz mit der rechten Maustaste auf eine Komponente in einem der neun
+Schiffsslots. Ein Schloss am Slot zeigt die Sperre an. Weder Mausklick noch
+Tastendruck noch Doppelklick auf ein Ziel lösen die Komponente dann aus.
+Ein weiterer kurzer Rechtsklick entsperrt sie. Drücke eine gehaltene Taste
+danach neu. Leere Slots, Gravitonen und Drohnen sind ausgenommen.
+
+Beim Sperren bricht eine laufende Aufladung dieser Komponente ab. Mit
+**Shift + Rechtsklick** brichst du nur die Aufladung ab. Bereits ausgelöste
+Effekte und Abklingzeiten laufen weiter.
+
+Beim Verschieben folgt das Schloss der Komponente. Es bleibt auch in der
+Originalansicht sichtbar. Alle Sperren enden beim Schiffs- oder Pilotenwechsel,
+beim Abmelden oder beim Neustart.
+
+Unter **Forge → Anzeige → Komponenten** ist **Rechtsklick sperrt Komponenten**
+standardmäßig eingeschaltet. Schaltest du die Option aus und wählst
+**Übernehmen**, werden alle Sperren sofort aufgehoben.
+
 ## Quantensprung
 
 Die **Quantensprung-Reichweite** ist bei neuen Profilen und mit diesem Update

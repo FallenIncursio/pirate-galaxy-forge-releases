@@ -2,7 +2,7 @@
 
 [Ãœbersicht](../../README.md) Â· [Bedienung](HILFE.md) Â· [Ã„nderungen](../../CHANGELOG.md)
 
-Stand: **Core 0.2.0-alpha.52 Â· Enhanced 0.2.0-alpha.126 Â· Spielversion 1002133**.
+Stand: **Core 0.2.0-alpha.52 Â· Enhanced 0.2.0-alpha.127 Â· Spielversion 1002133**.
 
 Core enthÃ¤lt die gemeinsame 64-Bit-Technik, allgemeine Fehlerkorrekturen und
 begrenzten Komfort. Enhanced ergÃ¤nzt dieselbe Grundlage um die Forge-OberflÃ¤chen.
@@ -61,7 +61,7 @@ Fehler in jeder Version des 32-Bit-Originals.
 | Staffel | Erweiterte HP-/Effektanzeige und Schild-/Schutzreserve mit optionalen Prozentwerten | Forge â†’ Anzeige â†’ Kampf & Staffel |
 | Clan-Sperrfrist | Restzeit fÃ¼r das ausgewÃ¤hlte Mitglied aus bereits bekannten Beitrittsdaten; unbekannte Werte bleiben gekennzeichnet | Clankasse â†’ SchÃ¤del-/Gravitonen-/Kryonit-Zuweisung |
 | Reparaturfelder | Spieler, PvE und feindliche Spieler getrennt: Original, leicht/stark reduziert, Kontur; PvP-Felder optional rot | Forge â†’ Anzeige â†’ Kampf & Staffel |
-| Komponenten | Eigene Tasten, Reichweitenmarkierungen, Zahlen-/Kreis-Zeitanzeige | Forge â†’ Anzeige â†’ Komponenten / Forge â†’ Tasten |
+| Komponenten | Eigene Tasten, Reichweitenmarkierungen und Zeitanzeige als Zahl oder Kreis. Ein kurzer Rechtsklick sperrt oder entsperrt eine Schiffskomponente. Ein Schloss markiert den gesperrten Slot. | Forge → Anzeige → Komponenten / Forge → Tasten |
 | Quantensprung | Reichweitenkreis, dezente Richtungsspitze und Kartenprognose sind standardmäßig aktiv. Die Spitze weicht dem HUD aus. Forge prüft den Platz und die Steigung am Ziel einschließlich Reichweitenbonus. Weiterflug mit gehaltener Vorwärtstaste separat schaltbar. | Forge → Anzeige → Komponenten |
 | Tasten & Maus | Suchbarer Editor, zwei Belegungen pro Aktion, direkte Eingabeaufnahme, KonfliktauflÃ¶sung, ProfilÃ¼bernahme und wiederholbare Komponententasten sowie Schutz bei offenen Aktivierungsanfragen; gehaltene und neu gedrückte Aktionen bleiben beim Bedienen normaler Fenster und Filter aktiv, Texteingaben und modale Dialoge haben Vorrang | Forge â†’ Tasten |
 | Kampfansicht | Orbitalschlaghinweise mit geschätztem Schutz- und LP-Verlust bei großen Remnant-Treffern, HP-Warnschwelle, rote BildschirmrÃ¤nder | Forge â†’ Anzeige â†’ Kampf & Staffel |
