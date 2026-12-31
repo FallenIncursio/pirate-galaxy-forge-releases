@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.125](docs/releases/0.2.0-alpha.125.md) | Nachtlicht auf allen Planeten und D3D11-Wasserreflexionen |
 | [0.2.0-alpha.124](docs/releases/0.2.0-alpha.124.md) | Weniger grelle Planeten im Orbit |
 | [0.2.0-alpha.123](docs/releases/0.2.0-alpha.123.md) | Gleichmäßigere Helligkeit auf Planeten |
 | [0.2.0-alpha.122](docs/releases/0.2.0-alpha.122.md) | Baupläne gezielt filtern und sortieren |
