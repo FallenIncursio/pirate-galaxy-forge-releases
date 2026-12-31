@@ -2,14 +2,14 @@
 
 [Übersicht und Download](../../README.md) · [Diagnose](DIAGNOSE.md) · [Bedienung](HILFE.md)
 
-**Pirate Galaxy Forge Enhanced 0.2.0-alpha.125 · Spielversion 1002133**
+**Pirate Galaxy Forge Enhanced 0.2.0-alpha.126 · Spielversion 1002133**
 
 ## Installieren
 
 Voraussetzungen: Windows 10/11 x64, .NET Framework 4.8 und Internetzugang.
 Die passende Java-Laufzeit lädt der Starter selbst.
 
-1. Den [Windows-Installer](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.125/PirateGalaxyForge-0.2.0-alpha.125-Setup.exe) herunterladen und ausführen.
+1. Den [Windows-Installer](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/download/v0.2.0-alpha.126/PirateGalaxyForge-0.2.0-alpha.126-Setup.exe) herunterladen und ausführen.
 2. Forge über die angelegte Verknüpfung starten. Der vorgeschlagene Installationsort genügt.
 3. Der Starter lädt die geprüfte Spielbasis, Laufzeit und Forge-Dateien. Anschließend im Spiel anmelden.
 
@@ -61,11 +61,27 @@ höchste bereits gesehene Updatesequenz.
 
 ## Prüfsummen und Plattformen
 
-[Release und Prüfsummen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/tag/v0.2.0-alpha.125) · [Bibliotheksquellen](../sources/QUELLEN.md)
+[Release und Prüfsummen](https://github.com/FallenIncursio/pirate-galaxy-forge-releases/releases/tag/v0.2.0-alpha.126) · [Bibliotheksquellen](../sources/QUELLEN.md)
 
-Update-Manifeste sind RSA-signiert. Der Windows-Installer besitzt keine
-Authenticode-Signatur. Eine Sicherheitssoftwaremeldung anhand des konkreten Fundes
-prüfen; die Schutzsoftware muss nicht pauschal deaktiviert werden.
+Die RSA-Signatur des Update-Manifests ist verpflichtend. Die zusätzliche
+Windows-Signatur (Authenticode) hängt vom Build ab. Unter **Eigenschaften →
+Digitale Signaturen** lässt sich eine vorhandene Signatur prüfen.
+
+Bei einer Defender-Meldung den Schutz eingeschaltet lassen und den Fundnamen
+notieren. Dateiname und SHA-256 mit dem zugehörigen Release abgleichen. Abweichende Dateien nicht ausführen.
+Bei einem vermuteten Fehlalarm die unveränderte öffentliche Datei mit Fundname,
+Release-Link und Prüfsumme über [Microsoft Security Intelligence (WDSI)](https://www.microsoft.com/en-us/wdsi/filesubmission)
+zur Prüfung einreichen. Keine Profile, Protokolle oder Zugangsdaten beifügen.
+
+Für lokale Builds ist Authenticode ohne konfigurierte Identität aus. Vor dem Build
+`PGF_SIGNTOOL` (absoluter Pfad zu [SignTool](https://learn.microsoft.com/windows/win32/seccrypto/signtool))
+und `PGF_SIGN_TIMESTAMP` (RFC-3161-URL) setzen. Für OV/EV im Benutzer-Zertifikatspeicher
+`PGF_SIGN_CERT_SHA1` als Fingerabdruck zur Zertifikatauswahl verwenden. Für Azure
+Artifact Signing stattdessen `PGF_SIGN_DLIB` und `PGF_SIGN_METADATA` als absolute
+lokale Pfade setzen. Beide Signatur-Digests verwenden SHA-256. Die Konfiguration
+bleibt lokal. Zeitstempel ändern die Bytes. Über `PGF_SIGN_REUSE` kann eine lokale
+JSON-Datei pro unsigniertem SHA-256 den `path` und `sha256` der bereits signierten
+Datei festlegen. Signatur und Dateiinhalt werden erneut geprüft.
 
 Enhanced bietet eine Apple-Silicon-Alpha mit separatem CrossOver. [Mac-Einrichtung](MAC.md).
 
