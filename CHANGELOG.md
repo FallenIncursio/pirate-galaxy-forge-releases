@@ -6,6 +6,7 @@ Jede Versionsseite beschreibt nur ihre Änderungen. Vollständige frühere Beric
 
 | Version | Änderung |
 | --- | --- |
+| [0.2.0-alpha.128](docs/releases/0.2.0-alpha.128.md) | Remnant-Orbitalschläge und Fehler 403 beim Spielstart |
 | [0.2.0-alpha.127](docs/releases/0.2.0-alpha.127.md) | Schiffskomponenten per Rechtsklick sperren |
 | [0.2.0-alpha.126](docs/releases/0.2.0-alpha.126.md) | Zweiter Downloadserver und Versionswahl beim Start |
 | [0.2.0-alpha.125](docs/releases/0.2.0-alpha.125.md) | Nachtlicht auf allen Planeten und D3D11-Wasserreflexionen |
